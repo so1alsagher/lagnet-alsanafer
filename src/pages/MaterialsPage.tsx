@@ -1,19 +1,9 @@
 import { useState } from 'react';
 import { Search } from 'lucide-react';
 import PageShell from './PageShell';
-import ImageMap, { type Spot } from './ImageMap';
+import PlanSvg from './PlanSvg';
 import LinkList from './LinkList';
-import { COURSES, IMG_H, IMG_W, LEVELS, PLAN_IMAGE, courseHref, levelOf } from '../data/courses';
-
-// تحويل مكان كل مربع من بكسل إلى نسبة مئوية من الصورة
-const SPOTS: Spot[] = COURSES.map((c) => ({
-  label: c.name,
-  href: courseHref(c.id),
-  x: (c.x / IMG_W) * 100,
-  y: (c.y / IMG_H) * 100,
-  w: (c.w / IMG_W) * 100,
-  h: (c.h / IMG_H) * 100,
-}));
+import { COURSES, LEVELS, courseHref, levelOf } from '../data/courses';
 
 export default function MaterialsPage() {
   const [q, setQ] = useState('');
@@ -26,7 +16,7 @@ export default function MaterialsPage() {
       title="المواد الدراسية"
       subtitle="اضغط على المادة من الخطة الشجرية لتفتح صفحتها."
     >
-      <ImageMap src={PLAN_IMAGE} alt="الخطة الشجرية للمواد الهندسية المشتركة" spots={SPOTS} maxWidth={1100} />
+      <PlanSvg maxWidth={1100} />
 
       <h2 className="sm-title mb-3 mt-10 text-3xl">كل المواد</h2>
       <div className="mb-4 flex items-center gap-3 sm-input" style={{ borderRadius: 999 }}>

@@ -241,3 +241,9 @@ a.sm-footer-icon:hover { transform: translateY(-2px) scale(1.12); }
 }
 .sm-nav-link:hover { background: #e3f1fd; }
 .sm-nav-link[aria-current='page'] { background: var(--sm-blue); color: #fff; }
+
+/* ===== الخطة الشجرية (SVG) ===== */
+.plan-svg { border-radius: 24px; overflow: hidden; border: 3px solid var(--sm-blue); box-shadow: 0 5px 0 var(--sm-blue); background: #fff; }
+.plan-box { cursor: pointer; outline: none; }
+.plan-box rect { transition: fill 150ms ease, stroke-width 150ms ease; }
+.plan-box:hover rect, .plan-box:focus-visible rect { fill: #e6f3ff; stroke-width: 4.5; }
