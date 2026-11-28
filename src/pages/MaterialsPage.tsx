@@ -3,7 +3,7 @@ import { Search } from 'lucide-react';
 import PageShell from './PageShell';
 import ImageMap, { type Spot } from './ImageMap';
 import LinkList from './LinkList';
-import { COURSES, IMG_H, IMG_W, PLAN_IMAGE, courseHref } from '../data/courses';
+import { COURSES, IMG_H, IMG_W, LEVELS, PLAN_IMAGE, courseHref, levelOf } from '../data/courses';
 
 // تحويل مكان كل مربع من بكسل إلى نسبة مئوية من الصورة
 const SPOTS: Spot[] = COURSES.map((c) => ({
@@ -42,7 +42,16 @@ export default function MaterialsPage() {
         />
       </div>
       {shown.length ? (
-        <LinkList items={shown.map((c) => ({ label: c.name, href: courseHref(c.id) }))} />
+        LEVELS.map((lv) => {
+          const items = shown.filter((c) => levelOf(c.id) === lv.key);
+          if (!items.length) return null;
+          return (
+            <section key={lv.key} className="mb-8">
+              <h3 className="sm-title mb-3 text-2xl sm:text-3xl">{lv.title}</h3>
+              <LinkList items={items.map((c) => ({ label: c.name, href: courseHref(c.id) }))} />
+            </section>
+          );
+        })
       ) : (
         <p className="py-8 text-center font-bold">ما في نتائج مطابقة.</p>
       )}

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { ArrowDown, ArrowUp, Lock, LogOut, Plus, Save, Trash2 } from 'lucide-react';
-import { COURSES, SECTIONS } from '../data/courses';
+import { COURSES, LEVELS, SECTIONS, levelOf } from '../data/courses';
 import {
   DEFAULT_CONTENT,
   LIST_TITLES,
@@ -482,11 +482,15 @@ function CoursesTab({ draft, setDraft }: { draft: Content; setDraft: (c: Content
     <div className="grid gap-4">
       <Field label="المادة" hint={`${filled} من ${COURSES.length} مادة فيها روابط.`}>
         <select className="sm-input" value={id} onChange={(e) => setId(e.target.value)}>
-          {COURSES.map((c) => (
-            <option key={c.id} value={c.id}>
-              {Object.values(draft.courses[c.id] ?? {}).some(Boolean) ? '✓ ' : ''}
-              {c.name}
-            </option>
+          {LEVELS.map((lv) => (
+            <optgroup key={lv.key} label={lv.title}>
+              {COURSES.filter((c) => levelOf(c.id) === lv.key).map((c) => (
+                <option key={c.id} value={c.id}>
+                  {Object.values(draft.courses[c.id] ?? {}).some(Boolean) ? '✓ ' : ''}
+                  {c.name}
+                </option>
+              ))}
+            </optgroup>
           ))}
         </select>
       </Field>

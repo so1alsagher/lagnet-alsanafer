@@ -3,13 +3,13 @@ import type { SectionKey } from './content';
 /**
  * ====== بيانات المواد (هون بتعدّل) ======
  * كل مادة = سطر واحد: [الرمز, الاسم, x, y, w, h]
- * x,y,w,h = مكان المربع على صورة الخطة بالبكسل (الصورة 1215×864) — الموقع بيحوّلها لنسب تلقائياً.
+ * x,y,w,h = مكان المربع على صورة الخطة بالبكسل (الصورة 1200×896) — الموقع بيحوّلها لنسب تلقائياً.
  *
  * الروابط (كتاب، فيديوهات، ...) مش هون: بتتعدّل من لوحة الأدمن (#/admin) وبتنحفظ بملف content.json.
  * أي قسم بدون رابط بيظهر "قريباً".
  */
-export const IMG_W = 1215;
-export const IMG_H = 864;
+export const IMG_W = 1200;
+export const IMG_H = 896;
 export const PLAN_IMAGE = '/materials.jpg';
 
 export const SECTIONS: { key: SectionKey; title: string; desc: string }[] = [
@@ -32,46 +32,58 @@ export type Course = {
 type Row = [string, string, number, number, number, number];
 
 const ROWS: Row[] = [
-  // العمود الأيمن: رياضيات / فيزياء / كيمياء
-  ['calc1', 'التفاضل والتكامل 1', 1072, 80, 128, 75],
-  ['stats', 'إحصاء واحتمالات', 822, 118, 140, 77],
-  ['calc2', 'التفاضل والتكامل 2', 1072, 198, 128, 74],
-  ['numerical', 'تقنيات عددية', 1072, 315, 136, 80],
-  ['linear-algebra', 'جبر خطي', 908, 315, 137, 80],
-  ['diff-eq1', 'معادلات تفاضلية 1', 742, 315, 138, 80],
-  ['physics1', 'الفيزياء العامة 1', 1072, 440, 136, 75],
-  ['physics1-lab', 'مختبر الفيزياء العامة 1', 742, 440, 138, 75],
-  ['statics', 'استاتيكا', 1072, 565, 136, 80],
-  ['physics2', 'الفيزياء العامة 2', 915, 565, 132, 80],
-  ['physics2-lab', 'مختبر الفيزياء العامة 2', 742, 565, 138, 80],
-  ['chemistry', 'الكيمياء العامة', 1072, 680, 136, 75],
-  ['chemistry-lab', 'مختبر الكيمياء العامة 1', 742, 680, 138, 75],
-
-  // أعمدة الحاسوب والمتطلبات العامة
-  ['computer-remedial', 'حاسوب استدراكي', 558, 80, 134, 75],
-  ['engineering-operator', 'مشغل هندسي', 380, 118, 135, 77],
-  ['computer-skills', 'مهارات الحاسوب والتعلم الالكتروني', 558, 198, 134, 74],
-  ['engineering-drawing', 'رسم هندسي', 558, 315, 134, 80],
-  ['programming', 'البرمجة للمهندسين', 380, 315, 135, 80],
-  ['engineering-economics', 'اقتصاد هندسي', 558, 440, 134, 75],
-  ['national-education', 'التربية الوطنية', 380, 440, 135, 75],
-  ['islamic-culture', 'ثقافة اسلامية', 558, 565, 134, 80],
-  ['rashidun', 'خلفاء راشدين', 380, 565, 135, 80],
-
-  // العمودان الأيسران: لغات ومتطلبات
-  ['arabic-remedial', 'عربي استدراكي', 200, 80, 135, 75],
-  ['english-remedial', 'انجليزي استدراكي', 33, 80, 135, 75],
-  ['arabic-applied', 'عربي تطبيقي', 200, 198, 135, 74],
-  ['english-applied1', 'انجليزي تطبيقي 1', 33, 198, 135, 74],
-  ['innovation', 'الابتكار والريادة', 200, 315, 135, 80],
-  ['english-applied2', 'انجليزي تطبيقي 2', 33, 315, 135, 80],
-  ['military', 'علوم عسكرية', 200, 440, 135, 75],
-  ['technical-writing', 'الكتابة التقنية والاخلاقيات', 33, 440, 135, 75],
-  ['islam-life', 'اسلام وحياة', 200, 565, 135, 80],
-  ['sports-health', 'رياضة وصحة', 33, 565, 135, 80],
+  ['calc1', 'التفاضل والتكامل 1', 1050, 79, 131, 83],
+  ['stats', 'إحصاء واحتمالات', 815, 117, 132, 83],
+  ['calc2', 'التفاضل والتكامل 2', 1050, 198, 131, 83],
+  ['numerical', 'تقنيات عددية', 1050, 321, 131, 83],
+  ['linear-algebra', 'جبر خطي', 897, 321, 131, 83],
+  ['diff-eq1', 'معادلات تفاضلية 1', 742, 321, 131, 83],
+  ['physics1', 'الفيزياء العامة 1', 1050, 438, 131, 83],
+  ['physics1-lab', 'مختبر الفيزياء العامة 1', 742, 437, 131, 84],
+  ['statics', 'استاتيكا', 1050, 560, 131, 83],
+  ['physics2', 'الفيزياء العامة 2', 900, 560, 131, 83],
+  ['physics2-lab', 'مختبر الفيزياء العامة 2', 741, 561, 131, 82],
+  ['chemistry', 'الكيمياء العامة', 1051, 670, 131, 83],
+  ['chemistry-lab', 'مختبر الكيمياء العامة 1', 741, 666, 131, 84],
+  ['computer-remedial', 'حاسوب استدراكي', 559, 77, 141, 83],
+  ['engineering-operator', 'مشغل هندسي', 383, 117, 141, 84],
+  ['computer-skills', 'مهارات الحاسوب والتعلم الالكتروني', 559, 198, 141, 83],
+  ['engineering-drawing', 'رسم هندسي', 559, 321, 141, 83],
+  ['programming', 'البرمجة للمهندسين', 384, 321, 141, 83],
+  ['engineering-economics', 'اقتصاد هندسي', 562, 438, 141, 84],
+  ['national-education', 'التربية الوطنية', 385, 438, 141, 84],
+  ['islamic-culture', 'ثقافة اسلامية', 559, 562, 141, 82],
+  ['rashidun', 'خلفاء راشدين', 385, 561, 141, 82],
+  ['arabic-remedial', 'عربي استدراكي', 199, 75, 142, 83],
+  ['english-remedial', 'انجليزي استدراكي', 30, 75, 144, 83],
+  ['arabic-applied', 'عربي تطبيقي', 199, 198, 142, 83],
+  ['english-applied1', 'انجليزي تطبيقي 1', 30, 198, 144, 83],
+  ['innovation', 'الابتكار والريادة', 206, 319, 141, 85],
+  ['english-applied2', 'انجليزي تطبيقي 2', 30, 321, 144, 83],
+  ['military', 'علوم عسكرية', 207, 439, 142, 83],
+  ['technical-writing', 'الكتابة التقنية والاخلاقيات', 30, 438, 144, 83],
+  ['islam-life', 'اسلام وحياة', 207, 557, 144, 83],
+  ['traffic-safety', 'السلامة المرورية', 194, 646, 169, 43],
+  ['sports-health', 'رياضة وصحة', 31, 557, 144, 82],
 ];
 
 export const COURSES: Course[] = ROWS.map(([id, name, x, y, w, h]) => ({ id, name, x, y, w, h }));
 
 export const courseHref = (id: string) => `#/course/${id}`;
 export const findCourse = (id: string) => COURSES.find((c) => c.id === id);
+
+// ===== تقسيم المواد: مستوى أول / مستوى ثاني / أونلاين (الباقي) =====
+const LEVEL1 = ['calc1', 'physics1', 'physics1-lab', 'chemistry', 'chemistry-lab', 'engineering-operator'];
+const LEVEL2 = [
+  'calc2', 'physics2', 'physics2-lab', 'diff-eq1', 'linear-algebra', 'numerical',
+  'technical-writing', 'engineering-economics', 'stats',
+];
+
+export type LevelKey = 'level1' | 'level2' | 'online';
+export const LEVELS: { key: LevelKey; title: string }[] = [
+  { key: 'level1', title: 'المستوى الأول' },
+  { key: 'level2', title: 'المستوى الثاني' },
+  { key: 'online', title: 'أونلاين' },
+];
+export const levelOf = (id: string): LevelKey =>
+  LEVEL1.includes(id) ? 'level1' : LEVEL2.includes(id) ? 'level2' : 'online';

@@ -155,7 +155,7 @@ export default function ToonHub() {
     return () => window.removeEventListener('keydown', onKey);
   }, [navigate]);
 
-  // سحب بالإصبع: يسار = التالي، يمين = السابق
+  // سحب بالإصبع: يمين = التالي، يسار = السابق
   const touchX = useRef<number | null>(null);
   const onTouchStart = (e: React.TouchEvent) => {
     touchX.current = e.touches[0].clientX;
@@ -164,7 +164,7 @@ export default function ToonHub() {
     if (touchX.current === null) return;
     const dx = e.changedTouches[0].clientX - touchX.current;
     touchX.current = null;
-    if (Math.abs(dx) > 40) navigate(dx < 0 ? 'next' : 'prev');
+    if (Math.abs(dx) > 40) navigate(dx < 0 ? 'prev' : 'next');
   };
 
   const roleOf = (i: number): Role => roleForOffset((i - activeIndex + N) % N);
