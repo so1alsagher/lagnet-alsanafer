@@ -1,6 +1,161 @@
 {
-  "courses": {},
-  "hub": { "moodle": "", "portal": "" },
-  "social": { "youtube": "", "whatsapp": "", "instagram": "", "facebook": "" },
-  "lists": { "majors": [], "exams": [], "uniLinks": [], "otherSites": [], "teachers": [] }
+  "courses": {
+    "arabic-applied": {
+      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#arabic-applied-book",
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#arabic-applied-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#arabic-applied-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#arabic-applied-notes"
+    },
+    "arabic-remedial": {
+      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#arabic-remedial-book",
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#arabic-remedial-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#arabic-remedial-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#arabic-remedial-notes"
+    },
+    "calc1": {
+      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#calc1-book",
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#calc1-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#calc1-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#calc1-notes"
+    },
+    "calc2": {
+      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#calc2-book",
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#calc2-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#calc2-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#calc2-notes"
+    },
+    "chemistry": {
+      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#chemistry-book",
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#chemistry-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#chemistry-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#chemistry-notes"
+    },
+    "chemistry-lab": {
+      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#chemistry-lab-book",
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#chemistry-lab-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#chemistry-lab-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#chemistry-lab-notes"
+    },
+    "diff-eq1": {
+      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#diff-eq1-book",
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#diff-eq1-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#diff-eq1-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#diff-eq1-notes"
+    },
+    "engineering-economics": {
+      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#engineering-economics-book",
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#engineering-economics-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#engineering-economics-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#engineering-economics-notes"
+    },
+    "english-applied1": {
+      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-applied1-book",
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-applied1-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-applied1-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-applied1-notes"
+    },
+    "english-applied2": {
+      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-applied2-book",
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-applied2-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-applied2-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-applied2-notes"
+    },
+    "english-remedial": {
+      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-remedial-book",
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-remedial-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-remedial-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-remedial-notes"
+    },
+    "innovation": {
+      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#innovation-book",
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#innovation-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#innovation-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#innovation-notes"
+    },
+    "linear-algebra": {
+      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#linear-algebra-book",
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#linear-algebra-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#linear-algebra-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#linear-algebra-notes"
+    },
+    "military": {
+      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#military-book",
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#military-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#military-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#military-notes"
+    },
+    "national-education": {
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#national-education-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#national-education-midterm"
+    },
+    "numerical": {
+      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#numerical-book",
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#numerical-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#numerical-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#numerical-notes"
+    },
+    "physics1": {
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics1-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics1-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics1-notes"
+    },
+    "physics1-lab": {
+      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics1-lab-book",
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics1-lab-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics1-lab-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics1-lab-notes"
+    },
+    "physics2": {
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics2-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics2-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics2-notes"
+    },
+    "physics2-lab": {
+      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics2-lab-book",
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics2-lab-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics2-lab-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics2-lab-notes"
+    },
+    "programming": {
+      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#programming-book",
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#programming-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#programming-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#programming-notes"
+    },
+    "statics": {
+      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#statics-book",
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#statics-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#statics-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#statics-notes"
+    },
+    "stats": {
+      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#stats-book",
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#stats-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#stats-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#stats-notes"
+    },
+    "technical-writing": {
+      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#technical-writing-book",
+      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#technical-writing-final",
+      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#technical-writing-midterm",
+      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#technical-writing-notes"
+    }
+  },
+  "hub": {
+    "moodle": "",
+    "portal": ""
+  },
+  "social": {
+    "youtube": "",
+    "whatsapp": "",
+    "instagram": "",
+    "facebook": ""
+  },
+  "lists": {
+    "majors": [],
+    "exams": [],
+    "uniLinks": [],
+    "otherSites": [],
+    "teachers": []
+  }
 }
