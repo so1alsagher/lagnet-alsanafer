@@ -1,14 +1,27 @@
-import { useState } from 'react';
-import { Search } from 'lucide-react';
 import PageShell from './PageShell';
 import PlanSvg from './PlanSvg';
-import LinkList from './LinkList';
-import { COURSES, LEVELS, courseHref, levelOf } from '../data/courses';
+import { asset, linkProps } from './utils';
+
+/**
+ * ====== هون بتعدّل ======
+ * CAMPAIGN_IMAGE: صورة الحملة (موجودة بمجلد public). لتبديلها ارفع صورة بنفس الاسم campaign.jpg.
+ * CAMPAIGN_HREF: الرابط اللي بيفتح لما حدا يكبس على الصورة. اكتب رابط كامل مثل 'https://...'
+ *                لو تركته فاضي ('') بتظهر الصورة بدون رابط.
+ */
+const CAMPAIGN_IMAGE = '/campaign.jpg';
+const CAMPAIGN_HREF = '';
+const CAMPAIGN_ALT = 'حملة فيد الطلاب: ساعد الطلاب بعلمك';
 
 export default function MaterialsPage() {
-  const [q, setQ] = useState('');
-  const query = q.trim();
-  const shown = COURSES.filter((c) => !query || c.name.includes(query));
+  const img = (
+    <img
+      src={asset(CAMPAIGN_IMAGE)}
+      alt={CAMPAIGN_ALT}
+      draggable={false}
+      className="block h-auto w-full select-none rounded-2xl"
+      style={{ boxShadow: '0 10px 30px rgba(18, 48, 107, 0.25)' }}
+    />
+  );
 
   return (
     <PageShell
@@ -18,33 +31,20 @@ export default function MaterialsPage() {
     >
       <PlanSvg maxWidth={1100} />
 
-      <h2 className="sm-title mb-3 mt-10 text-3xl">كل المواد</h2>
-      <div className="mb-4 flex items-center gap-3 sm-input" style={{ borderRadius: 999 }}>
-        <Search size={20} strokeWidth={2.5} className="shrink-0" style={{ color: 'var(--sm-blue)' }} />
-        <input
-          type="text"
-          value={q}
-          onChange={(e) => setQ(e.target.value)}
-          placeholder="ابحث عن مادة..."
-          aria-label="بحث عن مادة"
-          className="w-full bg-transparent outline-none"
-          style={{ color: 'var(--sm-navy)' }}
-        />
+      <div className="mx-auto mt-12" style={{ maxWidth: 520 }}>
+        {CAMPAIGN_HREF ? (
+          <a
+            href={CAMPAIGN_HREF}
+            {...linkProps(CAMPAIGN_HREF)}
+            aria-label={CAMPAIGN_ALT}
+            className="block rounded-2xl transition-transform duration-200 hover:-translate-y-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#12306b]"
+          >
+            {img}
+          </a>
+        ) : (
+          img
+        )}
       </div>
-      {shown.length ? (
-        LEVELS.map((lv) => {
-          const items = shown.filter((c) => levelOf(c.id) === lv.key);
-          if (!items.length) return null;
-          return (
-            <section key={lv.key} className="mb-8">
-              <h3 className="sm-title mb-3 text-2xl sm:text-3xl">{lv.title}</h3>
-              <LinkList items={items.map((c) => ({ label: c.name, href: courseHref(c.id) }))} />
-            </section>
-          );
-        })
-      ) : (
-        <p className="py-8 text-center font-bold">ما في نتائج مطابقة.</p>
-      )}
     </PageShell>
   );
 }
