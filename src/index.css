@@ -244,6 +244,127 @@ a.sm-footer-icon:hover { transform: translateY(-2px) scale(1.12); }
 
 /* ===== الخطة الشجرية (SVG) ===== */
 .plan-svg { border-radius: 24px; overflow: hidden; border: 3px solid var(--sm-blue); box-shadow: 0 5px 0 var(--sm-blue); background: #fff; }
+
+/* ===== صفحة المادة: كل الملفات ظاهرة مباشرة ===== */
+.sm-section-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 10px;
+  border-bottom: 3px solid var(--sm-blue);
+}
+.sm-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  height: 34px;
+  padding: 0 8px;
+  border-radius: 999px;
+  background: var(--sm-blue);
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.9rem;
+}
+.sm-section-desc { margin: 10px 0 22px; font-weight: 600; color: var(--sm-mid); }
+
+.sm-books {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 34px 26px;
+  justify-content: flex-start;
+}
+.sm-book {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 150px;
+  color: var(--sm-navy);
+  text-decoration: none;
+}
+.sm-book-cover {
+  position: relative;
+  width: 132px;
+  height: 184px;
+  background: #fff;
+  border: 2px solid #cbd9e8;
+  border-radius: 4px;
+  box-shadow: 6px 7px 0 rgba(18, 48, 107, 0.18), 0 12px 16px rgba(18, 48, 107, 0.16);
+  overflow: hidden;
+  transition: transform 250ms ease, box-shadow 250ms ease;
+}
+.sm-book:hover .sm-book-cover {
+  transform: translateY(-8px) rotate(-2deg);
+  box-shadow: 8px 10px 0 rgba(18, 48, 107, 0.2), 0 18px 22px rgba(18, 48, 107, 0.22);
+}
+.sm-book-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sm-book-nocover {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 12px;
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #8ca9c6;
+  background: linear-gradient(140deg, #f2f9ff, #e3f1fd);
+}
+.sm-book-spine {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 0;
+  width: 5px;
+  background: linear-gradient(to left, rgba(0, 0, 0, 0.22), transparent);
+  pointer-events: none;
+}
+.sm-book-label {
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-align: center;
+  line-height: 1.45;
+}
+.sm-book-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 14px;
+  border: 2px solid var(--sm-blue);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--sm-mid);
+  font-size: 0.75rem;
+  font-weight: 800;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+.sm-book:hover .sm-book-download { background: var(--sm-blue); color: #fff; }
+
+.sm-materials {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+}
+.sm-material {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 58px;
+  padding: 12px 16px;
+  background: #fff;
+  color: var(--sm-navy);
+  text-decoration: none;
+  border: 2.5px solid var(--sm-blue);
+  border-radius: 16px;
+  box-shadow: 0 3px 0 var(--sm-blue);
+  transition: transform 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
+}
+.sm-material:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 0 var(--sm-blue);
+  background: #f7fbff;
+}
+.sm-material:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--sm-blue); }
 .plan-box { cursor: pointer; outline: none; }
 .plan-box rect { transition: fill 150ms ease, stroke-width 150ms ease; }
 .plan-box:hover rect, .plan-box:focus-visible rect { fill: #e6f3ff; stroke-width: 4.5; }

@@ -8,6 +8,7 @@ import {
   setContent,
   type Content,
   type LinkItem,
+  type MaterialItem,
   type ListKey,
   type SectionKey,
 } from '../data/content';
@@ -127,10 +128,17 @@ function cleanHref(v: string): string {
 function cleanContent(c: Content): Content {
   const courses: Content['courses'] = {};
   Object.entries(c.courses).forEach(([id, links]) => {
-    const out: Partial<Record<SectionKey, string>> = {};
-    Object.entries(links).forEach(([k, v]) => {
-      const h = cleanHref(v ?? '');
-      if (h) out[k as SectionKey] = h;
+    const out: Partial<Record<SectionKey, MaterialItem[]>> = {};
+    Object.entries(links).forEach(([k, items]) => {
+      if (!Array.isArray(items)) return;
+      const clean = items
+        .map((i) => ({
+          label: String(i?.label ?? '').trim(),
+          href: cleanHref(String(i?.href ?? '')),
+          ...(i?.coverUrl ? { coverUrl: cleanHref(String(i.coverUrl)) } : {}),
+        }))
+        .filter((i) => i.href);
+      if (clean.length) out[k as SectionKey] = clean;
     });
     if (Object.keys(out).length) courses[id] = out;
   });
@@ -473,10 +481,29 @@ function Editor({ session, onLogout }: { session: { token: string; settings: Set
   );
 }
 
+const toLines = (items: MaterialItem[] = []) =>
+  items.map((i) => [i.label, i.href, i.coverUrl ?? ''].join(' | ')).join('\n');
+
+const fromLines = (text: string, previous: MaterialItem[] = []): MaterialItem[] =>
+  text
+    .split('\n')
+    .map((line) => line.split('|').map((part) => part.trim()))
+    .filter((parts) => parts[1])
+    .map(([label, href, coverUrl]) => ({
+      label: label || previous.find((i) => i.href === href)?.label || 'ملف',
+      href,
+      ...(coverUrl || previous.find((i) => i.href === href)?.coverUrl
+        ? { coverUrl: coverUrl || previous.find((i) => i.href === href)?.coverUrl! }
+        : {}),
+    }));
+
 function CoursesTab({ draft, setDraft }: { draft: Content; setDraft: (c: Content) => void }) {
   const [id, setId] = useState(COURSES[0]?.id ?? '');
   const links = draft.courses[id] ?? {};
-  const filled = useMemo(() => Object.values(draft.courses).filter((l) => Object.values(l).some(Boolean)).length, [draft.courses]);
+  const filled = useMemo(
+    () => Object.values(draft.courses).filter((l) => Object.values(l).some((items) => (items ?? []).length > 0)).length,
+    [draft.courses],
+  );
 
   return (
     <div className="grid gap-4">
@@ -486,7 +513,7 @@ function CoursesTab({ draft, setDraft }: { draft: Content; setDraft: (c: Content
             <optgroup key={lv.key} label={lv.title}>
               {COURSES.filter((c) => levelOf(c.id) === lv.key).map((c) => (
                 <option key={c.id} value={c.id}>
-                  {Object.values(draft.courses[c.id] ?? {}).some(Boolean) ? '✓ ' : ''}
+                  {Object.values(draft.courses[c.id] ?? {}).some((items) => (items ?? []).length > 0) ? '✓ ' : ''}
                   {c.name}
                 </option>
               ))}
@@ -495,13 +522,17 @@ function CoursesTab({ draft, setDraft }: { draft: Content; setDraft: (c: Content
         </select>
       </Field>
       {SECTIONS.map((s) => (
-        <Field key={s.key} label={s.title}>
-          <input
+        <Field key={s.key} label={s.title} hint="سطر لكل ملف: الاسم | الرابط | صورة الغلاف (اختياري)">
+          <textarea
             className="sm-input"
+            rows={Math.max(2, (links[s.key] ?? []).length)}
             dir="ltr"
-            value={links[s.key] ?? ''}
-            placeholder="https://..."
-            onChange={(e) => setDraft({ ...draft, courses: { ...draft.courses, [id]: { ...links, [s.key]: e.target.value } } })}
+            value={toLines(links[s.key])}
+            placeholder={'كتاب المادة | https://...\nملخص | https://... | /BooksCover/cover.webp'}
+            onChange={(e) => setDraft({
+              ...draft,
+              courses: { ...draft.courses, [id]: { ...links, [s.key]: fromLines(e.target.value, links[s.key]) } },
+            })}
           />
         </Field>
       ))}

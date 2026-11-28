@@ -7,11 +7,12 @@ import { asset } from '../pages/utils';
  * القيم اللي هون هي الافتراضية لو الملف مش موجود أو فيه نقص.
  */
 export type SectionKey = 'book' | 'notes' | 'videos' | 'midterm' | 'final';
+export type MaterialItem = { label: string; href: string; coverUrl?: string };
 export type LinkItem = { label: string; href: string; desc?: string };
 export type ListKey = 'majors' | 'exams' | 'uniLinks' | 'otherSites' | 'teachers';
 
 export type Content = {
-  courses: Record<string, Partial<Record<SectionKey, string>>>;
+  courses: Record<string, Partial<Record<SectionKey, MaterialItem[]>>>;
   hub: { moodle: string; portal: string };
   social: { youtube: string; whatsapp: string; instagram: string; facebook: string };
   lists: Record<ListKey, LinkItem[]>;
@@ -32,11 +33,41 @@ export const DEFAULT_CONTENT: Content = {
   lists: { majors: [], exams: [], uniLinks: [], otherSites: [], teachers: [] },
 };
 
+const FALLBACK_LABELS: Record<SectionKey, string> = {
+  book: 'كتاب',
+  notes: 'ملخص',
+  videos: 'فيديو',
+  midterm: 'ميد',
+  final: 'فاينال',
+};
+
 // دمج ملف المحتوى فوق الافتراضي (وأي حقل ناقص أو غلط بينتجاهل)
 export function mergeContent(raw: unknown): Content {
   const r = (raw && typeof raw === 'object' ? raw : {}) as Partial<Content>;
   const d = DEFAULT_CONTENT;
   const lists = { ...d.lists };
+  const courses: Content['courses'] = {};
+  Object.entries(r.courses ?? {}).forEach(([id, sections]) => {
+    if (!sections || typeof sections !== 'object') return;
+    const out: Partial<Record<SectionKey, MaterialItem[]>> = {};
+    Object.entries(sections).forEach(([key, value]) => {
+      const k = key as SectionKey;
+      const items = Array.isArray(value)
+        ? value
+        : typeof value === 'string' && value.trim()
+          ? [{ label: FALLBACK_LABELS[k] ?? 'ملف', href: value }]
+          : [];
+      const clean = items
+        .filter((i) => i && typeof (i as MaterialItem).href === 'string' && (i as MaterialItem).href.trim())
+        .map((i) => ({
+          label: String((i as MaterialItem).label ?? FALLBACK_LABELS[k] ?? 'ملف'),
+          href: String((i as MaterialItem).href),
+          ...((i as MaterialItem).coverUrl ? { coverUrl: String((i as MaterialItem).coverUrl) } : {}),
+        }));
+      if (clean.length) out[k] = clean;
+    });
+    if (Object.keys(out).length) courses[id] = out;
+  });
   (Object.keys(lists) as ListKey[]).forEach((k) => {
     const v = r.lists?.[k];
     if (Array.isArray(v)) {
@@ -46,7 +77,7 @@ export function mergeContent(raw: unknown): Content {
     }
   });
   return {
-    courses: r.courses && typeof r.courses === 'object' ? r.courses : {},
+    courses,
     hub: { ...d.hub, ...(r.hub ?? {}) },
     social: { ...d.social, ...(r.social ?? {}) },
     lists,

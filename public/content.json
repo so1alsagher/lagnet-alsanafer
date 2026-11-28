@@ -1,144 +1,1976 @@
 {
   "courses": {
     "arabic-applied": {
-      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#arabic-applied-book",
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#arabic-applied-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#arabic-applied-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#arabic-applied-notes"
+      "book": [
+        {
+          "label": "خطة الكتاب حسب السنوات 2025",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/arabic-applied-book-book-plan-by-years-2025.pdf",
+          "coverUrl": "/BooksCover/textbook-applied-arabic.webp"
+        },
+        {
+          "label": "كتاب العربية التطبيقي",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/arabic-applied-book-textbook-applied-arabic.pdf",
+          "coverUrl": "/BooksCover/textbook-applied-arabic.webp"
+        },
+        {
+          "label": "حلول الكتاب الوحدات 1 2 3",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/arabic-applied-book-textbook-solutions-units-1-2-3.pdf",
+          "coverUrl": "/BooksCover/textbook-applied-arabic.webp"
+        }
+      ],
+      "final": [
+        {
+          "label": "فاينال الوحدة 3 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/arabic-applied-final-arabic101_past-papers_final_final-unit-3-solved-42c08bb2.pdf"
+        },
+        {
+          "label": "فاينال الوحدة 4 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/arabic-applied-final-arabic101_past-papers_final_final-unit-4-solved-266d3383.pdf"
+        },
+        {
+          "label": "فاينال الوحدة 5 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/arabic-applied-final-arabic101_past-papers_final_final-unit-5-solved-97f31a6e.pdf"
+        },
+        {
+          "label": "فاينال الوحدة 6 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/arabic-applied-final-arabic101_past-papers_final_final-unit-6-solved-1aa7141a.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "ميد الوحدة 1 سنوات سابقة محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/arabic-applied-midterm-mid-unit-1-past-years-solved.pdf"
+        },
+        {
+          "label": "ميد الوحدة 2 سنوات سابقة محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/arabic-applied-midterm-mid-unit-2-past-years-solved.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "دليل مذاكرة رما الدعيفى",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/arabic-applied-notes-study-guide-rama-aldaifi.pdf"
+        }
+      ]
     },
     "arabic-remedial": {
-      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#arabic-remedial-book",
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#arabic-remedial-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#arabic-remedial-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#arabic-remedial-notes"
+      "book": [
+        {
+          "label": "خطة الكتاب حسب السنوات 2025",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/arabic-applied-book-book-plan-by-years-2025.pdf",
+          "coverUrl": "/BooksCover/textbook-applied-arabic.webp"
+        },
+        {
+          "label": "كتاب العربية التطبيقي",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/arabic-applied-book-textbook-applied-arabic.pdf",
+          "coverUrl": "/BooksCover/textbook-applied-arabic.webp"
+        },
+        {
+          "label": "حلول الكتاب الوحدات 1 2 3",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/arabic-applied-book-textbook-solutions-units-1-2-3.pdf",
+          "coverUrl": "/BooksCover/textbook-applied-arabic.webp"
+        }
+      ],
+      "final": [
+        {
+          "label": "فاينال الوحدة 3 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/arabic-applied-final-arabic101_past-papers_final_final-unit-3-solved-42c08bb2.pdf"
+        },
+        {
+          "label": "فاينال الوحدة 4 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/arabic-applied-final-arabic101_past-papers_final_final-unit-4-solved-266d3383.pdf"
+        },
+        {
+          "label": "فاينال الوحدة 5 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/arabic-applied-final-arabic101_past-papers_final_final-unit-5-solved-97f31a6e.pdf"
+        },
+        {
+          "label": "فاينال الوحدة 6 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/arabic-applied-final-arabic101_past-papers_final_final-unit-6-solved-1aa7141a.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "ميد الوحدة 1 سنوات سابقة محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/arabic-applied-midterm-mid-unit-1-past-years-solved.pdf"
+        },
+        {
+          "label": "ميد الوحدة 2 سنوات سابقة محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/arabic-applied-midterm-mid-unit-2-past-years-solved.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "دليل مذاكرة رما الدعيفى",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/arabic-applied-notes-study-guide-rama-aldaifi.pdf"
+        }
+      ]
     },
     "calc1": {
-      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#calc1-book",
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#calc1-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#calc1-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#calc1-notes"
+      "book": [
+        {
+          "label": "دليل حلول التفاضل والتكامل 101 الطبعة 10",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc1-book-solutions-manual-calculus-101-10th-edition.pdf",
+          "coverUrl": "/BooksCover/textbook-calculus-101-10th-edition.webp"
+        },
+        {
+          "label": "كتاب التفاضل والتكامل 101 الطبعة 10",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc1-book-textbook-calculus-101-10th-edition.pdf",
+          "coverUrl": "/BooksCover/textbook-calculus-101-10th-edition.webp"
+        }
+      ],
+      "final": [
+        {
+          "label": "فاينال 2017 2018",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc1-final-final-2017-2018.pdf"
+        },
+        {
+          "label": "فاينال 2025",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc1-final-calc1_past-papers_final_final-2025-64460631.pdf"
+        },
+        {
+          "label": "فاينال حلول ممسوح 32 صفحة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc1-final-final-solutions-scanned-32-pages.pdf"
+        },
+        {
+          "label": "امتحان فاينال محلول بخط اليد",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc1-final-final-solved-exam-handwritten.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "ميد 2022",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc1-midterm-calc1_past-papers_mid_mid-2022-6b69b247.pdf"
+        },
+        {
+          "label": "ميد 2024 الفصل 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc1-midterm-mid-2024-chapter-1.pdf"
+        },
+        {
+          "label": "ميد 2026 الفصل 2 د. مأمون",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc1-midterm-mid-2026-chapter-2-dr-maamoun.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "ملخص أحمد عرفة للتفاضل والتكامل 101",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc1-notes-summary-ahmed-arafa-calculus-101.pdf"
+        }
+      ]
     },
     "calc2": {
-      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#calc2-book",
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#calc2-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#calc2-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#calc2-notes"
+      "book": [
+        {
+          "label": "كتاب التفاضل والتكامل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc2-book-Calculus2-Textbook.pdf",
+          "coverUrl": "/BooksCover/Calculus2-Textbook.webp"
+        },
+        {
+          "label": "حلول كتاب التفاضل والتكامل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc2-book-Calculus2-Textbook-Solutions.pdf",
+          "coverUrl": "/BooksCover/Calculus2-Textbook.webp"
+        }
+      ],
+      "final": [
+        {
+          "label": "فاينال 2020",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc2-final-Final-2020.pdf"
+        },
+        {
+          "label": "فاينال 2023",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc2-final-calc2_Past-Papers_Final_Final-2023-b0dc417d.pdf"
+        },
+        {
+          "label": "فاينال 2024 الفصل 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc2-final-Final-2024-Semester1.pdf"
+        },
+        {
+          "label": "فاينال 2024 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc2-final-calc2_Past-Papers_Final_Final-2024-Semester2-579f3246.pdf"
+        },
+        {
+          "label": "فاينال 2025 حلول نموذجان مقالي",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc2-final-Final-2025-Solutions-Two-Models-Essay.pdf"
+        },
+        {
+          "label": "فاينال 2026",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc2-final-calc2_Past-Papers_Final_Final-2026-6710b4e4.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "ميد 2023 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc2-midterm-calc2_Past-Papers_Mid_Mid-2023-Semester2-39dd891f.pdf"
+        },
+        {
+          "label": "حلول ميد 2023 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc2-midterm-Mid-2023-Semester2-Solutions.pdf"
+        },
+        {
+          "label": "ميد 2024 الفصل 2 مفتاح الإجابة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc2-midterm-Mid-2024-Semester2-Answer-Key.pdf"
+        },
+        {
+          "label": "ميد 2025",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc2-midterm-calc2_Past-Papers_Mid_Mid-2025-659e2f99.pdf"
+        },
+        {
+          "label": "ميد 2025 د. مأمون",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc2-midterm-Mid-2025-Dr-Mamoun.pdf"
+        },
+        {
+          "label": "ميد 2026 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc2-midterm-calc2_Past-Papers_Mid_Mid-2026-Semester2-b6f7adc0.pdf"
+        },
+        {
+          "label": "ميد 2026 صيفي",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc2-midterm-calc2_Past-Papers_Mid_Mid-2026-Summer-0cfda22c.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "التفاضل والتكامل 2 ملاحظات د. غالب",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc2-notes-Calculus2-Notes-Dr-Ghaleb.pdf"
+        },
+        {
+          "label": "التفاضل والتكامل 2 ملاحظات إيمان",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc2-notes-Calculus2-Notes-Iman.pdf"
+        },
+        {
+          "label": "سلايدات التفاضل والتكامل 2 د. كامل",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc2-notes-Calculus2-Slides-Dr-Kamel.pdf"
+        }
+      ]
     },
     "chemistry": {
-      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#chemistry-book",
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#chemistry-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#chemistry-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#chemistry-notes"
+      "book": [
+        {
+          "label": "كتاب الكيمياء 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-book-Chemistry1-Textbook.pdf",
+          "coverUrl": "/BooksCover/Chemistry1-Textbook.webp"
+        },
+        {
+          "label": "حلول كتاب الكيمياء 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-book-Chemistry1-Textbook-Solutions.pdf",
+          "coverUrl": "/BooksCover/Chemistry1-Textbook.webp"
+        }
+      ],
+      "final": [
+        {
+          "label": "فاينال 2011 2014",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-final-Final-2011-2014.pdf"
+        },
+        {
+          "label": "فاينال 2016 الفصل 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-final-Final-2016-Semester1.pdf"
+        },
+        {
+          "label": "فاينال 2023 ورقة 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-final-Final-2023-Paper-2.pdf"
+        },
+        {
+          "label": "فاينال 2023 ورقة 3",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-final-Final-2023-Paper-3.pdf"
+        },
+        {
+          "label": "فاينال 2024 ورقة 4",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-final-Final-2024-Paper-4.pdf"
+        },
+        {
+          "label": "فاينال الإلكتروني الجزء 1 مجمّع",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-final-Final-Electronic-Part-1-Compilation.pdf"
+        },
+        {
+          "label": "فاينال ورقة 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-final-Chemistry_Past-Papers_Final_Final-Paper-1-7bfb348d.pdf"
+        },
+        {
+          "label": "فاينال ورقة الجزء 3 مجمّع",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-final-Final-Paper-Part-3-Compilation.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "ميد 2018 الفصل 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-midterm-Mid-2018-Semester1.pdf"
+        },
+        {
+          "label": "ميد مجمّع بنك أسئلة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-midterm-Mid-Compiled-Question-Bank.pdf"
+        },
+        {
+          "label": "ميد أونلاين أسئلة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-midterm-Mid-Online-Questions.pdf"
+        },
+        {
+          "label": "ميد بنك أسئلة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-midterm-Chemistry_Past-Papers_Mid_Mid-Question-Bank-3a23ab10.pdf"
+        },
+        {
+          "label": "ميد شاشات محلولة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-midterm-Mid-Screens-Solved.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "ملخص قوانين الكيمياء 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-notes-Chemistry1-Formulas-Summary.pdf"
+        },
+        {
+          "label": "ملخص قوانين الكيمياء 1 2021",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-notes-Chemistry1-Formulas-Summary-2021.pdf"
+        },
+        {
+          "label": "الكيمياء 1 ملاحظات د. منصور",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-notes-Chemistry1-Notes-Dr-Mansour.pdf"
+        },
+        {
+          "label": "ملخص الكيمياء 1 SPU",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-notes-Chemistry1-SPU-Summary.pdf"
+        },
+        {
+          "label": "سلايدات الكيمياء 1 د. علي",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-notes-Chemistry1-Slides-Dr-Ali.pdf"
+        },
+        {
+          "label": "سلايدات الكيمياء 1 د. هبة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-notes-Chemistry1-Slides-Dr-Heba.pdf"
+        },
+        {
+          "label": "سلايدات الكيمياء 1 د. ريم",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-notes-Chemistry1-Slides-Dr-Reem.pdf"
+        }
+      ]
     },
     "chemistry-lab": {
-      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#chemistry-lab-book",
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#chemistry-lab-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#chemistry-lab-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#chemistry-lab-notes"
+      "book": [
+        {
+          "label": "مختبر الكيمياء دليل",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-book-Chemistry-Lab-Manual.pdf",
+          "coverUrl": "/BooksCover/Chemistry-Lab-Manual.webp"
+        }
+      ],
+      "final": [
+        {
+          "label": "فاينال 2023",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-final-Chemistry-Lab_Past-Papers_Final_Final-2023-e08edda1.pdf"
+        },
+        {
+          "label": "فاينال 2024",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-final-Final-2024.pdf"
+        },
+        {
+          "label": "فاينال 2025",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-final-Chemistry-Lab_Past-Papers_Final_Final-2025-940d5a52.pdf"
+        },
+        {
+          "label": "فاينال مجمّع سنوات",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-final-Final-Compiled-Years.pdf"
+        },
+        {
+          "label": "فاينال أسئلة مختبر 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-final-Final-Lab-Questions-1.pdf"
+        },
+        {
+          "label": "فاينال أسئلة مختبر 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-final-Final-Lab-Questions-2.pdf"
+        },
+        {
+          "label": "فاينال ورقة 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-final-Chemistry-Lab_Past-Papers_Final_Final-Paper-2-233abb68.pdf"
+        },
+        {
+          "label": "فاينال بنك أسئلة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-final-Chemistry-Lab_Past-Papers_Final_Final-Question-Bank-d3810013.pdf"
+        },
+        {
+          "label": "فاينال شاشات",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-final-Final-Screens.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "ميد 2021",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-midterm-Chemistry-Lab_Past-Papers_Mid_Mid-2021-d23c8802.pdf"
+        },
+        {
+          "label": "ميد 2022",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-midterm-Chemistry-Lab_Past-Papers_Mid_Mid-2022-b61ef1c0.pdf"
+        },
+        {
+          "label": "ميد 2022 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-midterm-Mid-2022-2.pdf"
+        },
+        {
+          "label": "ميد 2023 الفصل 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-midterm-Mid-2023-Semester1.pdf"
+        },
+        {
+          "label": "ميد 2024",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-midterm-Mid-2024.pdf"
+        },
+        {
+          "label": "ميد 2024 صيفي",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-midterm-Mid-2024-Summer.pdf"
+        },
+        {
+          "label": "ميد 2025 النموذج 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-midterm-Mid-2025-Model-1.pdf"
+        },
+        {
+          "label": "ميد 2025 النموذج 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-midterm-Mid-2025-Model-2.pdf"
+        },
+        {
+          "label": "ميد 2026 الفصل 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-midterm-Mid-2026-Semester1.pdf"
+        },
+        {
+          "label": "ميد 2026 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-midterm-Chemistry-Lab_Past-Papers_Mid_Mid-2026-Semester2-c2fcc369.pdf"
+        },
+        {
+          "label": "ميد 2026 صيفي",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-midterm-Chemistry-Lab_Past-Papers_Mid_Mid-2026-Summer-8e44c17d.pdf"
+        },
+        {
+          "label": "ميد مجمّع سنوات",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-midterm-Mid-Compiled-Years.pdf"
+        },
+        {
+          "label": "ميد شاشات",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-midterm-Chemistry-Lab_Past-Papers_Mid_Mid-Screens-449ba206.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "ملخص قوانين مختبر الكيمياء",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-notes-Chemistry-Lab-Formulas-Summary.pdf"
+        },
+        {
+          "label": "مختبر الكيمياء ملاحظات د. ريم",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-notes-Chemistry-Lab-Notes-Dr-Reem.pdf"
+        }
+      ]
     },
     "diff-eq1": {
-      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#diff-eq1-book",
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#diff-eq1-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#diff-eq1-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#diff-eq1-notes"
+      "book": [
+        {
+          "label": "كتاب المعادلات التفاضلية",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-book-differential-equations-books-differential-equations-textbook.pdf",
+          "coverUrl": "/BooksCover/differential-equations-textbook.webp"
+        },
+        {
+          "label": "حلول المعادلات التفاضلية الابتدائية ومسائل القيم الحدية",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-book-differential-equations-books-elementary-differential-equations-boundary-value-problems-solutions.pdf",
+          "coverUrl": "/BooksCover/differential-equations-textbook.webp"
+        }
+      ],
+      "final": [
+        {
+          "label": "فاينال",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-final-differential-equations-past-papers-final-final.pdf"
+        },
+        {
+          "label": "فاينال 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-final-differential-equations-past-papers-final-final-2.pdf"
+        },
+        {
+          "label": "فاينال 2025",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-final-differential-equations-past-papers-final-final-2025.pdf"
+        },
+        {
+          "label": "فاينال 2026",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-final-differential-equations-past-papers-final-final-2026.pdf"
+        },
+        {
+          "label": "فاينال شاشات",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-final-differential-equations-past-papers-final-final-screens.pdf"
+        },
+        {
+          "label": "فاينال صيفي 2024",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-final-differential-equations-past-papers-final-final-summer-2024.pdf"
+        },
+        {
+          "label": "فاينال صيفي 2025 د. غالب",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-final-differential-equations-past-papers-final-final-summer-2025-dr-ghalib.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "ميد 2014",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-midterm-differential-equations-past-papers-mid-mid-2014.pdf"
+        },
+        {
+          "label": "ميد 2015",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-midterm-differential-equations-past-papers-mid-mid-2015.pdf"
+        },
+        {
+          "label": "ميد 2021",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-midterm-differential-equations-past-papers-mid-mid-2021.pdf"
+        },
+        {
+          "label": "ميد 2022",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-midterm-differential-equations-past-papers-mid-mid-2022.pdf"
+        },
+        {
+          "label": "ميد 2022 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-midterm-differential-equations-past-papers-mid-mid-2022-2.pdf"
+        },
+        {
+          "label": "ميد 2023 الفصل 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-midterm-differential-equations-past-papers-mid-mid-2023-sem1.pdf"
+        },
+        {
+          "label": "ميد 2023 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-midterm-differential-equations-past-papers-mid-mid-2023-sem2.pdf"
+        },
+        {
+          "label": "ميد 2024 الفصل 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-midterm-differential-equations-past-papers-mid-mid-2024-sem1.pdf"
+        },
+        {
+          "label": "ميد 2024 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-midterm-differential-equations-past-papers-mid-mid-2024-sem2.pdf"
+        },
+        {
+          "label": "ميد 2025 الفصل 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-midterm-differential-equations-past-papers-mid-mid-2025-sem1.pdf"
+        },
+        {
+          "label": "ميد 2025 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-midterm-differential-equations-past-papers-mid-mid-2025-sem2.pdf"
+        },
+        {
+          "label": "ميد 2025 الفصل 2 بدل",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-midterm-differential-equations-past-papers-mid-mid-2025-sem2-makeup.pdf"
+        },
+        {
+          "label": "ميد 2026",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-midterm-differential-equations-past-papers-mid-mid-2026.pdf"
+        },
+        {
+          "label": "ميد صيفي 2022",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-midterm-differential-equations-past-papers-mid-mid-summer-2022.pdf"
+        },
+        {
+          "label": "ميد صيفي 2024",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-midterm-differential-equations-past-papers-mid-mid-summer-2024.pdf"
+        },
+        {
+          "label": "ميد صيفي 2025",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-midterm-differential-equations-past-papers-mid-mid-summer-2025.pdf"
+        },
+        {
+          "label": "ميد صيفي 2026 نموذجان",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-midterm-differential-equations-past-papers-mid-mid-summer-2026-two-models.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "ملخص كتاب المعادلات التفاضلية",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-notes-differential-equations-summarize-differential-equations-book-summary.pdf"
+        },
+        {
+          "label": "دفتر المعادلات التفاضلية",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-notes-differential-equations-summarize-differential-equations-notebook.pdf"
+        },
+        {
+          "label": "ملخص المعادلات التفاضلية",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-notes-differential-equations-summarize-differential-equations-summary.pdf"
+        },
+        {
+          "label": "قوانين التكامل والتفاضل",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-notes-differential-equations-summarize-integration-and-differentiation-laws.pdf"
+        },
+        {
+          "label": "دفتر د. كامل فليفل",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-notes-differential-equations-summarize-notebook-dr-kamel-fleifel.pdf"
+        },
+        {
+          "label": "سلايدات د. جعفر العمري",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-notes-differential-equations-summarize-slides-dr-jaafar-al-omari.pdf"
+        },
+        {
+          "label": "سلايدات د. شريدة العمري",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-notes-differential-equations-summarize-slides-dr-shureida-al-omari.pdf"
+        },
+        {
+          "label": "حلول السلايدات جعفر",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-notes-differential-equations-summarize-slides-solutions-jaafar.pdf"
+        },
+        {
+          "label": "ملخص ميد أمين سويدان",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-notes-differential-equations-summarize-summary-mid-ameen-sweedan.pdf"
+        }
+      ]
     },
     "engineering-economics": {
-      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#engineering-economics-book",
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#engineering-economics-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#engineering-economics-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#engineering-economics-notes"
+      "book": [
+        {
+          "label": "كتاب الاقتصاد الهندسي",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/engineering-economics-book-textbook-engineering-economy.pdf",
+          "coverUrl": "/BooksCover/textbook-engineering-economy.webp"
+        }
+      ],
+      "final": [
+        {
+          "label": "فاينال 2025 نسختين",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/engineering-economics-final-final-2025-two-versions.pdf"
+        },
+        {
+          "label": "فاينال أسئلة سابقة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/engineering-economics-final-final-past-questions.pdf"
+        },
+        {
+          "label": "فاينال بنك أسئلة شاشات",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/engineering-economics-final-Engineering_Economy_past-papers_final_final-question-bank-screens-ea604f3d.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "ميد 2025 صيفي",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/engineering-economics-midterm-Engineering_Economy_past-papers_mid_mid-2025-summer-dc72e0b8.pdf"
+        },
+        {
+          "label": "ميد 2026",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/engineering-economics-midterm-Engineering_Economy_past-papers_mid_mid-2026-83bf4b14.pdf"
+        },
+        {
+          "label": "ميد مسح ورقة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/engineering-economics-midterm-Engineering_Economy_past-papers_mid_mid-paper-scan-439cfff0.pdf"
+        },
+        {
+          "label": "ميد بنك أسئلة شاشات",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/engineering-economics-midterm-mid-question-bank-screens.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "جداول الفائدة المركبة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/engineering-economics-notes-compound-interest-tables.pdf"
+        },
+        {
+          "label": "قوانين الاقتصاد الهندسي",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/engineering-economics-notes-formulas-engineering-economy.pdf"
+        },
+        {
+          "label": "ملخص محمد سعيد",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/engineering-economics-notes-summary-mohamed-saeed.pdf"
+        },
+        {
+          "label": "ملخص ياسن حسن",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/engineering-economics-notes-summary-yaseen-hassan.pdf"
+        }
+      ]
     },
     "english-applied1": {
-      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-applied1-book",
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-applied1-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-applied1-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-applied1-notes"
+      "book": [
+        {
+          "label": "كتاب الإنجليزية 101",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied1-book-textbook-english-101.pdf",
+          "coverUrl": "/BooksCover/textbook-english-101.webp"
+        },
+        {
+          "label": "حلول كتاب",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied1-book-english101_books_textbook-solutions-95ec6cea.pdf",
+          "coverUrl": "/BooksCover/textbook-english-101.webp"
+        }
+      ],
+      "final": [
+        {
+          "label": "فاينال الوحدة 4 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied1-final-english101_past-papers_final_final-unit-4-solved-0cbe1a2c.pdf"
+        },
+        {
+          "label": "فاينال الوحدة 5 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied1-final-english101_past-papers_final_final-unit-5-solved-3de1f2d3.pdf"
+        },
+        {
+          "label": "فاينال الوحدة 6 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied1-final-english101_past-papers_final_final-unit-6-solved-6f0c7e96.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "ميد الوحدة 1 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied1-midterm-english101_past-papers_mid_mid-unit-1-solved-f9a32138.pdf"
+        },
+        {
+          "label": "ميد الوحدة 2 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied1-midterm-english101_past-papers_mid_mid-unit-2-solved-fbb45898.pdf"
+        },
+        {
+          "label": "ميد الوحدة 3 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied1-midterm-mid-unit-3-solved.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "ملخص القواعد",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied1-notes-english101_summarize_grammar-summary-93c19ff8.pdf"
+        },
+        {
+          "label": "ملخص الإنجليزية 101",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied1-notes-summary-english-101.pdf"
+        }
+      ]
     },
     "english-applied2": {
-      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-applied2-book",
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-applied2-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-applied2-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-applied2-notes"
+      "book": [
+        {
+          "label": "كتاب الإنجليزية 102",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied2-book-textbook-english-102.pdf",
+          "coverUrl": "/BooksCover/textbook-english-102.webp"
+        },
+        {
+          "label": "حلول كتاب",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied2-book-english102_books_textbook-solutions-ce3148c8.pdf",
+          "coverUrl": "/BooksCover/textbook-english-102.webp"
+        }
+      ],
+      "final": [
+        {
+          "label": "فاينال الوحدة 3 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied2-final-english102_past-papers_final_final-unit-3-solved-e12366b0.pdf"
+        },
+        {
+          "label": "فاينال الوحدة 4 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied2-final-english102_past-papers_final_final-unit-4-solved-f7315cdf.pdf"
+        },
+        {
+          "label": "فاينال الوحدة 5 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied2-final-english102_past-papers_final_final-unit-5-solved-e73c60a2.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "ميد الوحدة 1 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied2-midterm-english102_past-papers_mid_mid-unit-1-solved-c930a42a.pdf"
+        },
+        {
+          "label": "ميد الوحدة 2 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied2-midterm-english102_past-papers_mid_mid-unit-2-solved-fd85293a.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "ملخص القواعد",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied2-notes-english102_summarize_grammar-summary-9e154555.pdf"
+        },
+        {
+          "label": "معاني المفردات",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied2-notes-english102_summarize_vocabulary-meanings-b0276e61.pdf"
+        }
+      ]
     },
     "english-remedial": {
-      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-remedial-book",
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-remedial-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-remedial-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#english-remedial-notes"
+      "book": [
+        {
+          "label": "كتاب الإنجليزية 101",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied1-book-textbook-english-101.pdf",
+          "coverUrl": "/BooksCover/textbook-english-101.webp"
+        },
+        {
+          "label": "حلول كتاب",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied1-book-english101_books_textbook-solutions-95ec6cea.pdf",
+          "coverUrl": "/BooksCover/textbook-english-101.webp"
+        }
+      ],
+      "final": [
+        {
+          "label": "فاينال الوحدة 4 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied1-final-english101_past-papers_final_final-unit-4-solved-0cbe1a2c.pdf"
+        },
+        {
+          "label": "فاينال الوحدة 5 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied1-final-english101_past-papers_final_final-unit-5-solved-3de1f2d3.pdf"
+        },
+        {
+          "label": "فاينال الوحدة 6 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied1-final-english101_past-papers_final_final-unit-6-solved-6f0c7e96.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "ميد الوحدة 1 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied1-midterm-english101_past-papers_mid_mid-unit-1-solved-f9a32138.pdf"
+        },
+        {
+          "label": "ميد الوحدة 2 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied1-midterm-english101_past-papers_mid_mid-unit-2-solved-fbb45898.pdf"
+        },
+        {
+          "label": "ميد الوحدة 3 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied1-midterm-mid-unit-3-solved.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "ملخص القواعد",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied1-notes-english101_summarize_grammar-summary-93c19ff8.pdf"
+        },
+        {
+          "label": "ملخص الإنجليزية 101",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied1-notes-summary-english-101.pdf"
+        }
+      ]
     },
     "innovation": {
-      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#innovation-book",
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#innovation-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#innovation-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#innovation-notes"
+      "book": [
+        {
+          "label": "كتاب الابتكار",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-book-Innovation-Textbook.pdf",
+          "coverUrl": "/BooksCover/Innovation-Textbook.webp"
+        }
+      ],
+      "final": [
+        {
+          "label": "فاينال 2025 شاشات",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-final-Final-2025-Screens.pdf"
+        },
+        {
+          "label": "فاينال مجمّع محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-final-Final-Compiled-Solved.pdf"
+        },
+        {
+          "label": "فاينال بنك أسئلة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-final-Innovation-Organized_Past-Papers_Final_Final-Question-Bank-ecaf6348.pdf"
+        },
+        {
+          "label": "فاينال أسئلة مراجعة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-final-Final-Review-Questions.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "ميد 2025 شاشات",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-midterm-Mid-2025-Screens.pdf"
+        },
+        {
+          "label": "ميد بنك أسئلة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-midterm-Innovation-Organized_Past-Papers_Mid_Mid-Question-Bank-b8762be4.pdf"
+        },
+        {
+          "label": "ميد أسئلة مراجعة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-midterm-Mid-Review-Questions.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "ملخص مادة الابتكار",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-notes-Innovation-Course-Summary.pdf"
+        },
+        {
+          "label": "ملخص تحليل SWOT",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-notes-SWOT-Analysis-Summary.pdf"
+        }
+      ]
     },
     "linear-algebra": {
-      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#linear-algebra-book",
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#linear-algebra-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#linear-algebra-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#linear-algebra-notes"
+      "book": [
+        {
+          "label": "الجبر الخطي أنطون الطبعة 12",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/linear-algebra-book-Linear-Algebra-Anton-12th-Edition.pdf",
+          "coverUrl": "/BooksCover/Linear-Algebra-Anton-12th-Edition.webp"
+        },
+        {
+          "label": "الجبر الخطي كولمان الطبعة 8 بالإسبانية",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/linear-algebra-book-Linear-Algebra-Kolman-8th-Edition-Spanish.pdf",
+          "coverUrl": "/BooksCover/Linear-Algebra-Kolman-8th-Edition-Spanish.webp"
+        },
+        {
+          "label": "الجبر الخطي مانغا دليل",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/linear-algebra-book-Linear-Algebra-Manga-Guide.pdf",
+          "coverUrl": "/BooksCover/Linear-Algebra-Manga-Guide.webp"
+        },
+        {
+          "label": "الجبر الخطي سترانغ الطبعة 4",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/linear-algebra-book-Linear-Algebra-Strang-4th-Edition.pdf",
+          "coverUrl": "/BooksCover/Linear-Algebra-Strang-4th-Edition.webp"
+        }
+      ],
+      "final": [
+        {
+          "label": "فاينال 2023 2024 الفصل 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/linear-algebra-final-Final-2023-2024-Term1.pdf"
+        },
+        {
+          "label": "فاينال 2023 الفصل 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/linear-algebra-final-Final-2023-Term1.pdf"
+        },
+        {
+          "label": "فاينال بدون تاريخ 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/linear-algebra-final-Final-Undated-1.pdf"
+        },
+        {
+          "label": "فاينال بدون تاريخ 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/linear-algebra-final-Final-Undated-2.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "ميد 2022 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/linear-algebra-midterm-linear_Past-Papers_Mid_Mid-2022-Solved-47cdb68a.pdf"
+        },
+        {
+          "label": "ميد 2022 صيفي محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/linear-algebra-midterm-Mid-2022-Summer-Solved.pdf"
+        },
+        {
+          "label": "ميد 2025 الفصل 1 نموذجان",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/linear-algebra-midterm-Mid-2025-Semester1-Two-Models.pdf"
+        },
+        {
+          "label": "ميد 2025 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/linear-algebra-midterm-linear_Past-Papers_Mid_Mid-2025-Semester2-ebdc775a.pdf"
+        },
+        {
+          "label": "ميد 2025 صيفي",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/linear-algebra-midterm-linear_Past-Papers_Mid_Mid-2025-Summer-0d66be77.pdf"
+        },
+        {
+          "label": "ميد 2026",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/linear-algebra-midterm-linear_Past-Papers_Mid_Mid-2026-c8faadb4.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "الجبر الخطي ملاحظات د. إيمان",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/linear-algebra-notes-Linear-Algebra-Notes-Dr-Eman.pdf"
+        },
+        {
+          "label": "الجبر الخطي ملاحظات د. كامل",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/linear-algebra-notes-Linear-Algebra-Notes-Dr-Kamel.pdf"
+        }
+      ]
     },
     "military": {
-      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#military-book",
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#military-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#military-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#military-notes"
+      "book": [
+        {
+          "label": "كتاب العلوم العسكرية",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/military-book-textbook-military-science.pdf",
+          "coverUrl": "/BooksCover/textbook-military-science.webp"
+        }
+      ],
+      "final": [
+        {
+          "label": "فاينال 2014 ممسوح",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/military-final-final-2014-scanned.pdf"
+        },
+        {
+          "label": "فاينال سنوات سابقة أسئلة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/military-final-final-past-years-questions.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "ميد الجزء 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/military-midterm-mid-part-1.pdf"
+        },
+        {
+          "label": "ميد الجزء 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/military-midterm-mid-part-2.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "ملخص العلوم العسكرية",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/military-notes-summary-military-science.pdf"
+        }
+      ]
     },
     "national-education": {
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#national-education-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#national-education-midterm"
+      "final": [
+        {
+          "label": "فاينال 2025 بنك",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/national-education-final-final-2025-bank.pdf"
+        },
+        {
+          "label": "فاينال بنك أسئلة شاشات",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/national-education-final-National_Education_past-papers_final_final-question-bank-screens-07fcb947.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "ميد بنك أسئلة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/national-education-midterm-National_Education_past-papers_mid_mid-question-bank-2f889a0a.pdf"
+        }
+      ]
     },
     "numerical": {
-      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#numerical-book",
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#numerical-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#numerical-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#numerical-notes"
+      "book": [
+        {
+          "label": "دليل حلول الطرق العددية",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-book-solutions-manual-numerical-methods.pdf",
+          "coverUrl": "/BooksCover/textbook-numerical-methods.webp"
+        },
+        {
+          "label": "كتاب الطرق العددية",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-book-textbook-numerical-methods.pdf",
+          "coverUrl": "/BooksCover/textbook-numerical-methods.webp"
+        }
+      ],
+      "final": [
+        {
+          "label": "فاينال 2023",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-final-Numerical_Methods_past-papers_final_final-2023-44dd04e2.pdf"
+        },
+        {
+          "label": "فاينال 2024 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-final-final-2024-sem2.pdf"
+        },
+        {
+          "label": "فاينال 2024 صيفي",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-final-final-2024-summer.pdf"
+        },
+        {
+          "label": "فاينال 2025 المجموعة 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-final-final-2025-set1.pdf"
+        },
+        {
+          "label": "فاينال 2025 المجموعة 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-final-final-2025-set2.pdf"
+        },
+        {
+          "label": "فاينال اختيار من متعدد ورقة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-final-final-mcq-paper.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "ميد 2023 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-midterm-mid-2023-sem2.pdf"
+        },
+        {
+          "label": "ميد 2023 صيفي",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-midterm-mid-2023-summer.pdf"
+        },
+        {
+          "label": "ميد 2023 t1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-midterm-mid-2023-t1.pdf"
+        },
+        {
+          "label": "ميد 2023 t2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-midterm-mid-2023-t2.pdf"
+        },
+        {
+          "label": "ميد 2024 الفصل 1 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-midterm-mid-2024-sem1-solved.pdf"
+        },
+        {
+          "label": "ميد 2024 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-midterm-mid-2024-solved.pdf"
+        },
+        {
+          "label": "ميد 2024 صيفي محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-midterm-mid-2024-summer-solved.pdf"
+        },
+        {
+          "label": "ميد 2025 الفصل 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-midterm-mid-2025-sem1.pdf"
+        },
+        {
+          "label": "ميد 2025 الفصل 1 مفتاح",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-midterm-mid-2025-sem1-key.pdf"
+        },
+        {
+          "label": "ميد 2025 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-midterm-mid-2025-sem2.pdf"
+        },
+        {
+          "label": "ميد 2025 صيفي محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-midterm-mid-2025-summer-solved.pdf"
+        },
+        {
+          "label": "ميد 2026 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-midterm-mid-2026-sem2.pdf"
+        },
+        {
+          "label": "ميد 2026 صيفي",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-midterm-Numerical_Methods_past-papers_mid_mid-2026-summer-77f53d77.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "ملاحظات المادة بخط اليد شامل",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-notes-course-notes-handwritten-full.pdf"
+        },
+        {
+          "label": "دفتر د. أمجد",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-notes-notebook-dr-amjad.pdf"
+        },
+        {
+          "label": "ملخص و ميد سنوات سابقة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-notes-summary-and-mid-past-years.pdf"
+        },
+        {
+          "label": "ملخص فيديوهات",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-notes-summary-videos.pdf"
+        }
+      ]
     },
     "physics1": {
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics1-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics1-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics1-notes"
+      "final": [
+        {
+          "label": "فاينال الفيزياء",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-final-Final_physics.pdf"
+        },
+        {
+          "label": "الفيزياء امتحان فاينال",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-final-Physics_final_exam.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "امتحان ميد 2023 2024 a",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-midterm-Mid_Exam_2023-2024_A.pdf"
+        },
+        {
+          "label": "امتحان ميد 2023 2024 b",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-midterm-Mid_Exam_2023-2024_B.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "100 سؤال تدريبي من قوانين الحركة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-notes-100_laws_of_motion_practice_questions.pdf"
+        },
+        {
+          "label": "الفصل 5",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-notes-Chapter5.pdf"
+        },
+        {
+          "label": "الفصل 6",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-notes-Chapter6.pdf"
+        },
+        {
+          "label": "الفصل 7",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-notes-Chapter7.pdf"
+        },
+        {
+          "label": "الفصل 8",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-notes-Chapter8.pdf"
+        },
+        {
+          "label": "ملخص قوانين الفيزياء العامة 101",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-notes-Summary_of_the_Laws_of_General_Physics_101.pdf"
+        },
+        {
+          "label": "الفصل 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-notes-chapter1.pdf"
+        },
+        {
+          "label": "الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-notes-chapter2.pdf"
+        },
+        {
+          "label": "الفصل 3",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-notes-chapter3.pdf"
+        },
+        {
+          "label": "الفصل 4",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-notes-chapter4.pdf"
+        },
+        {
+          "label": "مسائل الفصل 2 (1)",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-notes-problems_chapter_2_1.pdf"
+        },
+        {
+          "label": "مسائل الفصل 1 (1)",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-notes-proplems_chapter_1_1.pdf"
+        },
+        {
+          "label": "مسائل الفصل 3",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-notes-proplems_chapter_3.pdf"
+        },
+        {
+          "label": "مسائل الفصل 4",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-notes-proplems_chapter_4.pdf"
+        },
+        {
+          "label": "مسائل الفصل 5",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-notes-proplems_chapter_5.pdf"
+        },
+        {
+          "label": "مسائل الفصل 7",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-notes-proplems_chapter_7.pdf"
+        },
+        {
+          "label": "مسائل الفصل 8",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-notes-proplems_chapter_8.pdf"
+        },
+        {
+          "label": "ملخص فيزياء 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-notes-physics1_1-d224deec.pdf"
+        }
+      ]
     },
     "physics1-lab": {
-      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics1-lab-book",
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics1-lab-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics1-lab-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics1-lab-notes"
+      "book": [
+        {
+          "label": "دليل مختبر محلول لجميع التجارب",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-book-Solved-Lab-Manual-All-Experiments.pdf",
+          "coverUrl": "/BooksCover/Physics-lab.webp"
+        },
+        {
+          "label": "تقارير مختبر فاينال محلولة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-book-Solved-Lab-Reports-Final.pdf",
+          "coverUrl": "/BooksCover/Physics-lab.webp"
+        },
+        {
+          "label": "تقارير مختبر ميد محلولة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-book-Solved-Lab-Reports-Mid.pdf",
+          "coverUrl": "/BooksCover/Physics-lab.webp"
+        }
+      ],
+      "final": [
+        {
+          "label": "فاينال 2022 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-final-Final-2022-Term2.pdf"
+        },
+        {
+          "label": "امتحان فاينال a",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-final-Physics-Lab_Past-Papers_Final_Final-Exam-A-7f3cd1fe.pdf"
+        },
+        {
+          "label": "فاينال جديد",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-final-Final-New.pdf"
+        },
+        {
+          "label": "فاينال أونلاين",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-final-Final-Online.pdf"
+        },
+        {
+          "label": "فاينال أسئلة محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-final-Final-Questions-Solved.pdf"
+        },
+        {
+          "label": "فاينال شاشات 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-final-Final-Screens-1.pdf"
+        },
+        {
+          "label": "فاينال شاشات 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-final-Final-Screens-2.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "ميد 2022 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-midterm-Mid-2022-Term2.pdf"
+        },
+        {
+          "label": "ميد 2023 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-midterm-Mid-2023-Term2.pdf"
+        },
+        {
+          "label": "ميد 2024 أسئلة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-midterm-Mid-2024-Questions.pdf"
+        },
+        {
+          "label": "ميد مختبر 1ب",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-midterm-Mid-Lab-1B.pdf"
+        },
+        {
+          "label": "ميد ورقة جديد",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-midterm-Mid-Paper-New.pdf"
+        },
+        {
+          "label": "ميد مسح ورقة 2026",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-midterm-Mid-Paper-Scan-2026.pdf"
+        },
+        {
+          "label": "ميد شاشات",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-midterm-Physics-Lab_Past-Papers_Mid_Mid-Screens-772d7652.pdf"
+        },
+        {
+          "label": "ميد شاشات الجزء 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-midterm-Mid-Screens-Part-1.pdf"
+        },
+        {
+          "label": "ميد شاشات الجزء 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-midterm-Mid-Screens-Part-2.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "التجارب مشرح د. أنور الشيشاني",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-notes-Experiments-Explained-Dr-Anwar-Al-Shishani.pdf"
+        },
+        {
+          "label": "التجارب مشرح محمد علي",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-notes-Experiments-Explained-Moh-Ali.pdf"
+        },
+        {
+          "label": "ملخص قوانين",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-notes-Formulas-Summary.pdf"
+        },
+        {
+          "label": "قوانين ملخص مختصر",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-notes-Formulas-Summary-Short.pdf"
+        },
+        {
+          "label": "ملخص د. أنور الشيشاني",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-notes-Summary-Dr-Anwar-Al-Shishani.pdf"
+        },
+        {
+          "label": "ملخص حسام زامل",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-notes-Summary-Hussam-Zamel.pdf"
+        }
+      ]
     },
     "physics2": {
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics2-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics2-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics2-notes"
+      "final": [
+        {
+          "label": "فاينال 2024 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-final-physics2_Past-Papers_Final_Final-2024-Semester2-1a2a956c.pdf"
+        },
+        {
+          "label": "فاينال 2026",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-final-physics2_Past-Papers_Final_Final-2026-2d0d1c52.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "ميد 2025 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-midterm-physics2_Past-Papers_Mid_Mid-2025-Semester2-8e2018c0.pdf"
+        },
+        {
+          "label": "ميد 2026 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-midterm-physics2_Past-Papers_Mid_Mid-2026-Semester2-ec787180.pdf"
+        },
+        {
+          "label": "ميد مجمّع ورقة سنوات",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-midterm-Mid-Compiled-Paper-Years.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "ملخص قوانين الفيزياء 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Formulas-Summary.pdf"
+        },
+        {
+          "label": "الفيزياء 2 شامل ملخص د. سكينة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Full-Summary-Dr-Sokainah.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. وسن الفصل 23",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Wasan-Ch23.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. وسن الفصل 23 مسائل",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Wasan-Ch23-Problems.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. وسن الفصل 24 مسائل محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Wasan-Ch24-Problems-Solved.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. وسن الفصل 25",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Wasan-Ch25.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. وسن الفصل 25 مسائل محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Wasan-Ch25-Problems-Solved.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. وسن الفصل 26",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Wasan-Ch26.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. وسن الفصل 26 مسائل محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Wasan-Ch26-Problems-Solved.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. وسن الفصل 27",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Wasan-Ch27.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. وسن الفصل 27 مسائل محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Wasan-Ch27-Problems-Solved.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. وسن الفصل 28",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Wasan-Ch28.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. وسن الفصل 28 مسائل محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Wasan-Ch28-Problems-Solved.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. زياد الفصل 23",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Ziad-Ch23.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. زياد الفصل 23 مسائل محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Ziad-Ch23-Problems-Solved.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. زياد الفصل 24",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Ziad-Ch24.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. زياد الفصل 24 مسائل محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Ziad-Ch24-Problems-Solved.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. زياد الفصل 25",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Ziad-Ch25.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. زياد الفصل 25 مسائل محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Ziad-Ch25-Problems-Solved.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. زياد الفصل 26",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Ziad-Ch26.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. زياد الفصل 26 مسائل محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Ziad-Ch26-Problems-Solved.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. زياد الفصل 27",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Ziad-Ch27.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. زياد الفصل 27 مسائل محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Ziad-Ch27-Problems-Solved.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. زياد الفصل 28",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Ziad-Ch28.pdf"
+        },
+        {
+          "label": "سلايدات الفيزياء 2 د. زياد الفصل 28 مسائل محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Ziad-Ch28-Problems-Solved.pdf"
+        },
+        {
+          "label": "الفيزياء 2 ملخص د. أحمد عوض",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Summary-Dr-Ahmed-Awad.pdf"
+        },
+        {
+          "label": "الفيزياء 2 ملخص طالب أوس",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Summary-Student-Aws.pdf"
+        },
+        {
+          "label": "سلايدات ملخصات الفيزياء 2 د. وسن الفصل 24",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Wasan-Ch24.pdf"
+        }
+      ]
     },
     "physics2-lab": {
-      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics2-lab-book",
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics2-lab-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics2-lab-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#physics2-lab-notes"
+      "book": [
+        {
+          "label": "دليل مختبر محلول لجميع التجارب",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-book-Solved-Lab-Manual-All-Experiments.pdf",
+          "coverUrl": "/BooksCover/Physics-lab.webp"
+        },
+        {
+          "label": "تقارير مختبر فاينال محلولة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-book-Solved-Lab-Reports-Final.pdf",
+          "coverUrl": "/BooksCover/Physics-lab.webp"
+        },
+        {
+          "label": "تقارير مختبر ميد محلولة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-book-Solved-Lab-Reports-Mid.pdf",
+          "coverUrl": "/BooksCover/Physics-lab.webp"
+        }
+      ],
+      "final": [
+        {
+          "label": "فاينال 2022 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-final-Final-2022-Term2.pdf"
+        },
+        {
+          "label": "امتحان فاينال a",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-final-Physics-Lab_Past-Papers_Final_Final-Exam-A-7f3cd1fe.pdf"
+        },
+        {
+          "label": "فاينال جديد",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-final-Final-New.pdf"
+        },
+        {
+          "label": "فاينال أونلاين",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-final-Final-Online.pdf"
+        },
+        {
+          "label": "فاينال أسئلة محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-final-Final-Questions-Solved.pdf"
+        },
+        {
+          "label": "فاينال شاشات 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-final-Final-Screens-1.pdf"
+        },
+        {
+          "label": "فاينال شاشات 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-final-Final-Screens-2.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "ميد 2022 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-midterm-Mid-2022-Term2.pdf"
+        },
+        {
+          "label": "ميد 2023 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-midterm-Mid-2023-Term2.pdf"
+        },
+        {
+          "label": "ميد 2024 أسئلة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-midterm-Mid-2024-Questions.pdf"
+        },
+        {
+          "label": "ميد مختبر 1ب",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-midterm-Mid-Lab-1B.pdf"
+        },
+        {
+          "label": "ميد ورقة جديد",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-midterm-Mid-Paper-New.pdf"
+        },
+        {
+          "label": "ميد مسح ورقة 2026",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-midterm-Mid-Paper-Scan-2026.pdf"
+        },
+        {
+          "label": "ميد شاشات",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-midterm-Physics-Lab_Past-Papers_Mid_Mid-Screens-772d7652.pdf"
+        },
+        {
+          "label": "ميد شاشات الجزء 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-midterm-Mid-Screens-Part-1.pdf"
+        },
+        {
+          "label": "ميد شاشات الجزء 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-midterm-Mid-Screens-Part-2.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "التجارب مشرح د. أنور الشيشاني",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-notes-Experiments-Explained-Dr-Anwar-Al-Shishani.pdf"
+        },
+        {
+          "label": "التجارب مشرح محمد علي",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-notes-Experiments-Explained-Moh-Ali.pdf"
+        },
+        {
+          "label": "ملخص قوانين",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-notes-Formulas-Summary.pdf"
+        },
+        {
+          "label": "قوانين ملخص مختصر",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-notes-Formulas-Summary-Short.pdf"
+        },
+        {
+          "label": "ملخص د. أنور الشيشاني",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-notes-Summary-Dr-Anwar-Al-Shishani.pdf"
+        },
+        {
+          "label": "ملخص حسام زامل",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-notes-Summary-Hussam-Zamel.pdf"
+        }
+      ]
     },
     "programming": {
-      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#programming-book",
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#programming-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#programming-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#programming-notes"
+      "book": [
+        {
+          "label": "كتاب مادة سي++",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/programming-book-cpp-course-book.pdf",
+          "coverUrl": "/BooksCover/cpp-course-book.webp"
+        },
+        {
+          "label": "سي++ تعليم البرمجة الطبعة 7",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/programming-book-cpp-how-to-program-7th-edition.pdf",
+          "coverUrl": "/BooksCover/cpp-how-to-program-7th-edition.webp"
+        }
+      ],
+      "final": [
+        {
+          "label": "فاينال 2025 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/programming-final-final-2025-solved.pdf"
+        },
+        {
+          "label": "فاينال سنوات سابقة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/programming-final-final-past-years.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "ميد 2025 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/programming-midterm-mid-2025-solved.pdf"
+        },
+        {
+          "label": "ميد مسح ورقة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/programming-midterm-CPP_past-papers_mid_mid-paper-scan-ed6d85e7.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "أمثلة سي++",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/programming-notes-cpp-examples.pdf"
+        },
+        {
+          "label": "سي++ واجب دوال",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/programming-notes-cpp-functions-assignment.pdf"
+        },
+        {
+          "label": "أمثلة سي++ محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/programming-notes-cpp-solved-examples.pdf"
+        },
+        {
+          "label": "سلايدات سماح البرمجة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/programming-notes-slides-samah-programming.pdf"
+        }
+      ]
     },
     "statics": {
-      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#statics-book",
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#statics-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#statics-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#statics-notes"
+      "book": [
+        {
+          "label": "ميكانيكا الهندسة (ستاتيكا)",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-book-statics-books-engineering-mechanics-statics.pdf",
+          "coverUrl": "/BooksCover/engineering-mechanics-statics.webp"
+        },
+        {
+          "label": "حلول ميكانيكا الهندسة (ستاتيكا)",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-book-statics-books-engineering-mechanics-statics-solutions.pdf",
+          "coverUrl": "/BooksCover/engineering-mechanics-statics.webp"
+        }
+      ],
+      "final": [
+        {
+          "label": "فاينال 2023",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-final-statics-past-papers-final-final-2023.pdf"
+        },
+        {
+          "label": "فاينال 2026",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-final-statics-past-papers-final-final-2026.pdf"
+        },
+        {
+          "label": "فاينال مسح ورقة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-final-statics-past-papers-final-final-paper-scan.pdf"
+        },
+        {
+          "label": "فاينال شاشات",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-final-statics-past-papers-final-final-screens.pdf"
+        },
+        {
+          "label": "فاينال شاشات 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-final-statics-past-papers-final-final-screens-2.pdf"
+        },
+        {
+          "label": "فاينال صيفي 2025",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-final-statics-past-papers-final-final-summer-2025.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "ميد 2022",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-midterm-statics-past-papers-mid-mid-2022.pdf"
+        },
+        {
+          "label": "ميد 2023",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-midterm-statics-past-papers-mid-mid-2023.pdf"
+        },
+        {
+          "label": "ميد 2024 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-midterm-statics-past-papers-mid-mid-2024-sem2.pdf"
+        },
+        {
+          "label": "ميد 2025 الفصل 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-midterm-statics-past-papers-mid-mid-2025-sem1.pdf"
+        },
+        {
+          "label": "ميد 2025 الفصل 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-midterm-statics-past-papers-mid-mid-2025-sem2.pdf"
+        },
+        {
+          "label": "ميد 2026",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-midterm-statics-past-papers-mid-mid-2026.pdf"
+        },
+        {
+          "label": "ميد مسح ورقة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-midterm-statics-past-papers-mid-mid-paper-scan.pdf"
+        },
+        {
+          "label": "ميد كويزات",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-midterm-statics-past-papers-mid-mid-quizzes.pdf"
+        },
+        {
+          "label": "ميد شاشات",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-midterm-statics-past-papers-mid-mid-screens.pdf"
+        },
+        {
+          "label": "ميد شاشات 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-midterm-statics-past-papers-mid-mid-screens-2.pdf"
+        },
+        {
+          "label": "ميد صيفي 2024",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-midterm-statics-past-papers-mid-mid-summer-2024.pdf"
+        },
+        {
+          "label": "ميد صيفي 2025",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-midterm-statics-past-papers-mid-mid-summer-2025.pdf"
+        },
+        {
+          "label": "ميد صيفي 2026",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-midterm-statics-past-papers-mid-mid-summer-2026.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "ستاتيكا الفصل 3",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-notes-statics-summarize-suggested-questions-statics-ch3.pdf"
+        },
+        {
+          "label": "ستاتيكا الفصل 4",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-notes-statics-summarize-suggested-questions-statics-ch4.pdf"
+        },
+        {
+          "label": "ستاتيكا الفصل 5",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-notes-statics-summarize-suggested-questions-statics-ch5.pdf"
+        },
+        {
+          "label": "ستاتيكا الفصل 6",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-notes-statics-summarize-suggested-questions-statics-ch6.pdf"
+        },
+        {
+          "label": "ستاتيكا الفصل 7",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-notes-statics-summarize-suggested-questions-statics-ch7.pdf"
+        },
+        {
+          "label": "ملخص فريق المدني",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-notes-statics-summarize-summary-civil-team.pdf"
+        },
+        {
+          "label": "ملخص لجنة الميكانيك",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-notes-statics-summarize-summary-mechanical-committee.pdf"
+        },
+        {
+          "label": "ملخص محمد مازن 2014",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-notes-statics-summarize-summary-mohamad-mazen-2014.pdf"
+        },
+        {
+          "label": "ملخص محمد سلامة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-notes-statics-summarize-summary-mohammad-salameh.pdf"
+        },
+        {
+          "label": "ملخص مراد طرمان",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-notes-statics-summarize-summary-murad-tarman.pdf"
+        }
+      ]
     },
     "stats": {
-      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#stats-book",
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#stats-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#stats-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#stats-notes"
+      "book": [
+        {
+          "label": "حلول كتاب احصاء و احتمالات",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/stats-book-Probability_books-b0697c74.pdf",
+          "coverUrl": "/BooksCover/Screenshot 2026-10-30 224436.webp"
+        },
+        {
+          "label": "كتاب احصاء و احتمالات",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/stats-book-Probability_books-1dbdf1f7.pdf",
+          "coverUrl": "/BooksCover/Screenshot 2026-10-30 224436.webp"
+        }
+      ],
+      "final": [
+        {
+          "label": "الاحتمالات 2026 فاينال (1)",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/stats-final-Probability-2026_final_1.pdf"
+        },
+        {
+          "label": "احصاء فاينال 2024 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/stats-final-Probability_pastpapers_-_2024-74b7a46f.pdf"
+        },
+        {
+          "label": "احصاء فاينال ف1 2025 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/stats-final-Probability_pastpapers_1_-_2025-8955f00e.pdf"
+        },
+        {
+          "label": "احصاء فاينال ف2 2025 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/stats-final-Probability_pastpapers_2_-_2025-a5c687bf.pdf"
+        },
+        {
+          "label": "فاينال احصاء الصيفي 2024 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/stats-final-Probability_pastpapers_-_2024-72d3390e.pdf"
+        },
+        {
+          "label": "فاينال احصاء الصيفي 2025 محلول",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/stats-final-Probability_pastpapers_2025-f4bf0d68.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "احصاء 2025 فصل 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/stats-midterm-Probability_pastpapers_2025_-_1-228a289a.pdf"
+        },
+        {
+          "label": "احصاء ميد 2026 صيفي",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/stats-midterm-Probability_pastpapers_2026-0cefeddc.pdf"
+        },
+        {
+          "label": "احصاء ميد 2026 فصل2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/stats-midterm-Probability_pastpapers_2026_-_2-b10a58eb.pdf"
+        },
+        {
+          "label": "ميد 2023 (فصل1) احصاء",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/stats-midterm-Probability_pastpapers_2023_1-73d0801e.pdf"
+        },
+        {
+          "label": "ميد 2023 (فصل2) احصاء",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/stats-midterm-Probability_pastpapers_2023_2-bf95cfe4.pdf"
+        },
+        {
+          "label": "ميد 2025 الفصل2 (النموذجين)",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/stats-midterm-Probability_pastpapers_2025_-_2-f579c1c4.pdf"
+        },
+        {
+          "label": "ميد 2025 (صيفي)",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/stats-midterm-Probability_pastpapers_2025-058b1226.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "صفر واحد",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/stats-notes-zero_one.pdf"
+        },
+        {
+          "label": "احصاء ملخص محمد فؤاد",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/stats-notes-Probability_Summaries-153b30ab.pdf"
+        },
+        {
+          "label": "احصاء واحتمالات دفتر د.محمد فؤاد",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/stats-notes-Probability_Summaries-56388a4a.pdf"
+        },
+        {
+          "label": "سبارك ملخص القوانين",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/stats-notes-Probability_Summaries-5a0d314c.pdf"
+        }
+      ]
     },
     "technical-writing": {
-      "book": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#technical-writing-book",
-      "final": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#technical-writing-final",
-      "midterm": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#technical-writing-midterm",
-      "notes": "https://so1alsagher.github.io/lagnet-alsanafer/common-materials.html#technical-writing-notes"
+      "book": [
+        {
+          "label": "الأخلاقيات المهنية الجزء 2",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-book-professional-ethics-part-2.pdf",
+          "coverUrl": "/BooksCover/professional-ethics-part-2.webp"
+        },
+        {
+          "label": "الكتابة التقنية الجزء 1",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-book-technical-writing-part-1.pdf",
+          "coverUrl": "/BooksCover/technical-writing-part-1.webp"
+        }
+      ],
+      "final": [
+        {
+          "label": "فاينال 01",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-final-final-01.pdf"
+        },
+        {
+          "label": "فاينال 02",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-final-final-02.pdf"
+        },
+        {
+          "label": "فاينال 03",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-final-final-03.pdf"
+        },
+        {
+          "label": "فاينال 04",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-final-final-04.pdf"
+        },
+        {
+          "label": "فاينال كويزات",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-final-final-quizzes.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "ميد 01",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-midterm-midterm-01.pdf"
+        },
+        {
+          "label": "ميد 02",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-midterm-midterm-02.pdf"
+        },
+        {
+          "label": "ميد 03",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-midterm-midterm-03.pdf"
+        },
+        {
+          "label": "ميد 04",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-midterm-midterm-04.pdf"
+        },
+        {
+          "label": "ميد 05",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-midterm-midterm-05.pdf"
+        },
+        {
+          "label": "ملاحظات ميد مهمة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-midterm-midterm-important-notes.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "كويز عام",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-notes-general-quiz.pdf"
+        },
+        {
+          "label": "كويزات صيفي 2023",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-notes-quizzes-summer-2023.pdf"
+        },
+        {
+          "label": "كويز القسم 02",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-notes-section-02-quiz.pdf"
+        },
+        {
+          "label": "كويز القسم 03",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-notes-section-03-quiz.pdf"
+        },
+        {
+          "label": "كويز القسم 04",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-notes-section-04-quiz.pdf"
+        },
+        {
+          "label": "كويز القسم 08",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-notes-section-08-quiz.pdf"
+        },
+        {
+          "label": "كويز القسم 09",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-notes-section-09-quiz.pdf"
+        },
+        {
+          "label": "كويز القسم 10",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-notes-section-10-quiz.pdf"
+        },
+        {
+          "label": "كويز القسم 11",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-notes-section-11-quiz.pdf"
+        },
+        {
+          "label": "كويز القسم 12",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-notes-section-12-quiz.pdf"
+        },
+        {
+          "label": "كويز القسم 14",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-notes-section-14-quiz.pdf"
+        },
+        {
+          "label": "ملخص الكتابة التقنية شامل",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-notes-technical-writing-full-summary.pdf"
+        },
+        {
+          "label": "كويز الكتابة التقنية",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-notes-technical-writing-quiz.pdf"
+        },
+        {
+          "label": "ملخص الكتابة التقنية الأقسام 1 7",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-notes-technical-writing-sections-1-7-summary.pdf"
+        },
+        {
+          "label": "كتابة كويزات",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-notes-writing-quizzes.pdf"
+        }
+      ]
     }
   },
   "hub": {
