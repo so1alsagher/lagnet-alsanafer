@@ -1,10 +1,11 @@
-import { ArrowRight, Download, FileText, PlayCircle } from 'lucide-react';
+import { useState } from 'react';
+import { ArrowRight, ChevronDown, ChevronLeft, Download, FileText, Folder, PlayCircle } from 'lucide-react';
 import PageShell from './PageShell';
 import { SECTIONS, findCourse } from '../data/courses';
-import { useContent, type MaterialItem, type SectionKey } from '../data/content';
+import { isFolder, useContent, type MaterialItem, type MaterialLink, type SectionKey } from '../data/content';
 import { asset, linkProps } from './utils';
 
-function BookCard({ item }: { item: MaterialItem }) {
+function BookCard({ item }: { item: MaterialLink }) {
   return (
     <a
       href={item.href}
@@ -26,7 +27,7 @@ function BookCard({ item }: { item: MaterialItem }) {
   );
 }
 
-function MaterialButton({ item, section }: { item: MaterialItem; section: SectionKey }) {
+function MaterialButton({ item, section }: { item: MaterialLink; section: SectionKey }) {
   const Icon = section === 'videos' ? PlayCircle : FileText;
   return (
     <a
@@ -42,9 +43,51 @@ function MaterialButton({ item, section }: { item: MaterialItem; section: Sectio
   );
 }
 
+// المجلدات قابلة للفتح والطي، وفيها ملفات أو مجلدات تانية (زي الموقع المرجعي).
+type RenderCtx = {
+  section: SectionKey;
+  open: Record<string, boolean>;
+  toggle: (path: string) => void;
+};
+
+function ItemView({ item, ctx, path }: { item: MaterialItem; ctx: RenderCtx; path: string }) {
+  if (!isFolder(item)) {
+    return ctx.section === 'book'
+      ? <BookCard item={item} />
+      : <MaterialButton item={item} section={ctx.section} />;
+  }
+
+  const expanded = !!ctx.open[path];
+  return (
+    <div className={`sm-folder${path.includes('/') ? ' sm-folder-nested' : ''}`}>
+      <button
+        type="button"
+        className="sm-folder-head"
+        onClick={() => ctx.toggle(path)}
+        aria-expanded={expanded}
+      >
+        <Folder size={18} strokeWidth={2.5} className="shrink-0" aria-hidden="true" />
+        <span className="flex-1 font-bold leading-snug">{item.label}</span>
+        <span className="sm-count">{item.items.length}</span>
+        {expanded
+          ? <ChevronDown size={18} strokeWidth={2.5} className="shrink-0" aria-hidden="true" />
+          : <ChevronLeft size={18} strokeWidth={2.5} className="shrink-0" aria-hidden="true" />}
+      </button>
+      {expanded && (
+        <div className="sm-folder-body">
+          {item.items.map((child, i) => (
+            <ItemView key={`${path}-${i}`} item={child} ctx={ctx} path={`${path}/${i}`} />
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
 // صفحة المادة: كل الملفات ظاهرة مباشرة (كتب بصور غلاف، ملخصات، ميد، فاينال)
 // والضغط على أي ملف بيفتحه للتنزيل بدون ما نروح لصفحة تانية.
 export default function CoursePage({ id }: { id: string }) {
+  const [openFolders, setOpenFolders] = useState<Record<string, boolean>>({});
   const course = findCourse(id);
   const links = useContent().courses[id] ?? {};
 
@@ -56,6 +99,7 @@ export default function CoursePage({ id }: { id: string }) {
     );
   }
 
+  const toggle = (path: string) => setOpenFolders((prev) => ({ ...prev, [path]: !prev[path] }));
   const filled = SECTIONS.filter((s) => (links[s.key] ?? []).length > 0);
 
   return (
@@ -74,6 +118,7 @@ export default function CoursePage({ id }: { id: string }) {
       <div className="flex flex-col gap-12">
         {filled.map((s) => {
           const items = links[s.key] ?? [];
+          const ctx: RenderCtx = { section: s.key, open: openFolders, toggle };
           return (
             <section key={s.key} aria-labelledby={`section-${s.key}`}>
               <div className="sm-section-head">
@@ -82,15 +127,11 @@ export default function CoursePage({ id }: { id: string }) {
               </div>
               <p className="sm-section-desc">{s.desc}</p>
 
-              {s.key === 'book' ? (
-                <div className="sm-books">
-                  {items.map((item, i) => <BookCard key={`${item.href}-${i}`} item={item} />)}
-                </div>
-              ) : (
-                <div className="sm-materials">
-                  {items.map((item, i) => <MaterialButton key={`${item.href}-${i}`} item={item} section={s.key} />)}
-                </div>
-              )}
+              <div className={s.key === 'book' ? 'sm-books' : 'sm-materials'}>
+                {items.map((item, i) => (
+                  <ItemView key={`${s.key}-${i}`} item={item} ctx={ctx} path={`${s.key}-${i}`} />
+                ))}
+              </div>
             </section>
           );
         })}

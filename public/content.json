@@ -156,6 +156,16 @@
           "label": "ملخص أحمد عرفة للتفاضل والتكامل 101",
           "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc1-notes-summary-ahmed-arafa-calculus-101.pdf"
         }
+      ],
+      "videos": [
+        {
+          "label": "د. كامل فليفل",
+          "href": "https://youtube.com/playlist?list=PLSr-OUj6vInvJL5SXMDPjhrg0YEg3ysng&si=0jjX_iMRiflQwHHC"
+        },
+        {
+          "label": "د. عبد اللطيف يوسف",
+          "href": "https://youtube.com/playlist?list=PLVlLjjK9xCyd_8kMA8F2fNmr3LefBxuOy&si=8QQGW2_kXsrAvyS4"
+        }
       ]
     },
     "calc2": {
@@ -239,6 +249,16 @@
         {
           "label": "سلايدات التفاضل والتكامل 2 د. كامل",
           "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/calc2-notes-Calculus2-Slides-Dr-Kamel.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "label": "د. عبد اللطيف يوسف",
+          "href": "https://youtube.com/playlist?list=PLFi1eGgZ7jfW-rAw6mDCNCB-7jCBFPZWu&si=XzlFvUEigBc1Xh5v"
+        },
+        {
+          "label": "د. كامل فليفل",
+          "href": "https://youtube.com/playlist?list=PLSr-OUj6vInu6gHD6q3LBd5jP-3LWuWtc&si=RczgkOV_bNptBzuF"
         }
       ]
     },
@@ -339,6 +359,16 @@
         {
           "label": "سلايدات الكيمياء 1 د. ريم",
           "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-notes-Chemistry1-Slides-Dr-Reem.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "label": "د. ريم",
+          "href": "https://youtube.com/playlist?list=PLFUszXtJ26-4YwfUoCy64U3TUeiLT7sLZ&si=-wbaVMIWTLPRiJXA"
+        },
+        {
+          "label": "مراجعة الميد — د. ريم",
+          "href": "https://youtube.com/playlist?list=PLFUszXtJ26-7BXY4hepzQgQibP6bSc1Vs&si=sB0ZSuKs9YTFTlRC"
         }
       ]
     },
@@ -450,6 +480,16 @@
         {
           "label": "مختبر الكيمياء ملاحظات د. ريم",
           "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/chemistry-lab-notes-Chemistry-Lab-Notes-Dr-Reem.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "label": "د. ريم",
+          "href": "https://youtube.com/playlist?list=PLFUszXtJ26-6-HO1W70DC17Bhmg1vb4T3&si=q-FJHHan1n0UaHpI"
+        },
+        {
+          "label": "د. هبة",
+          "href": "https://youtube.com/playlist?list=PLFUszXtJ26-47CybMirDoAsPaspzgtKAW&si=ux30_zMtoYfoFLrs"
         }
       ]
     },
@@ -603,6 +643,16 @@
           "label": "ملخص ميد أمين سويدان",
           "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/diff-eq1-notes-differential-equations-summarize-summary-mid-ameen-sweedan.pdf"
         }
+      ],
+      "videos": [
+        {
+          "label": "عبد الله عناتي",
+          "href": "https://youtube.com/playlist?list=PLjFOLuN4m9NYzFigTZ28QL4FNiGzi7u8j&si=2RzYqrReneZcXyzB"
+        },
+        {
+          "label": "وسيم عودة",
+          "href": "https://youtube.com/playlist?list=PLwGy02azD1Dw7PNd6jzdYCu_SwawLTQB3&si=8Wgpco1_blf7X4HV"
+        }
       ]
     },
     "engineering-economics": {
@@ -662,6 +712,12 @@
           "label": "ملخص ياسن حسن",
           "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/engineering-economics-notes-summary-yaseen-hassan.pdf"
         }
+      ],
+      "videos": [
+        {
+          "label": "فريق مدني",
+          "href": "https://youtube.com/playlist?list=PLFz-6NJG8G4T2rkx0XLUHbud1iId0v0pp&si=aUhCNs-4Ap8erp8k"
+        }
       ]
     },
     "english-applied1": {
@@ -714,6 +770,12 @@
           "label": "ملخص الإنجليزية 101",
           "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied1-notes-summary-english-101.pdf"
         }
+      ],
+      "videos": [
+        {
+          "label": "د. رغدة الشرباتي",
+          "href": "https://youtube.com/playlist?list=PL2ZbvaoJe0oSXhkaBMp6EuTygRGgAxU5g&si=P7lQBt9BCTraFk97"
+        }
       ]
     },
     "english-applied2": {
@@ -761,6 +823,12 @@
         {
           "label": "معاني المفردات",
           "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/english-applied2-notes-english102_summarize_vocabulary-meanings-b0276e61.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "label": "د. رغدة الشرباتي",
+          "href": "https://youtube.com/playlist?list=PL2ZbvaoJe0oTIivT7eXW0xH6OlhdWFIYp&si=HoR3fwzvHv56c2vj"
         }
       ]
     },
@@ -822,6 +890,10 @@
           "label": "كتاب الابتكار",
           "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-book-Innovation-Textbook.pdf",
           "coverUrl": "/BooksCover/Innovation-Textbook.webp"
+        },
+        {
+          "label": "كتاب الابتكار والريادة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-book-textbook-arabic.pdf"
         }
       ],
       "final": [
@@ -840,6 +912,24 @@
         {
           "label": "فاينال أسئلة مراجعة",
           "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-final-Final-Review-Questions.pdf"
+        },
+        {
+          "label": "سنوات الفاينال",
+          "type": "folder",
+          "items": [
+            {
+              "label": "شاشات الفاينال 2025",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-final-screens-2025.pdf"
+            },
+            {
+              "label": "بنك أسئلة الابتكار والريادة",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-final-question-bank.pdf"
+            }
+          ]
+        },
+        {
+          "label": "بنك أسئلة ريادة الأعمال — ربيع 2023",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-final-question-bank-spring-2023.pdf"
         }
       ],
       "midterm": [
@@ -854,6 +944,24 @@
         {
           "label": "ميد أسئلة مراجعة",
           "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-midterm-Mid-Review-Questions.pdf"
+        },
+        {
+          "label": "سنوات الميد",
+          "type": "folder",
+          "items": [
+            {
+              "label": "شاشات الميد 2025",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-midterm-screens-2025.pdf"
+            },
+            {
+              "label": "أسئلة الابتكار والريادة",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-midterm-questions.pdf"
+            },
+            {
+              "label": "أسئلة مراجعة الميد",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-midterm-review-questions.pdf"
+            }
+          ]
         }
       ],
       "notes": [
@@ -864,6 +972,22 @@
         {
           "label": "ملخص تحليل SWOT",
           "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-notes-SWOT-Analysis-Summary.pdf"
+        },
+        {
+          "label": "ملخص الابتكار والريادة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-notes-course-summary.pdf"
+        },
+        {
+          "label": "ملخص الريادة والابتكار",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-notes-summary-2.pdf"
+        },
+        {
+          "label": "ملخصات مجمّعة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-notes-merged-summary.pdf"
+        },
+        {
+          "label": "أسلوب التحليل الرباعي للسوق (SWOT)",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/innovation-notes-swot-analysis.pdf"
         }
       ]
     },
@@ -942,6 +1066,20 @@
         {
           "label": "الجبر الخطي ملاحظات د. كامل",
           "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/linear-algebra-notes-Linear-Algebra-Notes-Dr-Kamel.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "label": "د. إيمان",
+          "href": "https://youtube.com/playlist?list=PLFUszXtJ26-68uQf4z7S5wjekW1IPIP7I&si=aG7zdf3ct2vVvVYz"
+        },
+        {
+          "label": "أنس أبو زهرة",
+          "href": "https://youtube.com/playlist?list=PLvuToPs04FnD1lFBolGr4ROQaxQ_zyC1c&si=rGJuOrbq_9tOdu5E"
+        },
+        {
+          "label": "فريق CNE",
+          "href": "https://youtube.com/playlist?list=PLJwCQtAhsso8zTABIMUd0-BVAmRRbYsna&si=B4XPNp3lK1aocKQq"
         }
       ]
     },
@@ -1108,6 +1246,16 @@
           "label": "ملخص فيديوهات",
           "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/numerical-notes-summary-videos.pdf"
         }
+      ],
+      "videos": [
+        {
+          "label": "شرح الميد — فريق مدني",
+          "href": "https://youtube.com/playlist?list=PL-_Vu9osHhTRehWrWvTYCeKWJxTbXZfKc&si=f02c1cvlnUQOr5ew"
+        },
+        {
+          "label": "شرح الفاينال — فريق مدني",
+          "href": "https://youtube.com/playlist?list=PL-_Vu9osHhTRgn-daobThwirk71lulg7Q&si=DqcMrSLKT9XXoDCy"
+        }
       ]
     },
     "physics1": {
@@ -1203,6 +1351,16 @@
         {
           "label": "ملخص فيزياء 1",
           "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-notes-physics1_1-d224deec.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "label": "د. أحمد عوض",
+          "href": "https://youtube.com/playlist?list=PLxRkgs4bYI6_CQSgywl7YKsjI6HT_8blD&si=qpyRcGcIU9_nnjDv"
+        },
+        {
+          "label": "م. حسام الزامل",
+          "href": "https://youtube.com/playlist?list=PL1GsKyC4pE5XJ-xd3Uue5F23R07zOEY_h&si=nErmWaaDlG1ECrJf"
         }
       ]
     },
@@ -1316,6 +1474,12 @@
         {
           "label": "ملخص حسام زامل",
           "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics1-lab-notes-Summary-Hussam-Zamel.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "label": "م. حسام الزامل",
+          "href": "https://youtube.com/playlist?list=PL1GsKyC4pE5V61WBjFGUbVRFSiaAHmkYL&si=IzvI6VmHnL9FEZ7u"
         }
       ]
     },
@@ -1456,6 +1620,16 @@
         {
           "label": "سلايدات ملخصات الفيزياء 2 د. وسن الفصل 24",
           "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/physics2-notes-Physics2-Slides-Dr-Wasan-Ch24.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "label": "أنس مجدي",
+          "href": "https://www.youtube.com/playlist?list=PLDrXseE-DVt4"
+        },
+        {
+          "label": "أحمد عوض",
+          "href": "https://youtube.com/playlist?list=PLGfzCRt_uWkeed0GtFGOvXvtkhihL2b2z&si=HRcHAXB3u8EdMUT3"
         }
       ]
     },
@@ -1622,6 +1796,16 @@
           "label": "سلايدات سماح البرمجة",
           "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/programming-notes-slides-samah-programming.pdf"
         }
+      ],
+      "videos": [
+        {
+          "label": "عادل نسيم",
+          "href": "https://youtube.com/playlist?list=PLCInYL3l2AajFAiw4s1U4QbGszcQ-rAb3&si=4wrDl-yF9NA8s0H9"
+        },
+        {
+          "label": "فريق CNE",
+          "href": "https://youtube.com/playlist?list=PLJwCQtAhsso_YNp8gh6b6sMkNJ8XzK9AP&si=WWpyxGq95d-x4Syz"
+        }
       ]
     },
     "statics": {
@@ -1758,6 +1942,16 @@
           "label": "ملخص مراد طرمان",
           "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/statics-notes-statics-summarize-summary-murad-tarman.pdf"
         }
+      ],
+      "videos": [
+        {
+          "label": "د. أحمد عوض",
+          "href": "https://youtube.com/playlist?list=PLxRkgs4bYI6_g5uELRBTxCvF0VVRxVxRZ&si=JH2fln_3Qh3F9OGa"
+        },
+        {
+          "label": "إبراهيم عكة",
+          "href": "https://youtube.com/playlist?list=PLVgrGgkWLpZZBAvvS0I-6JUtCZM_3b-Db&si=pgftWJR2hGKNBeRU"
+        }
       ]
     },
     "stats": {
@@ -1845,6 +2039,12 @@
         {
           "label": "سبارك ملخص القوانين",
           "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/stats-notes-Probability_Summaries-5a0d314c.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "label": "د. محمد فؤاد",
+          "href": "https://youtube.com/playlist?list=PLFUszXtJ26-7Lox-o7iM7J-5SfSrsESsz&si=kHrfjOEnP8YAVCSJ"
         }
       ]
     },
@@ -1969,6 +2169,254 @@
         {
           "label": "كتابة كويزات",
           "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/technical-writing-notes-writing-quizzes.pdf"
+        }
+      ]
+    },
+    "sports-health": {
+      "book": [
+        {
+          "label": "دفتر الرياضة والصحة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/sports-health-book-notebook.pdf"
+        },
+        {
+          "label": "كتاب الرياضة والصحة 2022",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/sports-health-book-textbook-2022.pdf"
+        },
+        {
+          "label": "كتاب الرياضة للجميع",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/sports-health-book-for-everyone.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "ملخص لجنة الرياضة",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/sports-health-notes-committee-summary.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "أسئلة الرياضة والصحة",
+          "type": "folder",
+          "items": [
+            {
+              "label": "الرياضة والصحة — الجزء الأول",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/sports-health-questions-part-1.pdf"
+            },
+            {
+              "label": "الرياضة والصحة — الجزء الثاني",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/sports-health-questions-part-2.pdf"
+            },
+            {
+              "label": "الرياضة والصحة — الجزء الثالث",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/sports-health-questions-part-3.pdf"
+            },
+            {
+              "label": "الرياضة والصحة — الجزء الرابع",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/sports-health-questions-part-4.pdf"
+            },
+            {
+              "label": "الرياضة والصحة — الجزء الخامس",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/sports-health-questions-part-5.png"
+            },
+            {
+              "label": "أسئلة الامتحان الأول (فيرست)",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/sports-health-midterm-first-exam.pdf"
+            },
+            {
+              "label": "بنك أسئلة الرياضة والصحة",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/sports-health-questions-question-bank.pdf"
+            },
+            {
+              "label": "أسئلة مرتبة",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/sports-health-questions-organized.pdf"
+            },
+            {
+              "label": "أسئلة متنوعة في الرياضة والصحة",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/sports-health-questions-misc.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    "rashidun": {
+      "book": [
+        {
+          "label": "كتاب الخلفاء الراشدين",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/rashidun-book-textbook.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "ملخص د. مختار للخلفاء الراشدين",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/rashidun-notes-dr-mukhtar.pdf"
+        },
+        {
+          "label": "الخلفاء الراشدين — ملخص 2020",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/rashidun-notes-2020.pdf"
+        }
+      ],
+      "midterm": [
+        {
+          "label": "بنك الأسئلة",
+          "type": "folder",
+          "items": [
+            {
+              "label": "بنك أسئلة الخلفاء الراشدين",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/rashidun-questions-question-bank.pdf"
+            },
+            {
+              "label": "الامتحان النصفي",
+              "type": "folder",
+              "items": [
+                {
+                  "label": "أسئلة ميد أونلاين — سنوات سابقة",
+                  "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/rashidun-midterm-online-past-years.pdf"
+                },
+                {
+                  "label": "بنك أسئلة الفيرست",
+                  "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/rashidun-midterm-question-bank-first.pdf"
+                },
+                {
+                  "label": "بنك أسئلة السكند",
+                  "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/rashidun-midterm-question-bank-second.pdf"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "final": [
+        {
+          "label": "بنك الأسئلة",
+          "type": "folder",
+          "items": [
+            {
+              "label": "الامتحان النهائي",
+              "type": "folder",
+              "items": [
+                {
+                  "label": "أسئلة الامتحان النهائي",
+                  "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/rashidun-final-questions.pdf"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "islamic-culture": {
+      "book": [
+        {
+          "label": "كتاب الثقافة الإسلامية",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/islamic-culture-book-textbook.pdf"
+        }
+      ],
+      "notes": [
+        {
+          "label": "أسئلة السنوات",
+          "type": "folder",
+          "items": [
+            {
+              "label": "الثقافة الإسلامية — الوحدة الأولى (أسئلة سنوات)",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/islamic-culture-notes-unit-1-past-years.pdf"
+            }
+          ]
+        }
+      ],
+      "midterm": [
+        {
+          "label": "مادة الامتحان النصفي",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/islamic-culture-midterm-material.pdf"
+        }
+      ],
+      "final": [
+        {
+          "label": "مادة الامتحان النهائي",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/islamic-culture-final-material.pdf"
+        }
+      ]
+    },
+    "engineering-operator": {
+      "book": [
+        {
+          "label": "كتاب الورشة النجارة و الديكور",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/workshop-book-Book_Workshop-Carpentry-and-Decor.pdf",
+          "coverUrl": "/BooksCover/Book_Workshop-Carpentry-and-Decor.webp"
+        },
+        {
+          "label": "كتاب الورشة الكهرباء",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/workshop-book-Book_Workshop-Electrical.pdf",
+          "coverUrl": "/BooksCover/Book_Workshop-Electrical.webp"
+        },
+        {
+          "label": "كتاب الورشة الخراطة و التركيب",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/workshop-book-Book_Workshop-Lathe-and-Fitting.pdf",
+          "coverUrl": "/BooksCover/Book_Workshop-Lathe-and-Fitting.webp"
+        },
+        {
+          "label": "كتاب الورشة اللحام",
+          "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/workshop-book-Book_Workshop-Welding.pdf",
+          "coverUrl": "/BooksCover/Book_Workshop-Welding.webp"
+        }
+      ],
+      "notes": [
+        {
+          "label": "ملخصات الورش",
+          "type": "folder",
+          "items": [
+            {
+              "label": "ملخص النجارة",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/workshop-notes-Summary_Carpentry.pdf"
+            },
+            {
+              "label": "ملخص الكهرباء النظرية",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/workshop-notes-Summary_Electrical-Theory.pdf"
+            },
+            {
+              "label": "ملخص الخراطة النظرية",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/workshop-notes-Summary_Lathe-Theory.pdf"
+            },
+            {
+              "label": "ملخص اللحام النظرية",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/workshop-notes-Summary_Welding-Theory.pdf"
+            }
+          ]
+        }
+      ],
+      "final": [
+        {
+          "label": "أوراق الامتحانات السابقة",
+          "type": "folder",
+          "items": [
+            {
+              "label": "أوراق امتحانية سابقة للورشة 1",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/workshop-notes-Past-Papers_Workshop-1.pdf"
+            },
+            {
+              "label": "أوراق امتحانية سابقة للورشة 2",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/workshop-notes-Past-Papers_Workshop-2.pdf"
+            },
+            {
+              "label": "أوراق امتحانية سابقة للورشة 3",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/workshop-notes-Past-Papers_Workshop-3.pdf"
+            },
+            {
+              "label": "أوراق امتحانية سابقة للورشة 4",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/workshop-notes-Past-Papers_Workshop-4.pdf"
+            },
+            {
+              "label": "أوراق امتحانية سابقة للورشة 5",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/workshop-notes-Past-Papers_Workshop-5.pdf"
+            },
+            {
+              "label": "أوراق امتحانية سابقة للورشة 6",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/workshop-notes-Past-Papers_Workshop-6.pdf"
+            },
+            {
+              "label": "أوراق امتحانية سابقة للورشة 7",
+              "href": "https://github.com/so1alsagher/lagnet-alsanafer/releases/download/common-materials-v1/workshop-notes-Past-Papers_Workshop-7.pdf"
+            }
+          ]
         }
       ]
     }

@@ -4,11 +4,14 @@ import { COURSES, LEVELS, SECTIONS, levelOf } from '../data/courses';
 import {
   DEFAULT_CONTENT,
   LIST_TITLES,
+  isFolder,
   mergeContent,
   setContent,
   type Content,
   type LinkItem,
+  type MaterialFolder,
   type MaterialItem,
+  type MaterialLink,
   type ListKey,
   type SectionKey,
 } from '../data/content';
@@ -125,6 +128,22 @@ function cleanHref(v: string): string {
   return 'https://' + t;
 }
 
+function cleanItem(item: MaterialItem, depth = 0): MaterialItem | null {
+  if (isFolder(item)) {
+    const items = item.items
+      .map((child) => cleanItem(child, depth + 1))
+      .filter((child): child is MaterialItem => child !== null);
+    return items.length ? { label: item.label.trim() || 'مجلد', type: 'folder', items } : null;
+  }
+  const href = cleanHref(String(item?.href ?? ''));
+  if (!href) return null;
+  return {
+    label: String(item?.label ?? '').trim(),
+    href,
+    ...(item?.coverUrl ? { coverUrl: cleanHref(String(item.coverUrl)) } : {}),
+  };
+}
+
 function cleanContent(c: Content): Content {
   const courses: Content['courses'] = {};
   Object.entries(c.courses).forEach(([id, links]) => {
@@ -132,12 +151,8 @@ function cleanContent(c: Content): Content {
     Object.entries(links).forEach(([k, items]) => {
       if (!Array.isArray(items)) return;
       const clean = items
-        .map((i) => ({
-          label: String(i?.label ?? '').trim(),
-          href: cleanHref(String(i?.href ?? '')),
-          ...(i?.coverUrl ? { coverUrl: cleanHref(String(i.coverUrl)) } : {}),
-        }))
-        .filter((i) => i.href);
+        .map((i) => cleanItem(i))
+        .filter((i): i is MaterialItem => i !== null);
       if (clean.length) out[k as SectionKey] = clean;
     });
     if (Object.keys(out).length) courses[id] = out;
@@ -481,21 +496,67 @@ function Editor({ session, onLogout }: { session: { token: string; settings: Set
   );
 }
 
-const toLines = (items: MaterialItem[] = []) =>
-  items.map((i) => [i.label, i.href, i.coverUrl ?? ''].join(' | ')).join('\n');
+// صيغة التحرير: «مجلد: الاسم» يفتح مجلد، والأسطر اللي بعده بزيادة مسافة (2) بتكون داخل المجلد.
+// مثال:
+//   مجلد: بنك الأسئلة
+//     سؤال 1 | https://...
+//     مجلد: الميد
+//       سؤال 2 | https://...
+const itemToLines = (item: MaterialItem, indent = 0): string[] => {
+  const pad = ' '.repeat(indent);
+  if (isFolder(item)) {
+    return [pad + 'مجلد: ' + item.label, ...item.items.flatMap((child) => itemToLines(child, indent + 2))];
+  }
+  return [pad + [item.label, item.href, item.coverUrl ?? ''].join(' | ')];
+};
 
-const fromLines = (text: string, previous: MaterialItem[] = []): MaterialItem[] =>
-  text
-    .split('\n')
-    .map((line) => line.split('|').map((part) => part.trim()))
-    .filter((parts) => parts[1])
-    .map(([label, href, coverUrl]) => ({
-      label: label || previous.find((i) => i.href === href)?.label || 'ملف',
-      href,
-      ...(coverUrl || previous.find((i) => i.href === href)?.coverUrl
-        ? { coverUrl: coverUrl || previous.find((i) => i.href === href)?.coverUrl! }
-        : {}),
-    }));
+const toLines = (items: MaterialItem[] = []) => items.flatMap((item) => itemToLines(item)).join('\n');
+
+const findPrevLink = (items: MaterialItem[], href: string): MaterialLink | undefined => {
+  for (const item of items) {
+    if (isFolder(item)) {
+      const found = findPrevLink(item.items, href);
+      if (found) return found;
+    } else if (item.href === href) {
+      return item;
+    }
+  }
+  return undefined;
+};
+
+const fromLines = (text: string, previous: MaterialItem[] = []): MaterialItem[] => {
+  const root: MaterialItem[] = [];
+  const stack: { indent: number; folder: MaterialFolder }[] = [];
+
+  for (const raw of text.split('\n')) {
+    if (!raw.trim()) continue;
+    const indent = raw.match(/^\s*/)?.[0].length ?? 0;
+    const line = raw.trim();
+    const folderMatch = line.match(/^(?:مجلد:|folder:|\[مجلد\])\s*(.+)$/i);
+
+    if (folderMatch) {
+      const folder: MaterialFolder = { label: folderMatch[1].trim() || 'مجلد', type: 'folder', items: [] };
+      while (stack.length && stack[stack.length - 1].indent >= indent) stack.pop();
+      if (stack.length) stack[stack.length - 1].folder.items.push(folder);
+      else root.push(folder);
+      stack.push({ indent, folder });
+      continue;
+    }
+
+    const parts = line.split('|').map((part) => part.trim());
+    if (!parts[1]) continue;
+    const prev = findPrevLink(previous, parts[1]);
+    const link: MaterialLink = {
+      label: parts[0] || prev?.label || 'ملف',
+      href: parts[1],
+      ...((parts[2] || prev?.coverUrl) ? { coverUrl: parts[2] || prev?.coverUrl! } : {}),
+    };
+    while (stack.length && stack[stack.length - 1].indent >= indent) stack.pop();
+    if (stack.length) stack[stack.length - 1].folder.items.push(link);
+    else root.push(link);
+  }
+  return root;
+};
 
 function CoursesTab({ draft, setDraft }: { draft: Content; setDraft: (c: Content) => void }) {
   const [id, setId] = useState(COURSES[0]?.id ?? '');
@@ -522,13 +583,13 @@ function CoursesTab({ draft, setDraft }: { draft: Content; setDraft: (c: Content
         </select>
       </Field>
       {SECTIONS.map((s) => (
-        <Field key={s.key} label={s.title} hint="سطر لكل ملف: الاسم | الرابط | صورة الغلاف (اختياري)">
+        <Field key={s.key} label={s.title} hint="ملف: الاسم | الرابط | الغلاف (اختياري) — أو «مجلد: الاسم» والملفات اللي تحته بمسافتين">
           <textarea
             className="sm-input"
-            rows={Math.max(2, (links[s.key] ?? []).length)}
+            rows={Math.max(3, (links[s.key] ?? []).length * 2)}
             dir="ltr"
             value={toLines(links[s.key])}
-            placeholder={'كتاب المادة | https://...\nملخص | https://... | /BooksCover/cover.webp'}
+            placeholder={'مجلد: بنك الأسئلة\n  سؤال 1 | https://...\n  سؤال 2 | https://... | /BooksCover/cover.webp'}
             onChange={(e) => setDraft({
               ...draft,
               courses: { ...draft.courses, [id]: { ...links, [s.key]: fromLines(e.target.value, links[s.key]) } },

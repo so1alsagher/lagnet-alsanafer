@@ -7,7 +7,15 @@ import { asset } from '../pages/utils';
  * القيم اللي هون هي الافتراضية لو الملف مش موجود أو فيه نقص.
  */
 export type SectionKey = 'book' | 'notes' | 'videos' | 'midterm' | 'final';
-export type MaterialItem = { label: string; href: string; coverUrl?: string };
+
+/** ملف داخل قسم، أو مجلد بيحتوي ملفات/مجلدات تانية (زي تنظيم المواد في الموقع المرجعي). */
+export type MaterialLink = { label: string; href: string; coverUrl?: string };
+export type MaterialFolder = { label: string; type: 'folder'; items: MaterialItem[] };
+export type MaterialItem = MaterialLink | MaterialFolder;
+
+export const isFolder = (item: MaterialItem): item is MaterialFolder =>
+  !!item && 'type' in item && item.type === 'folder';
+
 export type LinkItem = { label: string; href: string; desc?: string };
 export type ListKey = 'majors' | 'exams' | 'uniLinks' | 'otherSites' | 'teachers';
 
@@ -41,6 +49,26 @@ const FALLBACK_LABELS: Record<SectionKey, string> = {
   final: 'فاينال',
 };
 
+// تنظيف عنصر مادة: ملف أو مجلد (بحد أقصى 4 مستويات عشان أي بيانات غلط ما تعلّقش الصفحة)
+function cleanMaterial(raw: unknown, fallback: string, depth = 0): MaterialItem | null {
+  if (!raw || typeof raw !== 'object') return null;
+  const item = raw as Partial<MaterialLink> & Partial<MaterialFolder>;
+  const label = String(item.label ?? fallback);
+  if (depth < 4 && item.type === 'folder' && Array.isArray(item.items)) {
+    const items = item.items
+      .map((child) => cleanMaterial(child, 'ملف', depth + 1))
+      .filter((child): child is MaterialItem => child !== null);
+    return items.length ? { label, type: 'folder', items } : null;
+  }
+  const href = typeof item.href === 'string' ? item.href.trim() : '';
+  if (!href) return null;
+  return {
+    label,
+    href,
+    ...(item.coverUrl ? { coverUrl: String(item.coverUrl) } : {}),
+  };
+}
+
 // دمج ملف المحتوى فوق الافتراضي (وأي حقل ناقص أو غلط بينتجاهل)
 export function mergeContent(raw: unknown): Content {
   const r = (raw && typeof raw === 'object' ? raw : {}) as Partial<Content>;
@@ -52,18 +80,15 @@ export function mergeContent(raw: unknown): Content {
     const out: Partial<Record<SectionKey, MaterialItem[]>> = {};
     Object.entries(sections).forEach(([key, value]) => {
       const k = key as SectionKey;
-      const items = Array.isArray(value)
-        ? value
-        : typeof value === 'string' && value.trim()
-          ? [{ label: FALLBACK_LABELS[k] ?? 'ملف', href: value }]
+      const rawValue: unknown = value;
+      const items = Array.isArray(rawValue)
+        ? rawValue
+        : typeof rawValue === 'string' && rawValue.trim()
+          ? [{ label: FALLBACK_LABELS[k] ?? 'ملف', href: rawValue }]
           : [];
       const clean = items
-        .filter((i) => i && typeof (i as MaterialItem).href === 'string' && (i as MaterialItem).href.trim())
-        .map((i) => ({
-          label: String((i as MaterialItem).label ?? FALLBACK_LABELS[k] ?? 'ملف'),
-          href: String((i as MaterialItem).href),
-          ...((i as MaterialItem).coverUrl ? { coverUrl: String((i as MaterialItem).coverUrl) } : {}),
-        }));
+        .map((i) => cleanMaterial(i, FALLBACK_LABELS[k] ?? 'ملف'))
+        .filter((i): i is MaterialItem => i !== null);
       if (clean.length) out[k] = clean;
     });
     if (Object.keys(out).length) courses[id] = out;
