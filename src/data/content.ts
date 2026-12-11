@@ -7,11 +7,18 @@ import { asset } from '../pages/utils';
  * القيم اللي هون هي الافتراضية لو الملف مش موجود أو فيه نقص.
  */
 export type SectionKey = 'book' | 'notes' | 'videos' | 'midterm' | 'final';
+export type MaterialLink = { label: string; href: string; coverUrl?: string };
+export type MaterialFolder = { label: string; type: 'folder'; items: MaterialItem[] };
+export type MaterialItem = MaterialLink | MaterialFolder;
+
+export const isFolder = (item: MaterialItem): item is MaterialFolder =>
+  !!item && 'type' in item && item.type === 'folder';
+
 export type LinkItem = { label: string; href: string; desc?: string; icon?: string };
 export type ListKey = 'majors' | 'exams' | 'uniLinks' | 'otherSites' | 'teachers';
 
 export type Content = {
-  courses: Record<string, Partial<Record<SectionKey, string>>>;
+  courses: Record<string, Partial<Record<SectionKey, MaterialItem[]>>>;
   hub: { moodle: string; portal: string };
   social: { youtube: string; whatsapp: string; instagram: string; facebook: string };
   lists: Record<ListKey, LinkItem[]>;
