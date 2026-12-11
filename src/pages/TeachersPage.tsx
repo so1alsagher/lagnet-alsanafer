@@ -1,5 +1,136 @@
-import ListPage from './ListPage';
+import { useMemo, useState } from 'react';
+import { Search, UserRound } from 'lucide-react';
+import PageShell from './PageShell';
+import LinkList from './LinkList';
+import { GROUPS, RANK_LABEL, TEACHERS, type GroupKey, type Teacher } from '../data/faculty';
+import { LIST_TITLES, useContent } from '../data/content';
+
+// تطبيع للبحث: يتجاهل التشكيل والهمزات والتاء المربوطة
+const norm = (s: string) =>
+  s
+    .replace(/[\u064B-\u065F\u0670\u0640]/g, '')
+    .replace(/[أإآٱ]/g, 'ا')
+    .replace(/ى/g, 'ي')
+    .replace(/ة/g, 'ه')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .toLowerCase();
+
+type Tab = 'all' | GroupKey;
+
+function Card({ t }: { t: Teacher }) {
+  return (
+    <li className="t-card">
+      <span className="t-avatar" aria-hidden="true">
+        <UserRound size={26} strokeWidth={2} />
+      </span>
+      <span className="t-body">
+        <span className="t-name">
+          {t.rank === 'prof' ? 'أ.د. ' : 'د. '}
+          {t.name}
+        </span>
+        <span className="t-meta">{RANK_LABEL[t.rank]}</span>
+        {t.role && <span className="t-role">{t.role}</span>}
+      </span>
+    </li>
+  );
+}
 
 export default function TeachersPage() {
-  return <ListPage listKey="teachers" subtitle="ابحث عن المدرس بالاسم أو بالقسم." search />;
+  const { lists } = useContent();
+  const [tab, setTab] = useState<Tab>('all');
+  const [q, setQ] = useState('');
+
+  const counts = useMemo(() => {
+    const c: Record<Tab, number> = { all: TEACHERS.length, eng: 0, sci: 0, hum: 0 };
+    TEACHERS.forEach((t) => (c[t.group] += 1));
+    return c;
+  }, []);
+
+  const query = norm(q);
+  const shown = useMemo(
+    () =>
+      TEACHERS.filter(
+        (t) =>
+          (tab === 'all' || t.group === tab) &&
+          (!query || norm(`${t.name} ${RANK_LABEL[t.rank]} ${t.dept} ${t.role ?? ''}`).includes(query)),
+      ),
+    [tab, query],
+  );
+
+  const tabs: { key: Tab; label: string }[] = [{ key: 'all', label: 'الكل' }, ...GROUPS.map((g) => ({ key: g.key as Tab, label: g.title }))];
+
+  return (
+    <PageShell wide title={LIST_TITLES.teachers} subtitle="أعضاء هيئة التدريس (الدكاترة) في كلية الهندسة التكنولوجية، مقسمين حسب الأقسام.">
+      {/* الفلتر فوق مربع البحث */}
+      <div className="sm-tabs" role="tablist" aria-label="تصنيف الدكاترة">
+        {tabs.map((t) => (
+          <button
+            key={t.key}
+            type="button"
+            role="tab"
+            aria-selected={tab === t.key}
+            className={`sm-tab${tab === t.key ? ' is-active' : ''}`}
+            onClick={() => setTab(t.key)}
+          >
+            {t.label}
+            <span className="sm-tab-count">{counts[t.key]}</span>
+          </button>
+        ))}
+      </div>
+
+      <div className="t-search">
+        <Search size={20} strokeWidth={2.25} className="t-search-icon" aria-hidden="true" />
+        <input
+          type="search"
+          className="sm-input t-search-input"
+          value={q}
+          onChange={(e) => setQ(e.target.value)}
+          placeholder="ابحث بالاسم أو القسم..."
+          aria-label="بحث عن دكتور"
+        />
+      </div>
+      <p className="t-count" aria-live="polite">
+        {shown.length} نتيجة
+      </p>
+
+      {shown.length === 0 && <p className="py-10 text-center font-semibold">ما في نتائج مطابقة.</p>}
+
+      {GROUPS.map((g) => {
+        const inGroup = shown.filter((t) => t.group === g.key);
+        if (!inGroup.length) return null;
+        const depts = Array.from(new Set(inGroup.map((t) => t.dept)));
+        return (
+          <section key={g.key} className="t-group" aria-label={g.title}>
+            <h2 className="t-group-title">
+              {g.title}
+              <span className="sm-tab-count">{inGroup.length}</span>
+            </h2>
+            {depts.map((d) => (
+              <div key={d}>
+                {(g.key === 'eng' || depts.length > 1) && <h3 className="t-dept">{d}</h3>}
+                <ul className="t-grid">
+                  {inGroup
+                    .filter((t) => t.dept === d)
+                    .map((t) => (
+                      <Card key={`${d}-${t.name}`} t={t} />
+                    ))}
+                </ul>
+              </div>
+            ))}
+          </section>
+        );
+      })}
+
+      {lists.teachers.length > 0 && (
+        <div className="mt-10">
+          <h2 className="t-group-title">إضافات أخرى</h2>
+          <LinkList items={lists.teachers} />
+        </div>
+      )}
+      <p className="mt-8 text-sm font-semibold" style={{ color: 'var(--sm-mid)' }}>
+        المصدر: موقع جامعة البلقاء التطبيقية - صفحات أقسام كلية الهندسة التكنولوجية. القائمة تشمل حملة الدكتوراه فقط وقد تتغير.
+      </p>
+    </PageShell>
+  );
 }

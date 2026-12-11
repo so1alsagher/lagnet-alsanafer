@@ -2,6 +2,8 @@ import { useEffect, useState } from 'react';
 import Header from './Header';
 import Footer from './Footer';
 import ToonHub from './ToonHub';
+import Hero from './Hero';
+import Reveal from './Reveal';
 import MaterialsPage from './pages/MaterialsPage';
 import MajorsPage from './pages/MajorsPage';
 import ExamsPage from './pages/ExamsPage';
@@ -26,6 +28,18 @@ const ROUTES: Record<string, () => JSX.Element> = {
   '#/about': AboutPage,
 };
 
+// الصفحة الرئيسية: الهيرو أول، وبس تنزل شوي بتظهر الأيقونات اللي بتلف بتأثير fade in
+function Home() {
+  return (
+    <>
+      <Hero />
+      <Reveal id="explore">
+        <ToonHub />
+      </Reveal>
+    </>
+  );
+}
+
 export default function App() {
   const [route, setRoute] = useState(window.location.hash);
 
@@ -46,7 +60,7 @@ export default function App() {
   return (
     <>
       <Header route={route} />
-      {courseId ? <CoursePage id={courseId} /> : Page ? <Page /> : <ToonHub />}
+      {courseId ? <CoursePage id={courseId} /> : Page ? <Page /> : <Home />}
       <Footer />
     </>
   );

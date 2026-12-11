@@ -1,17 +1,14 @@
 import { useEffect, useMemo, useState } from 'react';
 import { ArrowDown, ArrowUp, Lock, LogOut, Plus, Save, Trash2 } from 'lucide-react';
 import { COURSES, LEVELS, SECTIONS, levelOf } from '../data/courses';
+import { LINK_ICONS } from '../icons';
 import {
   DEFAULT_CONTENT,
   LIST_TITLES,
-  isFolder,
   mergeContent,
   setContent,
   type Content,
   type LinkItem,
-  type MaterialFolder,
-  type MaterialItem,
-  type MaterialLink,
   type ListKey,
   type SectionKey,
 } from '../data/content';
@@ -128,32 +125,13 @@ function cleanHref(v: string): string {
   return 'https://' + t;
 }
 
-function cleanItem(item: MaterialItem, depth = 0): MaterialItem | null {
-  if (isFolder(item)) {
-    const items = item.items
-      .map((child) => cleanItem(child, depth + 1))
-      .filter((child): child is MaterialItem => child !== null);
-    return items.length ? { label: item.label.trim() || 'مجلد', type: 'folder', items } : null;
-  }
-  const href = cleanHref(String(item?.href ?? ''));
-  if (!href) return null;
-  return {
-    label: String(item?.label ?? '').trim(),
-    href,
-    ...(item?.coverUrl ? { coverUrl: cleanHref(String(item.coverUrl)) } : {}),
-  };
-}
-
 function cleanContent(c: Content): Content {
   const courses: Content['courses'] = {};
   Object.entries(c.courses).forEach(([id, links]) => {
-    const out: Partial<Record<SectionKey, MaterialItem[]>> = {};
-    Object.entries(links).forEach(([k, items]) => {
-      if (!Array.isArray(items)) return;
-      const clean = items
-        .map((i) => cleanItem(i))
-        .filter((i): i is MaterialItem => i !== null);
-      if (clean.length) out[k as SectionKey] = clean;
+    const out: Partial<Record<SectionKey, string>> = {};
+    Object.entries(links).forEach(([k, v]) => {
+      const h = cleanHref(v ?? '');
+      if (h) out[k as SectionKey] = h;
     });
     if (Object.keys(out).length) courses[id] = out;
   });
@@ -161,7 +139,12 @@ function cleanContent(c: Content): Content {
   (Object.keys(lists) as ListKey[]).forEach((k) => {
     lists[k] = lists[k]
       .filter((i) => i.label.trim())
-      .map((i) => ({ label: i.label.trim(), href: cleanHref(i.href), ...(i.desc?.trim() ? { desc: i.desc.trim() } : {}) }));
+      .map((i) => ({
+        label: i.label.trim(),
+        href: cleanHref(i.href),
+        ...(i.desc?.trim() ? { desc: i.desc.trim() } : {}),
+        ...(i.icon ? { icon: i.icon } : {}),
+      }));
   });
   return {
     courses,
@@ -496,75 +479,10 @@ function Editor({ session, onLogout }: { session: { token: string; settings: Set
   );
 }
 
-// صيغة التحرير: «مجلد: الاسم» يفتح مجلد، والأسطر اللي بعده بزيادة مسافة (2) بتكون داخل المجلد.
-// مثال:
-//   مجلد: بنك الأسئلة
-//     سؤال 1 | https://...
-//     مجلد: الميد
-//       سؤال 2 | https://...
-const itemToLines = (item: MaterialItem, indent = 0): string[] => {
-  const pad = ' '.repeat(indent);
-  if (isFolder(item)) {
-    return [pad + 'مجلد: ' + item.label, ...item.items.flatMap((child) => itemToLines(child, indent + 2))];
-  }
-  return [pad + [item.label, item.href, item.coverUrl ?? ''].join(' | ')];
-};
-
-const toLines = (items: MaterialItem[] = []) => items.flatMap((item) => itemToLines(item)).join('\n');
-
-const findPrevLink = (items: MaterialItem[], href: string): MaterialLink | undefined => {
-  for (const item of items) {
-    if (isFolder(item)) {
-      const found = findPrevLink(item.items, href);
-      if (found) return found;
-    } else if (item.href === href) {
-      return item;
-    }
-  }
-  return undefined;
-};
-
-const fromLines = (text: string, previous: MaterialItem[] = []): MaterialItem[] => {
-  const root: MaterialItem[] = [];
-  const stack: { indent: number; folder: MaterialFolder }[] = [];
-
-  for (const raw of text.split('\n')) {
-    if (!raw.trim()) continue;
-    const indent = raw.match(/^\s*/)?.[0].length ?? 0;
-    const line = raw.trim();
-    const folderMatch = line.match(/^(?:مجلد:|folder:|\[مجلد\])\s*(.+)$/i);
-
-    if (folderMatch) {
-      const folder: MaterialFolder = { label: folderMatch[1].trim() || 'مجلد', type: 'folder', items: [] };
-      while (stack.length && stack[stack.length - 1].indent >= indent) stack.pop();
-      if (stack.length) stack[stack.length - 1].folder.items.push(folder);
-      else root.push(folder);
-      stack.push({ indent, folder });
-      continue;
-    }
-
-    const parts = line.split('|').map((part) => part.trim());
-    if (!parts[1]) continue;
-    const prev = findPrevLink(previous, parts[1]);
-    const link: MaterialLink = {
-      label: parts[0] || prev?.label || 'ملف',
-      href: parts[1],
-      ...((parts[2] || prev?.coverUrl) ? { coverUrl: parts[2] || prev?.coverUrl! } : {}),
-    };
-    while (stack.length && stack[stack.length - 1].indent >= indent) stack.pop();
-    if (stack.length) stack[stack.length - 1].folder.items.push(link);
-    else root.push(link);
-  }
-  return root;
-};
-
 function CoursesTab({ draft, setDraft }: { draft: Content; setDraft: (c: Content) => void }) {
   const [id, setId] = useState(COURSES[0]?.id ?? '');
   const links = draft.courses[id] ?? {};
-  const filled = useMemo(
-    () => Object.values(draft.courses).filter((l) => Object.values(l).some((items) => (items ?? []).length > 0)).length,
-    [draft.courses],
-  );
+  const filled = useMemo(() => Object.values(draft.courses).filter((l) => Object.values(l).some(Boolean)).length, [draft.courses]);
 
   return (
     <div className="grid gap-4">
@@ -574,7 +492,7 @@ function CoursesTab({ draft, setDraft }: { draft: Content; setDraft: (c: Content
             <optgroup key={lv.key} label={lv.title}>
               {COURSES.filter((c) => levelOf(c.id) === lv.key).map((c) => (
                 <option key={c.id} value={c.id}>
-                  {Object.values(draft.courses[c.id] ?? {}).some((items) => (items ?? []).length > 0) ? '✓ ' : ''}
+                  {Object.values(draft.courses[c.id] ?? {}).some(Boolean) ? '✓ ' : ''}
                   {c.name}
                 </option>
               ))}
@@ -583,17 +501,13 @@ function CoursesTab({ draft, setDraft }: { draft: Content; setDraft: (c: Content
         </select>
       </Field>
       {SECTIONS.map((s) => (
-        <Field key={s.key} label={s.title} hint="ملف: الاسم | الرابط | الغلاف (اختياري) — أو «مجلد: الاسم» والملفات اللي تحته بمسافتين">
-          <textarea
+        <Field key={s.key} label={s.title}>
+          <input
             className="sm-input"
-            rows={Math.max(3, (links[s.key] ?? []).length * 2)}
             dir="ltr"
-            value={toLines(links[s.key])}
-            placeholder={'مجلد: بنك الأسئلة\n  سؤال 1 | https://...\n  سؤال 2 | https://... | /BooksCover/cover.webp'}
-            onChange={(e) => setDraft({
-              ...draft,
-              courses: { ...draft.courses, [id]: { ...links, [s.key]: fromLines(e.target.value, links[s.key]) } },
-            })}
+            value={links[s.key] ?? ''}
+            placeholder="https://..."
+            onChange={(e) => setDraft({ ...draft, courses: { ...draft.courses, [id]: { ...links, [s.key]: e.target.value } } })}
           />
         </Field>
       ))}
@@ -620,6 +534,15 @@ function ListTab({ listKey, draft, setDraft }: { listKey: ListKey; draft: Conten
         <div key={i} className="sm-card" style={{ display: 'grid', gap: 10, boxShadow: 'none' }}>
           <input className="sm-input" value={it.label} onChange={(e) => update(i, { label: e.target.value })} placeholder="الاسم" />
           <input className="sm-input" value={it.desc ?? ''} onChange={(e) => update(i, { desc: e.target.value })} placeholder="وصف قصير (اختياري)" />
+          {listKey === 'uniLinks' && (
+            <select className="sm-input" value={it.icon ?? 'link'} onChange={(e) => update(i, { icon: e.target.value })} aria-label="الأيقونة">
+              {Object.entries(LINK_ICONS).map(([k, v]) => (
+                <option key={k} value={k}>
+                  {'الأيقونة: ' + v.label}
+                </option>
+              ))}
+            </select>
+          )}
           <input className="sm-input" dir="ltr" value={it.href} onChange={(e) => update(i, { href: e.target.value })} placeholder="https://..." />
           <div className="flex gap-2">
             <button type="button" className="sm-btn sm-btn-ghost" style={{ padding: '6px 12px' }} onClick={() => move(i, -1)} aria-label="فوق">

@@ -27,12 +27,12 @@ export default function Header({ route }: { route: string }) {
       className="sm-header sticky top-0 z-[100] w-full"
       style={{ fontFamily: "'Cairo', sans-serif", height: 'var(--header-h)', boxSizing: 'border-box' }}
     >
-      <div className="mx-auto flex h-full max-w-7xl items-center justify-between px-4 sm:px-8">
+      <div className="flex h-full w-full items-center justify-between ps-3 pe-4 sm:ps-4 sm:pe-8">
         {/* اليمين: الشعار (يرجّع للرئيسية) + الروابط */}
         <div className="flex items-center gap-6">
           <a href="#/" aria-label="لجنة السنافر - الصفحة الرئيسية" className="flex items-center">
             <img
-              src={asset('/logo.png')}
+              src={asset('/logo.svg')}
               alt="لجنة السنافر"
               draggable={false}
               style={{ height: 'calc(var(--header-h) - 20px)', width: 'auto' }}
