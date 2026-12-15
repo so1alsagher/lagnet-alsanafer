@@ -1,4 +1,4 @@
-import { ArrowRight, BookOpen, Building2, GraduationCap } from 'lucide-react';
+import { ArrowRight, BookOpen, Building2, Clock, GraduationCap, Briefcase, ListChecks } from 'lucide-react';
 import PageShell from './PageShell';
 import { findMajor, type DegreeKey } from '../data/faculty';
 
@@ -23,10 +23,11 @@ export default function MajorPage({ id }: { id: string }) {
   }
 
   const { major, degree } = found;
-  const rows: { label: string; value: string; icon: typeof BookOpen }[] = [
-    { label: 'اسم التخصص', value: major.name, icon: GraduationCap },
-    { label: 'الدرجة العلمية', value: DEGREE_LABEL[degree.key], icon: BookOpen },
-    ...(major.dept ? [{ label: 'القسم', value: major.dept, icon: Building2 }] : []),
+  const rows: { label: string; value: string }[] = [
+    { label: 'اسم التخصص', value: major.name },
+    { label: 'الدرجة العلمية', value: DEGREE_LABEL[degree.key] },
+    ...(major.dept ? [{ label: 'القسم', value: major.dept }] : []),
+    { label: 'عدد الساعات المعتمدة', value: major.hours },
   ];
 
   return (
@@ -61,6 +62,40 @@ export default function MajorPage({ id }: { id: string }) {
           <h3 className="text-lg font-extrabold" style={{ color: 'var(--sm-navy)' }}>عن التخصص</h3>
           <p className="mt-2 font-semibold leading-8" style={{ color: 'var(--sm-navy)' }}>{major.desc}</p>
         </div>
+
+        <div className="mt-6">
+          <h3 className="text-lg font-extrabold flex items-center gap-2" style={{ color: 'var(--sm-navy)' }}>
+            <ListChecks size={20} strokeWidth={2.2} aria-hidden="true" />
+            أهم المحاور والمواضيع
+          </h3>
+          <ul className="mt-3 grid gap-2 sm:grid-cols-2" style={{ listStyle: 'none', padding: 0, margin: 0, marginTop: '0.75rem' }}>
+            {major.topics.map((t) => (
+              <li key={t} className="font-semibold" style={{ color: 'var(--sm-navy)', display: 'flex', gap: '8px', alignItems: 'flex-start' }}>
+                <span aria-hidden="true" style={{ color: 'var(--sm-blue)', fontWeight: 900 }}>•</span>
+                <span>{t}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div className="mt-6">
+          <h3 className="text-lg font-extrabold flex items-center gap-2" style={{ color: 'var(--sm-navy)' }}>
+            <Briefcase size={20} strokeWidth={2.2} aria-hidden="true" />
+            مجالات العمل المحتملة
+          </h3>
+          <ul className="mt-3 grid gap-2 sm:grid-cols-2" style={{ listStyle: 'none', padding: 0, margin: 0, marginTop: '0.75rem' }}>
+            {major.careers.map((c) => (
+              <li key={c} className="font-semibold" style={{ color: 'var(--sm-navy)', display: 'flex', gap: '8px', alignItems: 'flex-start' }}>
+                <span aria-hidden="true" style={{ color: 'var(--sm-blue)', fontWeight: 900 }}>•</span>
+                <span>{c}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <p className="mt-6 text-sm font-semibold" style={{ color: 'var(--sm-mid)' }}>
+          * الساعات المعتمدة والمحاور قد تختلف حسب الخطة الدراسية المعتمدة؛ للمعلومة الرسمية راجع صفحة القسم/الخطة على موقع الجامعة.
+        </p>
       </section>
     </PageShell>
   );
