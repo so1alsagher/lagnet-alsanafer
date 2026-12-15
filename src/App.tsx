@@ -11,6 +11,7 @@ import UniLinksPage from './pages/UniLinksPage';
 import OtherSitesPage from './pages/OtherSitesPage';
 import MapPage from './pages/MapPage';
 import TeachersPage from './pages/TeachersPage';
+import TeacherPage from './pages/TeacherPage';
 import AboutPage from './pages/AboutPage';
 import CoursePage from './pages/CoursePage';
 import AdminPage from './pages/AdminPage';
@@ -56,11 +57,12 @@ export default function App() {
   if (route === '#/admin') return <AdminPage />;
 
   const Page = ROUTES[route];
-  const courseId = route.startsWith('#/course/') ? decodeURIComponent(route.slice(9)) : null;
+  const courseId = route.startsWith('#/course/') ? decodeURIComponent(route.slice('#/course/'.length)) : null;
+  const teacherName = route.startsWith('#/teacher/') ? decodeURIComponent(route.slice('#/teacher/'.length)) : null;
   return (
     <>
       <Header route={route} />
-      {courseId ? <CoursePage id={courseId} /> : Page ? <Page /> : <Home />}
+      {teacherName ? <TeacherPage name={teacherName} /> : courseId ? <CoursePage id={courseId} /> : Page ? <Page /> : <Home />}
       <Footer />
     </>
   );
