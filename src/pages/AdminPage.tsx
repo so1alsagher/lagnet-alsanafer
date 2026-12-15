@@ -5,11 +5,13 @@ import { LINK_ICONS } from '../icons';
 import {
   DEFAULT_CONTENT,
   LIST_TITLES,
+  isFolder,
   mergeContent,
   setContent,
   type Content,
   type LinkItem,
   type ListKey,
+  type MaterialItem,
   type SectionKey,
 } from '../data/content';
 
@@ -125,13 +127,35 @@ function cleanHref(v: string): string {
   return 'https://' + t;
 }
 
+function cleanMaterialItems(items: MaterialItem[]): MaterialItem[] {
+  return items
+    .map((item): MaterialItem | null => {
+      if (isFolder(item)) {
+        const label = item.label.trim();
+        const children = cleanMaterialItems(item.items ?? []);
+        return label ? { label, type: 'folder', items: children } : null;
+      }
+      const href = cleanHref(item.href ?? '');
+      const label = item.label.trim();
+      if (!href && !label) return null;
+      return {
+        label: label || href,
+        href,
+        ...(item.coverUrl?.trim() ? { coverUrl: item.coverUrl.trim() } : {}),
+      };
+    })
+    .filter((x): x is MaterialItem => x !== null);
+}
+
 function cleanContent(c: Content): Content {
   const courses: Content['courses'] = {};
   Object.entries(c.courses).forEach(([id, links]) => {
-    const out: Partial<Record<SectionKey, string>> = {};
+    const out: Partial<Record<SectionKey, MaterialItem[]>> = {};
     Object.entries(links).forEach(([k, v]) => {
-      const h = cleanHref(v ?? '');
-      if (h) out[k as SectionKey] = h;
+      if (Array.isArray(v)) {
+        const cleaned = cleanMaterialItems(v);
+        if (cleaned.length) out[k as SectionKey] = cleaned;
+      }
     });
     if (Object.keys(out).length) courses[id] = out;
   });
@@ -479,10 +503,57 @@ function Editor({ session, onLogout }: { session: { token: string; settings: Set
   );
 }
 
+function serializeMaterials(items: MaterialItem[] = [], indent = ''): string {
+  return items
+    .map((item) => {
+      if (isFolder(item)) {
+        const head = `${indent}مجلد: ${item.label}`;
+        const body = serializeMaterials(item.items ?? [], indent + '  ');
+        return body ? `${head}\n${body}` : head;
+      }
+      const parts = [item.label, item.href, item.coverUrl].filter(Boolean);
+      return `${indent}${parts.join(' | ')}`;
+    })
+    .join('\n');
+}
+
+function parseMaterials(text: string): MaterialItem[] {
+  const root: MaterialItem[] = [];
+  const stack: { indent: number; items: MaterialItem[] }[] = [{ indent: -1, items: root }];
+
+  for (const rawLine of text.split('\n')) {
+    if (!rawLine.trim()) continue;
+    const indent = rawLine.match(/^ */)?.[0].length ?? 0;
+    const line = rawLine.trim();
+
+    while (stack.length > 1 && indent <= stack[stack.length - 1].indent) {
+      stack.pop();
+    }
+    const target = stack[stack.length - 1].items;
+
+    if (line.startsWith('مجلد:')) {
+      const folder: MaterialItem = { label: line.slice(5).trim(), type: 'folder', items: [] };
+      target.push(folder);
+      stack.push({ indent, items: folder.items });
+    } else {
+      const [label = '', href = '', coverUrl = ''] = line.split('|').map((s) => s.trim());
+      target.push({
+        label: href ? label : '',
+        href: href || label,
+        ...(coverUrl ? { coverUrl } : {}),
+      });
+    }
+  }
+  return root;
+}
+
 function CoursesTab({ draft, setDraft }: { draft: Content; setDraft: (c: Content) => void }) {
   const [id, setId] = useState(COURSES[0]?.id ?? '');
   const links = draft.courses[id] ?? {};
-  const filled = useMemo(() => Object.values(draft.courses).filter((l) => Object.values(l).some(Boolean)).length, [draft.courses]);
+  const filled = useMemo(
+    () => Object.values(draft.courses).filter((l) => Object.values(l).some((v) => Array.isArray(v) && v.length > 0)).length,
+    [draft.courses],
+  );
 
   return (
     <div className="grid gap-4">
@@ -492,7 +563,7 @@ function CoursesTab({ draft, setDraft }: { draft: Content; setDraft: (c: Content
             <optgroup key={lv.key} label={lv.title}>
               {COURSES.filter((c) => levelOf(c.id) === lv.key).map((c) => (
                 <option key={c.id} value={c.id}>
-                  {Object.values(draft.courses[c.id] ?? {}).some(Boolean) ? '✓ ' : ''}
+                  {Object.values(draft.courses[c.id] ?? {}).some((v) => Array.isArray(v) && v.length > 0) ? '✓ ' : ''}
                   {c.name}
                 </option>
               ))}
@@ -501,13 +572,22 @@ function CoursesTab({ draft, setDraft }: { draft: Content; setDraft: (c: Content
         </select>
       </Field>
       {SECTIONS.map((s) => (
-        <Field key={s.key} label={s.title}>
-          <input
+        <Field key={s.key} label={s.title} hint="سطر لكل ملف: الاسم | الرابط (أو مجلد: الاسم والملفات تحته بمسافتين).">
+          <textarea
             className="sm-input"
             dir="ltr"
-            value={links[s.key] ?? ''}
-            placeholder="https://..."
-            onChange={(e) => setDraft({ ...draft, courses: { ...draft.courses, [id]: { ...links, [s.key]: e.target.value } } })}
+            rows={4}
+            value={serializeMaterials(links[s.key])}
+            placeholder="الاسم | https://..."
+            onChange={(e) =>
+              setDraft({
+                ...draft,
+                courses: {
+                  ...draft.courses,
+                  [id]: { ...links, [s.key]: parseMaterials(e.target.value) },
+                },
+              })
+            }
           />
         </Field>
       ))}

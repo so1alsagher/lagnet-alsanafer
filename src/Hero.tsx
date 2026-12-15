@@ -36,8 +36,8 @@ export default function Hero() {
       <svg className="hero-blob" viewBox="0 0 420 300" aria-hidden="true">
         <path d="M0 0h420c-30 60-120 70-170 120S150 280 40 290L0 300Z" fill="#cfe3fb" />
       </svg>
-      <svg className="hero-corner" viewBox="0 0 220 170" aria-hidden="true">
-        <path d="M0 170V40c70 6 150 50 190 130Z" fill="#2f7fd9" />
+      <svg className="hero-corner" viewBox="0 0 220 380" aria-hidden="true">
+        <circle cx="0" cy="190" r="190" fill="#2f7fd9" />
       </svg>
       <svg className="hero-bgcap" viewBox="0 0 120 90" aria-hidden="true">
         <Cap fill="#d3e5fa" dark="#c5dcf6" tassel="#c5dcf6" />
@@ -49,6 +49,7 @@ export default function Hero() {
       </svg>
       <div className="hero-dots hero-dots-a" aria-hidden="true" />
       <div className="hero-dots hero-dots-b" aria-hidden="true" />
+      <div className="hero-dots-seam" aria-hidden="true" />
 
       <div className="hero-inner">
         {/* النص */}

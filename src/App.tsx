@@ -11,7 +11,6 @@ import UniLinksPage from './pages/UniLinksPage';
 import OtherSitesPage from './pages/OtherSitesPage';
 import MapPage from './pages/MapPage';
 import TeachersPage from './pages/TeachersPage';
-import TeacherPage from './pages/TeacherPage';
 import AboutPage from './pages/AboutPage';
 import CoursePage from './pages/CoursePage';
 import AdminPage from './pages/AdminPage';
@@ -31,13 +30,14 @@ const ROUTES: Record<string, () => JSX.Element> = {
 
 // الصفحة الرئيسية: الهيرو أول، وبس تنزل شوي بتظهر الأيقونات اللي بتلف بتأثير fade in
 function Home() {
+  const [hubBg, setHubBg] = useState('#E3F2FE');
   return (
-    <>
+    <div className="home-combined" style={{ '--hub-bg': hubBg } as React.CSSProperties}>
       <Hero />
       <Reveal id="explore">
-        <ToonHub />
+        <ToonHub onBgChange={setHubBg} />
       </Reveal>
-    </>
+    </div>
   );
 }
 
@@ -57,12 +57,11 @@ export default function App() {
   if (route === '#/admin') return <AdminPage />;
 
   const Page = ROUTES[route];
-  const courseId = route.startsWith('#/course/') ? decodeURIComponent(route.slice('#/course/'.length)) : null;
-  const teacherName = route.startsWith('#/teacher/') ? decodeURIComponent(route.slice('#/teacher/'.length)) : null;
+  const courseId = route.startsWith('#/course/') ? decodeURIComponent(route.slice(9)) : null;
   return (
     <>
       <Header route={route} />
-      {teacherName ? <TeacherPage name={teacherName} /> : courseId ? <CoursePage id={courseId} /> : Page ? <Page /> : <Home />}
+      {courseId ? <CoursePage id={courseId} /> : Page ? <Page /> : <Home />}
       <Footer />
     </>
   );

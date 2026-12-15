@@ -6,4 +6,8 @@ export default defineConfig({
   // (and also when opening the preview locally).
   base: './',
   plugins: [react()],
+  server: {
+    host: '0.0.0.0',
+    port: 3000,
+  },
 });

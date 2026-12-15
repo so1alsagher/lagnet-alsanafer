@@ -91,7 +91,7 @@ function roleForOffset(d: number): Role {
   return 'back';
 }
 
-export default function ToonHub() {
+export default function ToonHub({ onBgChange }: { onBgChange?: (bg: string) => void }) {
   const { hub } = useContent();
   const hrefOf = (it: Item) => (it.id === 'moodle' ? hub.moodle : it.id === 'portal' ? hub.portal : it.href) || '#';
 
@@ -231,15 +231,18 @@ export default function ToonHub() {
 
   const active = ITEMS[activeIndex];
 
+  useEffect(() => {
+    onBgChange?.(active.bg);
+  }, [active.bg, onBgChange]);
+
   return (
     <div
       dir="rtl"
       lang="ar"
-      className="sm-page sm-dots w-full"
+      className="sm-page w-full home-hub"
       style={{
-        backgroundColor: active.bg,
+        backgroundColor: 'transparent',
         backgroundImage: 'none',
-        transition: `background-color ${DURATION}ms ${EASE}`,
       }}
     >
       <div
