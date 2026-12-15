@@ -26,7 +26,7 @@ function Card({ t }: { t: Teacher }) {
       </span>
       <span className="t-body">
         <span className="t-name">
-          {t.rank === 'prof' ? 'أ.د. ' : 'د. '}
+          {t.rank === 'prof' ? 'أ.د. ' : t.rank === 'lect' || t.rank === 'ta' ? '' : 'د. '}
           {t.name}
         </span>
         <span className="t-meta">{RANK_LABEL[t.rank]}</span>
