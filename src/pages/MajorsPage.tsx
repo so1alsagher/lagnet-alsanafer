@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Award, ChevronDown, GraduationCap, Wrench, type LucideIcon } from 'lucide-react';
 import PageShell from './PageShell';
 import LinkList from './LinkList';
-import { DEGREES, type DegreeKey } from '../data/faculty';
+import { DEGREES, majorSlug, type DegreeKey } from '../data/faculty';
 import { LIST_TITLES, useContent } from '../data/content';
 
 const ICONS: Record<DegreeKey, LucideIcon> = { bachelor: GraduationCap, technical: Wrench, diploma: Award };
@@ -58,12 +58,14 @@ export default function MajorsPage() {
                 <div className="deg-collapse-inner">
                   <ul className="maj-list">
                     {d.majors.map((m) => (
-                      <li key={m.name} className="maj-item">
-                        <span className="maj-name">
-                          {m.name}
-                          {m.isNew && <span className="maj-new">جديد</span>}
-                        </span>
-                        {m.dept && <span className="maj-dept">{m.dept}</span>}
+                      <li key={m.id} className="maj-item">
+                        <a className="maj-link" href={`#/major/${majorSlug(m.id)}`}>
+                          <span className="maj-name">
+                            {m.name}
+                            {m.isNew && <span className="maj-new">جديد</span>}
+                          </span>
+                          {m.dept && <span className="maj-dept">{m.dept}</span>}
+                        </a>
                       </li>
                     ))}
                   </ul>

@@ -6,6 +6,7 @@ import Hero from './Hero';
 import Reveal from './Reveal';
 import MaterialsPage from './pages/MaterialsPage';
 import MajorsPage from './pages/MajorsPage';
+import MajorPage from './pages/MajorPage';
 import ExamsPage from './pages/ExamsPage';
 import UniLinksPage from './pages/UniLinksPage';
 import OtherSitesPage from './pages/OtherSitesPage';
@@ -60,10 +61,11 @@ export default function App() {
   const Page = ROUTES[route];
   const courseId = route.startsWith('#/course/') ? decodeURIComponent(route.slice('#/course/'.length)) : null;
   const teacherName = route.startsWith('#/teacher/') ? decodeURIComponent(route.slice('#/teacher/'.length)) : null;
+  const majorId = route.startsWith('#/major/') ? decodeURIComponent(route.slice('#/major/'.length)) : null;
   return (
     <>
       <Header route={route} />
-      {teacherName ? <TeacherPage name={teacherName} /> : courseId ? <CoursePage id={courseId} /> : Page ? <Page /> : <Home />}
+      {teacherName ? <TeacherPage name={teacherName} /> : courseId ? <CoursePage id={courseId} /> : majorId ? <MajorPage id={majorId} /> : Page ? <Page /> : <Home />}
       <Footer />
     </>
   );

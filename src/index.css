@@ -558,3 +558,6 @@ a.uni-item:focus-visible { outline: 3px solid var(--sm-cyan); outline-offset: 6p
 .t-info-row dd { margin: 0; font-weight: 700; color: var(--sm-navy); }
 .t-profile-link { margin-top: 16px; }
 @media (max-width: 640px) { .t-info-row { grid-template-columns: 1fr; gap: 4px; } .t-profile { align-items: flex-start; } }
+.maj-link { display: flex; flex-direction: column; gap: 2px; color: inherit; text-decoration: none; }
+.maj-link:hover .maj-name { text-decoration: underline; text-decoration-thickness: 2px; }
+.maj-link:focus-visible { outline: 3px solid var(--sm-blue); outline-offset: 3px; border-radius: 8px; }
