@@ -408,3 +408,6 @@ a.uni-item:focus-visible { outline: 3px solid var(--sm-cyan); outline-offset: 6p
 .t-info-row dd { margin: 0; font-weight: 700; color: var(--sm-navy); }
 .t-profile-link { margin-top: 16px; }
 @media (max-width: 640px) { .t-info-row { grid-template-columns: 1fr; gap: 4px; } .t-profile { align-items: flex-start; } }
+.t-avatar { overflow: hidden; }
+.t-avatar-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.t-avatar-fallback { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }

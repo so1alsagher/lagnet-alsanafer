@@ -42,7 +42,8 @@ export default function TeacherPage({ name }: { name: string }) {
       <section className="sm-card mt-4">
         <div className="t-profile">
           <span className="t-avatar t-avatar-lg" aria-hidden="true">
-            <UserRound size={42} strokeWidth={2} />
+            {t.photo ? <img className="t-avatar-img" src={t.photo} alt="" loading="lazy" referrerPolicy="no-referrer" onError={(e) => { e.currentTarget.style.display='none'; const fb = e.currentTarget.nextElementSibling as HTMLElement | null; if (fb) fb.style.display='flex'; }} /> : null}
+            <span className="t-avatar-fallback" style={t.photo ? { display: 'none' } : undefined} aria-hidden="true"><UserRound size={42} strokeWidth={2} /></span>
           </span>
           <div className="t-profile-head">
             <h2 className="t-profile-name">{prefix}{t.name}</h2>

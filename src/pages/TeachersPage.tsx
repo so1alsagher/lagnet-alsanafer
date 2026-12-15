@@ -23,7 +23,8 @@ function Card({ t }: { t: Teacher }) {
     <li>
       <a className="t-card t-card-link" href={`#/teacher/${teacherSlug(t.name)}`}>
         <span className="t-avatar" aria-hidden="true">
-          <UserRound size={26} strokeWidth={2} />
+          {t.photo ? <img className="t-avatar-img" src={t.photo} alt="" loading="lazy" referrerPolicy="no-referrer" onError={(e) => { e.currentTarget.style.display='none'; const fb = e.currentTarget.nextElementSibling as HTMLElement | null; if (fb) fb.style.display='flex'; }} /> : null}
+          <span className="t-avatar-fallback" style={t.photo ? { display: 'none' } : undefined} aria-hidden="true"><UserRound size={26} strokeWidth={2} /></span>
         </span>
         <span className="t-body">
           <span className="t-name">
