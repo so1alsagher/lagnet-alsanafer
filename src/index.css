@@ -447,3 +447,21 @@ a.uni-item:focus-visible { outline: 3px solid var(--sm-cyan); outline-offset: 6p
 .uni-label { font-size: 1.05rem; font-weight: 800; }
 .uni-desc { font-size: 0.82rem; font-weight: 600; color: var(--sm-mid); }
 .uni-off { opacity: 0.5; cursor: default; }
+
+.t-card-link { text-decoration: none; color: inherit; cursor: pointer; transition: transform 0.08s ease; }
+.t-card-link:hover { transform: translateY(-2px); }
+.t-card-link:focus-visible { outline: 3px solid var(--sm-blue); outline-offset: 2px; }
+.t-avatar { overflow: hidden; }
+.t-avatar-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.t-avatar-fallback { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
+.t-profile { display: flex; align-items: center; gap: 16px; padding-bottom: 16px; margin-bottom: 14px; border-bottom: 3px dashed #bcd9f5; }
+.t-avatar-lg { width: 72px; height: 72px; }
+.t-profile-head { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.t-profile-name { margin: 0; font-family: 'Lalezar', sans-serif; font-weight: 400; font-size: 2rem; line-height: 1.2; color: var(--sm-navy); }
+.t-info { margin: 0; display: grid; gap: 10px; }
+.t-info-row { display: grid; grid-template-columns: 160px 1fr; gap: 10px; padding: 10px 0; border-bottom: 1px solid #e1eefb; }
+.t-info-row:last-child { border-bottom: 0; }
+.t-info-row dt { font-weight: 800; color: var(--sm-mid); }
+.t-info-row dd { margin: 0; font-weight: 700; color: var(--sm-navy); }
+.t-profile-link { margin-top: 16px; }
+@media (max-width: 640px) { .t-info-row { grid-template-columns: 1fr; gap: 4px; } .t-profile { align-items: flex-start; } }

@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { Search, UserRound } from 'lucide-react';
 import PageShell from './PageShell';
 import LinkList from './LinkList';
-import { GROUPS, RANK_LABEL, TEACHERS, type GroupKey, type Teacher } from '../data/faculty';
+import { GROUPS, RANK_LABEL, TEACHERS, teacherSlug, type GroupKey, type Teacher } from '../data/faculty';
 import { LIST_TITLES, useContent } from '../data/content';
 
 // تطبيع للبحث: يتجاهل التشكيل والهمزات والتاء المربوطة
@@ -20,18 +20,21 @@ type Tab = 'all' | GroupKey;
 
 function Card({ t }: { t: Teacher }) {
   return (
-    <li className="t-card">
-      <span className="t-avatar" aria-hidden="true">
-        <UserRound size={26} strokeWidth={2} />
-      </span>
-      <span className="t-body">
-        <span className="t-name">
-          {t.rank === 'prof' ? 'أ.د. ' : 'د. '}
-          {t.name}
+    <li>
+      <a className="t-card t-card-link" href={`#/teacher/${teacherSlug(t.name)}`}>
+        <span className="t-avatar" aria-hidden="true">
+          {t.photo ? <img className="t-avatar-img" src={t.photo} alt="" loading="lazy" referrerPolicy="no-referrer" onError={(e) => { e.currentTarget.style.display='none'; const fb = e.currentTarget.nextElementSibling as HTMLElement | null; if (fb) fb.style.display='flex'; }} /> : null}
+          <span className="t-avatar-fallback" style={t.photo ? { display: 'none' } : undefined} aria-hidden="true"><UserRound size={26} strokeWidth={2} /></span>
         </span>
-        <span className="t-meta">{RANK_LABEL[t.rank]}</span>
-        {t.role && <span className="t-role">{t.role}</span>}
-      </span>
+        <span className="t-body">
+          <span className="t-name">
+            {t.rank === 'prof' ? 'أ.د. ' : t.rank === 'lect' || t.rank === 'ta' ? '' : 'د. '}
+            {t.name}
+          </span>
+          <span className="t-meta">{RANK_LABEL[t.rank]}</span>
+          {t.role && <span className="t-role">{t.role}</span>}
+        </span>
+      </a>
     </li>
   );
 }
