@@ -69,8 +69,17 @@ const ROWS: Row[] = [
 
 export const COURSES: Course[] = ROWS.map(([id, name, x, y, w, h]) => ({ id, name, x, y, w, h }));
 
+// مواد موجودة بالمكتبة الأكاديمية (Google Drive) ومش مرسومة على الخطة الشجرية
+export type ExtraCourse = { id: string; name: string };
+export const EXTRA_COURSES: ExtraCourse[] = [
+  { id: 'agriculture-jordan', name: 'الزراعة في الأردن' },
+  { id: 'psychology', name: 'علم النفس' },
+];
+
+export const ALL_COURSES: { id: string; name: string }[] = [...COURSES, ...EXTRA_COURSES];
+
 export const courseHref = (id: string) => `#/course/${id}`;
-export const findCourse = (id: string) => COURSES.find((c) => c.id === id);
+export const findCourse = (id: string) => ALL_COURSES.find((c) => c.id === id);
 
 // ===== تقسيم المواد: مستوى أول / مستوى ثاني / أونلاين (الباقي) =====
 const LEVEL1 = ['calc1', 'physics1', 'physics1-lab', 'chemistry', 'chemistry-lab', 'engineering-operator'];
