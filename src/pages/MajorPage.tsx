@@ -1,12 +1,10 @@
-import { ArrowRight, BookOpen, Building2, Clock, GraduationCap, Briefcase, ListChecks } from 'lucide-react';
+import { ArrowRight, BookOpen, Briefcase, Building2, Clock, Download, ExternalLink, GraduationCap, ListChecks, Users } from 'lucide-react';
 import PageShell from './PageShell';
-import { findMajor, type DegreeKey } from '../data/faculty';
+import { findMajor } from '../data/faculty';
+import { linkProps } from './utils';
 
-const DEGREE_LABEL: Record<DegreeKey, string> = {
-  bachelor: 'بكالوريوس',
-  technical: 'تقني (بكالوريوس تقني)',
-  diploma: 'دبلوم (شهادة جامعية متوسطة)',
-};
+const yearsLabel = (years: number) =>
+  years === 1 ? 'سنة دراسية واحدة' : years === 2 ? 'سنتان دراسيتان' : `${years} سنوات دراسية`;
 
 export default function MajorPage({ id }: { id: string }) {
   const found = findMajor(id);
@@ -25,9 +23,11 @@ export default function MajorPage({ id }: { id: string }) {
   const { major, degree } = found;
   const rows: { label: string; value: string }[] = [
     { label: 'اسم التخصص', value: major.name },
-    { label: 'الدرجة العلمية', value: DEGREE_LABEL[degree.key] },
-    ...(major.dept ? [{ label: 'القسم', value: major.dept }] : []),
-    { label: 'عدد الساعات المعتمدة', value: major.hours },
+    { label: 'الدرجة العلمية', value: major.degreeTitle || degree.title },
+    { label: 'القسم', value: major.dept },
+    { label: 'عدد الساعات المعتمدة', value: `${major.hours} ساعة دراسية` },
+    { label: 'مدة الدراسة', value: yearsLabel(major.years) },
+    ...(major.teamName ? [{ label: 'الفريق الطلابي', value: major.teamName }] : []),
   ];
 
   return (
@@ -38,14 +38,25 @@ export default function MajorPage({ id }: { id: string }) {
       </a>
 
       <section className="sm-card mt-4">
-        <div className="t-profile">
+        {major.bannerImage && (
+          <img
+            src={major.bannerImage}
+            alt=""
+            loading="lazy"
+            referrerPolicy="no-referrer"
+            style={{ width: '100%', maxHeight: 230, objectFit: 'cover', borderRadius: 12, display: 'block' }}
+            onError={(e) => { e.currentTarget.style.display = 'none'; }}
+          />
+        )}
+
+        <div className="t-profile" style={{ marginTop: 14 }}>
           <span className="t-avatar t-avatar-lg" aria-hidden="true">
             <GraduationCap size={42} strokeWidth={2} />
           </span>
           <div className="t-profile-head">
             <h2 className="t-profile-name">{major.name}</h2>
-            <p className="t-meta">{DEGREE_LABEL[degree.key]}</p>
-            {major.isNew && <span className="maj-new">جديد</span>}
+            <p className="t-meta">{major.degreeTitle || degree.title}</p>
+            <p className="t-meta">{major.dept}</p>
           </div>
         </div>
 
@@ -59,43 +70,107 @@ export default function MajorPage({ id }: { id: string }) {
         </dl>
 
         <div className="mt-6">
-          <h3 className="text-lg font-extrabold" style={{ color: 'var(--sm-navy)' }}>عن التخصص</h3>
+          <h3 className="text-lg font-extrabold flex items-center gap-2" style={{ color: 'var(--sm-navy)' }}>
+            <BookOpen size={20} strokeWidth={2.2} aria-hidden="true" />
+            التعريف بالتخصص وأهدافه
+          </h3>
           <p className="mt-2 font-semibold leading-8" style={{ color: 'var(--sm-navy)' }}>{major.desc}</p>
         </div>
 
-        <div className="mt-6">
-          <h3 className="text-lg font-extrabold flex items-center gap-2" style={{ color: 'var(--sm-navy)' }}>
-            <ListChecks size={20} strokeWidth={2.2} aria-hidden="true" />
-            أهم المحاور والمواضيع
-          </h3>
-          <ul className="mt-3 grid gap-2 sm:grid-cols-2" style={{ listStyle: 'none', padding: 0, margin: 0, marginTop: '0.75rem' }}>
-            {major.topics.map((t) => (
-              <li key={t} className="font-semibold" style={{ color: 'var(--sm-navy)', display: 'flex', gap: '8px', alignItems: 'flex-start' }}>
-                <span aria-hidden="true" style={{ color: 'var(--sm-blue)', fontWeight: 900 }}>•</span>
-                <span>{t}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
+        {major.topics.length > 0 && (
+          <div className="mt-6">
+            <h3 className="text-lg font-extrabold flex items-center gap-2" style={{ color: 'var(--sm-navy)' }}>
+              <ListChecks size={20} strokeWidth={2.2} aria-hidden="true" />
+              أهم المحاور والمواضيع
+            </h3>
+            <div className="mt-3" style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+              {major.topics.map((t) => (
+                <span key={t} className="maj-new" style={{ fontSize: '0.9rem', padding: '5px 12px' }}># {t}</span>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {major.careers.length > 0 && (
+          <div className="mt-6">
+            <h3 className="text-lg font-extrabold flex items-center gap-2" style={{ color: 'var(--sm-navy)' }}>
+              <Briefcase size={20} strokeWidth={2.2} aria-hidden="true" />
+              مجالات العمل والفرص الوظيفية للخريجين
+            </h3>
+            <ul className="mt-3" style={{ listStyle: 'none', padding: 0, margin: 0, marginTop: '0.75rem', display: 'grid', gap: 8 }}>
+              {major.careers.map((c, i) => (
+                <li key={c} className="font-semibold" style={{ color: 'var(--sm-navy)', display: 'flex', gap: 10, alignItems: 'flex-start' }}>
+                  <span style={{ color: 'var(--sm-blue)', fontWeight: 900 }}>{i + 1}.</span>
+                  <span>{c}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {major.teams.length > 0 && (
+          <div className="mt-6">
+            <h3 className="text-lg font-extrabold flex items-center gap-2" style={{ color: 'var(--sm-navy)' }}>
+              <Users size={20} strokeWidth={2.2} aria-hidden="true" />
+              الأفرقة الطلابية للتخصص
+            </h3>
+            <div className="mt-3" style={{ display: 'grid', gap: 12, gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))' }}>
+              {major.teams.map((t) => (
+                <div key={t.id} className="sm-panel" style={{ padding: 12, borderTop: `4px solid ${t.accent || 'var(--sm-blue)'}` }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+                    {t.logo && (
+                      <img src={t.logo} alt="" loading="lazy" referrerPolicy="no-referrer" style={{ width: 44, height: 44, borderRadius: '50%', objectFit: 'cover' }} />
+                    )}
+                    <div style={{ minWidth: 0 }}>
+                      <strong style={{ color: 'var(--sm-navy)' }}>{t.name}</strong>
+                      <div style={{ fontSize: '0.85rem', color: 'var(--sm-mid)' }}>{t.dept}</div>
+                      <span className="maj-new" style={{ display: 'inline-block', marginTop: 4, fontSize: '0.8rem' }}>{t.spec}</span>
+                    </div>
+                  </div>
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginTop: 10 }}>
+                    <a className="sm-material" href={t.url} {...linkProps(t.url)}>صفحة الفريق</a>
+                    {t.groupUrl && <a className="sm-material" href={t.groupUrl} {...linkProps(t.groupUrl)}>المجموعة</a>}
+                    {t.website && <a className="sm-material" href={t.website} {...linkProps(t.website)}>الموقع</a>}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
 
         <div className="mt-6">
           <h3 className="text-lg font-extrabold flex items-center gap-2" style={{ color: 'var(--sm-navy)' }}>
-            <Briefcase size={20} strokeWidth={2.2} aria-hidden="true" />
-            مجالات العمل المحتملة
+            <Clock size={20} strokeWidth={2.2} aria-hidden="true" />
+            الخطة الدراسية والشجرية للتخصص
           </h3>
-          <ul className="mt-3 grid gap-2 sm:grid-cols-2" style={{ listStyle: 'none', padding: 0, margin: 0, marginTop: '0.75rem' }}>
-            {major.careers.map((c) => (
-              <li key={c} className="font-semibold" style={{ color: 'var(--sm-navy)', display: 'flex', gap: '8px', alignItems: 'flex-start' }}>
-                <span aria-hidden="true" style={{ color: 'var(--sm-blue)', fontWeight: 900 }}>•</span>
-                <span>{c}</span>
-              </li>
-            ))}
-          </ul>
+          {major.planImage && (
+            <a href={major.planDriveUrl || major.planImage} {...linkProps(major.planDriveUrl || major.planImage)} style={{ display: 'block', marginTop: 12 }}>
+              <img
+                src={major.planImage}
+                alt={`الخطة الشجرية - ${major.name}`}
+                loading="lazy"
+                referrerPolicy="no-referrer"
+                style={{ width: '100%', maxHeight: 520, objectFit: 'contain', borderRadius: 12, border: '1px solid #e1eefb', display: 'block' }}
+              />
+            </a>
+          )}
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginTop: 12 }}>
+            {major.planDriveUrl && (
+              <a className="sm-material" href={major.planDriveUrl} {...linkProps(major.planDriveUrl)}>
+                <Download size={16} strokeWidth={2.4} aria-hidden="true" />
+                تحميل الخطة بدقة عالية
+              </a>
+            )}
+            <a className="sm-material" href="#/materials">
+              <BookOpen size={16} strokeWidth={2.4} aria-hidden="true" />
+              تصفح المواد الدراسية
+            </a>
+            <a className="sm-material" href={major.sourceUrl} {...linkProps(major.sourceUrl)}>
+              <ExternalLink size={16} strokeWidth={2.4} aria-hidden="true" />
+              صفحة التخصص على الموقع المصدر
+            </a>
+          </div>
         </div>
-
-        <p className="mt-6 text-sm font-semibold" style={{ color: 'var(--sm-mid)' }}>
-          * الساعات المعتمدة والمحاور قد تختلف حسب الخطة الدراسية المعتمدة؛ للمعلومة الرسمية راجع صفحة القسم/الخطة على موقع الجامعة.
-        </p>
       </section>
     </PageShell>
   );
