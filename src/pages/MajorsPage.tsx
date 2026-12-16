@@ -20,7 +20,7 @@ export default function MajorsPage() {
 
   return (
     <PageShell wide title={LIST_TITLES.majors} subtitle="تخصصات كلية الهندسة التكنولوجية في جامعة البلقاء التطبيقية، حسب الدرجة العلمية.">
-      <div className="grid items-start gap-6 lg:grid-cols-3">
+      <div className="flex flex-col gap-5">
         {DEGREES.map((d) => {
           const Icon = ICONS[d.key];
           const isOpen = open[d.key];

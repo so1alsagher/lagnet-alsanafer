@@ -39,11 +39,11 @@ export default function TeacherPage({ name }: { name: string }) {
         الرجوع لأعضاء هيئة التدريس
       </a>
 
-      <section className="sm-card mt-4">
+      <section className="sm-panel t-detail-panel mt-4">
         <div className="t-profile">
           <span className="t-avatar t-avatar-lg" aria-hidden="true">
             {t.photo ? <img className="t-avatar-img" src={t.photo} alt="" loading="lazy" referrerPolicy="no-referrer" onError={(e) => { e.currentTarget.style.display='none'; const fb = e.currentTarget.nextElementSibling as HTMLElement | null; if (fb) fb.style.display='flex'; }} /> : null}
-            <span className="t-avatar-fallback" style={t.photo ? { display: 'none' } : undefined} aria-hidden="true"><UserRound size={42} strokeWidth={2} /></span>
+            <span className="t-avatar-fallback" style={t.photo ? { display: 'none' } : undefined} aria-hidden="true"><UserRound size={48} strokeWidth={2} /></span>
           </span>
           <div className="t-profile-head">
             <h2 className="t-profile-name">{prefix}{t.name}</h2>

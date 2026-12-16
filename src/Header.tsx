@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
-import { Menu, X } from 'lucide-react';
+import { Menu, Moon, Sun, X } from 'lucide-react';
 import { asset } from './pages/utils';
+import SearchBar from './SearchBar';
+import { toggleTheme, useTheme } from './theme';
 
 // روابط الهيدر: غيّر الاسم أو الرابط أو أضف سطر جديد
 const NAV = [
@@ -14,6 +16,8 @@ const NAV = [
 
 export default function Header({ route }: { route: string }) {
   const [open, setOpen] = useState(false);
+  const theme = useTheme();
+  const isDark = theme === 'dark';
 
   // نسكّر قائمة الموبايل لما تتغير الصفحة
   useEffect(() => {
@@ -27,10 +31,10 @@ export default function Header({ route }: { route: string }) {
       className="sm-header sticky top-0 z-[100] w-full"
       style={{ fontFamily: "'Cairo', sans-serif", height: 'var(--header-h)', boxSizing: 'border-box' }}
     >
-      <div className="flex h-full w-full items-center justify-between ps-3 pe-4 sm:ps-4 sm:pe-8">
+      <div className="flex h-full w-full items-center justify-between gap-2 ps-3 pe-3 sm:gap-3 sm:ps-4 sm:pe-6">
         {/* اليمين: الشعار (يرجّع للرئيسية) + الروابط */}
-        <div className="flex items-center gap-6">
-          <a href="#/" aria-label="لجنة السنافر - الصفحة الرئيسية" className="flex items-center">
+        <div className="flex min-w-0 items-center gap-3 xl:gap-5">
+          <a href="#/" aria-label="لجنة السنافر - الصفحة الرئيسية" className="flex shrink-0 items-center">
             <img
               src={asset('/logo.svg')}
               alt="لجنة السنافر"
@@ -38,7 +42,7 @@ export default function Header({ route }: { route: string }) {
               style={{ height: 'calc(var(--header-h) - 20px)', width: 'auto' }}
             />
           </a>
-          <nav className="hidden items-center gap-1 lg:flex">
+          <nav className="hidden items-center gap-0.5 lg:flex xl:gap-1">
             {NAV.map((n) => (
               <a key={n.href} href={n.href} className="sm-nav-link" aria-current={route === n.href ? 'page' : undefined}>
                 {n.label}
@@ -47,22 +51,40 @@ export default function Header({ route }: { route: string }) {
           </nav>
         </div>
 
-        {/* الموبايل والتابلت: زر القائمة */}
-        <button
-          type="button"
-          aria-label={open ? 'إغلاق القائمة' : 'فتح القائمة'}
-          className="flex h-10 w-10 items-center justify-center rounded-full lg:hidden"
-          style={{ color: 'var(--sm-blue)' }}
-          onClick={() => setOpen((o) => !o)}
-        >
-          {open ? <X size={26} strokeWidth={2.5} /> : <Menu size={26} strokeWidth={2.5} />}
-        </button>
+        {/* اليسار: شريط البحث + زر الوضع الليلي + زر القائمة للموبايل */}
+        <div className="flex shrink-0 items-center gap-2">
+          <SearchBar route={route} />
+
+          <button
+            type="button"
+            className="sm-icon-btn sm-theme-btn"
+            onClick={toggleTheme}
+            aria-label={isDark ? 'التبديل إلى الوضع النهاري' : 'التبديل إلى الوضع الليلي'}
+            aria-pressed={isDark}
+            title={isDark ? 'الوضع النهاري' : 'الوضع الليلي'}
+          >
+            {isDark ? <Sun size={19} strokeWidth={2.4} /> : <Moon size={19} strokeWidth={2.4} />}
+          </button>
+
+          <button
+            type="button"
+            aria-label={open ? 'إغلاق القائمة' : 'فتح القائمة'}
+            className="sm-icon-btn lg:hidden"
+            onClick={() => setOpen((o) => !o)}
+          >
+            {open ? <X size={21} strokeWidth={2.5} /> : <Menu size={21} strokeWidth={2.5} />}
+          </button>
+        </div>
       </div>
 
       {open && (
         <nav
-          className="absolute inset-x-0 flex flex-col gap-1 bg-white px-4 pb-3 lg:hidden"
-          style={{ top: 'var(--header-h)', borderBottom: '4px solid var(--sm-blue)' }}
+          className="absolute inset-x-0 flex flex-col gap-1 px-4 pb-3 lg:hidden"
+          style={{
+            top: 'var(--header-h)',
+            background: 'var(--sm-surface)',
+            borderBottom: '4px solid var(--sm-blue)',
+          }}
         >
           {NAV.map((n) => (
             <a

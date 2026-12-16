@@ -1,4 +1,4 @@
-import { ArrowRight, BookOpen, Briefcase, Building2, Clock, Download, ExternalLink, GraduationCap, ListChecks, Users } from 'lucide-react';
+import { ArrowRight, BookOpen, Briefcase, Clock, Download, ExternalLink, GraduationCap, ListChecks, Users } from 'lucide-react';
 import PageShell from './PageShell';
 import { findMajor } from '../data/faculty';
 import { linkProps } from './utils';
@@ -37,21 +37,21 @@ export default function MajorPage({ id }: { id: string }) {
         الرجوع للتخصصات الجامعية
       </a>
 
-      <section className="sm-card mt-4">
+      <section className="sm-panel t-detail-panel mt-4">
         {major.bannerImage && (
           <img
             src={major.bannerImage}
             alt=""
             loading="lazy"
             referrerPolicy="no-referrer"
-            style={{ width: '100%', maxHeight: 230, objectFit: 'cover', borderRadius: 12, display: 'block' }}
+            style={{ width: '100%', maxHeight: 320, objectFit: 'cover', borderRadius: 16, display: 'block' }}
             onError={(e) => { e.currentTarget.style.display = 'none'; }}
           />
         )}
 
-        <div className="t-profile" style={{ marginTop: 14 }}>
+        <div className="t-profile">
           <span className="t-avatar t-avatar-lg" aria-hidden="true">
-            <GraduationCap size={42} strokeWidth={2} />
+            <GraduationCap size={48} strokeWidth={2} />
           </span>
           <div className="t-profile-head">
             <h2 className="t-profile-name">{major.name}</h2>
@@ -70,16 +70,16 @@ export default function MajorPage({ id }: { id: string }) {
         </dl>
 
         <div className="mt-6">
-          <h3 className="text-lg font-extrabold flex items-center gap-2" style={{ color: 'var(--sm-navy)' }}>
+          <h3 className="text-lg font-extrabold flex items-center gap-2" style={{ color: 'var(--sm-text)' }}>
             <BookOpen size={20} strokeWidth={2.2} aria-hidden="true" />
             التعريف بالتخصص وأهدافه
           </h3>
-          <p className="mt-2 font-semibold leading-8" style={{ color: 'var(--sm-navy)' }}>{major.desc}</p>
+          <p className="mt-2 font-semibold leading-8" style={{ color: 'var(--sm-text)' }}>{major.desc}</p>
         </div>
 
         {major.topics.length > 0 && (
           <div className="mt-6">
-            <h3 className="text-lg font-extrabold flex items-center gap-2" style={{ color: 'var(--sm-navy)' }}>
+            <h3 className="text-lg font-extrabold flex items-center gap-2" style={{ color: 'var(--sm-text)' }}>
               <ListChecks size={20} strokeWidth={2.2} aria-hidden="true" />
               أهم المحاور والمواضيع
             </h3>
@@ -93,13 +93,13 @@ export default function MajorPage({ id }: { id: string }) {
 
         {major.careers.length > 0 && (
           <div className="mt-6">
-            <h3 className="text-lg font-extrabold flex items-center gap-2" style={{ color: 'var(--sm-navy)' }}>
+            <h3 className="text-lg font-extrabold flex items-center gap-2" style={{ color: 'var(--sm-text)' }}>
               <Briefcase size={20} strokeWidth={2.2} aria-hidden="true" />
               مجالات العمل والفرص الوظيفية للخريجين
             </h3>
             <ul className="mt-3" style={{ listStyle: 'none', padding: 0, margin: 0, marginTop: '0.75rem', display: 'grid', gap: 8 }}>
               {major.careers.map((c, i) => (
-                <li key={c} className="font-semibold" style={{ color: 'var(--sm-navy)', display: 'flex', gap: 10, alignItems: 'flex-start' }}>
+                <li key={c} className="font-semibold" style={{ color: 'var(--sm-text)', display: 'flex', gap: 10, alignItems: 'flex-start' }}>
                   <span style={{ color: 'var(--sm-blue)', fontWeight: 900 }}>{i + 1}.</span>
                   <span>{c}</span>
                 </li>
@@ -110,24 +110,24 @@ export default function MajorPage({ id }: { id: string }) {
 
         {major.teams.length > 0 && (
           <div className="mt-6">
-            <h3 className="text-lg font-extrabold flex items-center gap-2" style={{ color: 'var(--sm-navy)' }}>
+            <h3 className="text-lg font-extrabold flex items-center gap-2" style={{ color: 'var(--sm-text)' }}>
               <Users size={20} strokeWidth={2.2} aria-hidden="true" />
               الأفرقة الطلابية للتخصص
             </h3>
             <div className="mt-3" style={{ display: 'grid', gap: 12, gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))' }}>
               {major.teams.map((t) => (
-                <div key={t.id} className="sm-panel" style={{ padding: 12, borderTop: `4px solid ${t.accent || 'var(--sm-blue)'}` }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+                <div key={t.id} className="sm-panel t-team-card" style={{ padding: 16, borderTop: `4px solid ${t.accent || 'var(--sm-blue)'}` }}>
+                  <div className="flex flex-col items-center text-center gap-2">
                     {t.logo && (
-                      <img src={t.logo} alt="" loading="lazy" referrerPolicy="no-referrer" style={{ width: 44, height: 44, borderRadius: '50%', objectFit: 'cover' }} />
+                      <img src={t.logo} alt="" loading="lazy" referrerPolicy="no-referrer" style={{ width: 64, height: 64, borderRadius: '50%', objectFit: 'cover' }} />
                     )}
-                    <div style={{ minWidth: 0 }}>
-                      <strong style={{ color: 'var(--sm-navy)' }}>{t.name}</strong>
+                    <div className="min-w-0">
+                      <strong style={{ color: 'var(--sm-text)' }}>{t.name}</strong>
                       <div style={{ fontSize: '0.85rem', color: 'var(--sm-mid)' }}>{t.dept}</div>
-                      <span className="maj-new" style={{ display: 'inline-block', marginTop: 4, fontSize: '0.8rem' }}>{t.spec}</span>
+                      <span className="maj-new" style={{ display: 'inline-block', marginTop: 6, marginInlineStart: 0, fontSize: '0.8rem' }}>{t.spec}</span>
                     </div>
                   </div>
-                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginTop: 10 }}>
+                  <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: 8, marginTop: 12 }}>
                     <a className="sm-material" href={t.url} {...linkProps(t.url)}>صفحة الفريق</a>
                     {t.groupUrl && <a className="sm-material" href={t.groupUrl} {...linkProps(t.groupUrl)}>المجموعة</a>}
                     {t.website && <a className="sm-material" href={t.website} {...linkProps(t.website)}>الموقع</a>}
@@ -139,7 +139,7 @@ export default function MajorPage({ id }: { id: string }) {
         )}
 
         <div className="mt-6">
-          <h3 className="text-lg font-extrabold flex items-center gap-2" style={{ color: 'var(--sm-navy)' }}>
+          <h3 className="text-lg font-extrabold flex items-center gap-2" style={{ color: 'var(--sm-text)' }}>
             <Clock size={20} strokeWidth={2.2} aria-hidden="true" />
             الخطة الدراسية والشجرية للتخصص
           </h3>

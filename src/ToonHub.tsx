@@ -12,6 +12,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { linkProps, asset } from './pages/utils';
 import { useContent } from './data/content';
+import { useTheme } from './theme';
 
 const EASE = 'cubic-bezier(0.22,1,0.36,1)';
 const DURATION = 800;
@@ -26,6 +27,8 @@ type Item = {
   href?: string; // رابط ثابت (إذا ما انحط بيجي من لوحة الأدمن)
   bg: string; // لون الخلفية (أزرق فاتح)
   panel: string; // لون الكلمة الضخمة (أغمق شوي من الخلفية)
+  darkBg: string; // لون الخلفية في الوضع الليلي
+  darkPanel: string; // لون الكلمة الضخمة في الوضع الليلي
 };
 
 // 4 أيقونات: المواد الدراسية، مودل، بوابة الطالب، مواقع أخرى
@@ -39,6 +42,8 @@ const ITEMS: Item[] = [
     desc: 'ادخل إلى موادك ومحاضراتك وواجباتك من مكان واحد.',
     bg: '#E3F2FE',
     panel: '#B7DAF8',
+    darkBg: '#0b1629',
+    darkPanel: '#162a4c',
   },
   {
     id: 'materials',
@@ -50,6 +55,8 @@ const ITEMS: Item[] = [
     href: '#/materials',
     bg: '#D6EBFC',
     panel: '#A8D2F6',
+    darkBg: '#0a182d',
+    darkPanel: '#182f54',
   },
   {
     id: 'portal',
@@ -60,6 +67,8 @@ const ITEMS: Item[] = [
     desc: 'سجّل دخولك لإدارة بياناتك وخدماتك الجامعية.',
     bg: '#DDEFFD',
     panel: '#B0D6F7',
+    darkBg: '#0c182c',
+    darkPanel: '#172d50',
   },
   {
     id: 'other',
@@ -71,6 +80,8 @@ const ITEMS: Item[] = [
     href: '#/other-sites',
     bg: '#CDE6FB',
     panel: '#A0CDF4',
+    darkBg: '#091526',
+    darkPanel: '#142849',
   },
 ];
 
@@ -93,6 +104,7 @@ function roleForOffset(d: number): Role {
 
 export default function ToonHub({ onBgChange }: { onBgChange?: (bg: string) => void }) {
   const { hub } = useContent();
+  const isDark = useTheme() === 'dark';
   const hrefOf = (it: Item) => (it.id === 'moodle' ? hub.moodle : it.id === 'portal' ? hub.portal : it.href) || '#';
 
   // نتذكر الأيقونة الحالية عشان لما ترجع من صفحة داخلية تلاقي نفس المكان
@@ -111,9 +123,11 @@ export default function ToonHub({ onBgChange }: { onBgChange?: (bg: string) => v
       /* تجاهل */
     }
   }, [activeIndex]);
-  const [isMobile, setIsMobile] = useState(
-    typeof window !== 'undefined' ? window.innerWidth < 640 : false,
+  const [viewportWidth, setViewportWidth] = useState(
+    typeof window !== 'undefined' ? window.innerWidth : 1280,
   );
+  const isMobile = viewportWidth < 640;
+  const isTablet = viewportWidth >= 640 && viewportWidth < 1024;
   const lock = useRef(false);
 
   useEffect(() => {
@@ -121,7 +135,7 @@ export default function ToonHub({ onBgChange }: { onBgChange?: (bg: string) => v
       const img = new Image();
       img.src = asset(it.src);
     });
-    const onResize = () => setIsMobile(window.innerWidth < 640);
+    const onResize = () => setViewportWidth(window.innerWidth);
     window.addEventListener('resize', onResize);
     return () => window.removeEventListener('resize', onResize);
   }, []);
@@ -183,13 +197,13 @@ export default function ToonHub({ onBgChange }: { onBgChange?: (bg: string) => v
       case 'center':
         return {
           ...base,
-          transform: `translateX(-50%) scale(${isMobile ? 1.15 : 1.3})`,
+          transform: `translateX(-50%) scale(${isMobile || isTablet ? 1.15 : 1.3})`,
           filter: 'blur(0px)',
           opacity: 1,
           zIndex: 20,
           left: '50%',
-          height: isMobile ? '44%' : '62%',
-          bottom: isMobile ? '26%' : '6%',
+          height: isMobile ? '38%' : isTablet ? '44%' : '62%',
+          bottom: isMobile ? '34%' : isTablet ? '30%' : '6%',
         };
       case 'left':
       case 'right':
@@ -200,8 +214,8 @@ export default function ToonHub({ onBgChange }: { onBgChange?: (bg: string) => v
           opacity: 0.85,
           zIndex: 10,
           left: role === 'left' ? (isMobile ? '16%' : '20%') : isMobile ? '84%' : '80%',
-          height: isMobile ? '14%' : '24%',
-          bottom: isMobile ? '36%' : '16%',
+          height: isMobile ? '14%' : isTablet ? '18%' : '24%',
+          bottom: isMobile ? '38%' : isTablet ? '34%' : '16%',
         };
       case 'farLeft':
       case 'farRight':
@@ -212,8 +226,8 @@ export default function ToonHub({ onBgChange }: { onBgChange?: (bg: string) => v
           opacity: isMobile ? 0 : 0.6,
           zIndex: 6,
           left: role === 'farLeft' ? '7%' : '93%',
-          height: isMobile ? '10%' : '18%',
-          bottom: isMobile ? '38%' : '18%',
+          height: isMobile ? '10%' : isTablet ? '14%' : '18%',
+          bottom: isMobile ? '40%' : isTablet ? '36%' : '18%',
         };
       default: // back
         return {
@@ -223,17 +237,18 @@ export default function ToonHub({ onBgChange }: { onBgChange?: (bg: string) => v
           opacity: 0,
           zIndex: 5,
           left: '50%',
-          height: isMobile ? '10%' : '18%',
-          bottom: isMobile ? '38%' : '18%',
+          height: isMobile ? '10%' : isTablet ? '14%' : '18%',
+          bottom: isMobile ? '40%' : isTablet ? '36%' : '18%',
         };
     }
   };
 
   const active = ITEMS[activeIndex];
+  const activeBg = isDark ? active.darkBg : active.bg;
 
   useEffect(() => {
-    onBgChange?.(active.bg);
-  }, [active.bg, onBgChange]);
+    onBgChange?.(activeBg);
+  }, [activeBg, onBgChange]);
 
   return (
     <div
@@ -262,7 +277,7 @@ export default function ToonHub({ onBgChange }: { onBgChange?: (bg: string) => v
               fontFamily: "'Lalezar', sans-serif",
               fontSize: `clamp(70px, ${it.ghostVw}vw, 380px)`,
               fontWeight: 400,
-              color: it.panel,
+              color: isDark ? it.darkPanel : it.panel,
               opacity: i === activeIndex ? 1 : 0,
               transform: i === activeIndex ? 'scale(1)' : 'scale(0.94)',
               transition: `opacity ${DURATION}ms ${EASE}, transform ${DURATION}ms ${EASE}`,
@@ -317,14 +332,14 @@ export default function ToonHub({ onBgChange }: { onBgChange?: (bg: string) => v
 
         {/* النص والأزرار */}
         <div
-          className="absolute bottom-6 start-4 sm:bottom-14 sm:start-24"
+          className="absolute bottom-[84px] start-4 sm:bottom-24 sm:start-12 lg:bottom-14 lg:start-24"
           style={{ zIndex: 60, maxWidth: 340 }}
         >
           <div key={activeIndex} className="toonhub-text">
             <p className="sm-bubble">{active.title}</p>
             <p
-              className="hidden sm:block text-sm mb-5 font-semibold"
-              style={{ color: 'var(--sm-navy)', lineHeight: 1.8 }}
+              className="hidden sm:block text-base mb-5 font-semibold"
+              style={{ color: 'var(--sm-text)', lineHeight: 1.8 }}
             >
               {active.desc}
             </p>

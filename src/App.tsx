@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import Header from './Header';
 import Footer from './Footer';
+import MobileNav from './MobileNav';
 import ToonHub from './ToonHub';
 import Hero from './Hero';
 import Reveal from './Reveal';
@@ -67,6 +68,7 @@ export default function App() {
       <Header route={route} />
       {teacherName ? <TeacherPage name={teacherName} /> : courseId ? <CoursePage id={courseId} /> : majorId ? <MajorPage id={majorId} /> : Page ? <Page /> : <Home />}
       <Footer />
+      <MobileNav route={route} />
     </>
   );
 }

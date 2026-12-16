@@ -34,18 +34,18 @@ export default function Hero() {
     <section className="hero" dir="rtl" lang="ar" aria-label="مقدمة">
       {/* زخارف الخلفية (SVG) */}
       <svg className="hero-blob" viewBox="0 0 420 300" aria-hidden="true">
-        <path d="M0 0h420c-30 60-120 70-170 120S150 280 40 290L0 300Z" fill="#cfe3fb" />
+        <path d="M0 0h420c-30 60-120 70-170 120S150 280 40 290L0 300Z" fill="var(--hero-blob, #cfe3fb)" />
       </svg>
       <svg className="hero-corner" viewBox="0 0 220 380" aria-hidden="true">
-        <circle cx="0" cy="190" r="190" fill="#2f7fd9" />
+        <circle cx="0" cy="190" r="190" fill="var(--hero-corner, #2f7fd9)" />
       </svg>
       <svg className="hero-bgcap" viewBox="0 0 120 90" aria-hidden="true">
-        <Cap fill="#d3e5fa" dark="#c5dcf6" tassel="#c5dcf6" />
+        <Cap fill="var(--hero-bgcap-1, #d3e5fa)" dark="var(--hero-bgcap-2, #c5dcf6)" tassel="var(--hero-bgcap-2, #c5dcf6)" />
       </svg>
       <svg className="hero-bgbook" viewBox="0 0 160 110" aria-hidden="true">
-        <path d="M8 22c30-8 52-6 72 6v76c-20-12-42-14-72-6Z" fill="#d9e8fa" />
-        <path d="M152 22c-30-8-52-6-72 6v76c20-12 42-14 72-6Z" fill="#cfe1f8" />
-        <path d="M22 40c18-4 32-3 46 4M22 56c18-4 32-3 46 4M22 72c18-4 32-3 46 4M138 40c-18-4-32-3-46 4M138 56c-18-4-32-3-46 4M138 72c-18-4-32-3-46 4" stroke="#bcd6f3" strokeWidth="3" fill="none" strokeLinecap="round" />
+        <path d="M8 22c30-8 52-6 72 6v76c-20-12-42-14-72-6Z" fill="var(--hero-book-1, #d9e8fa)" />
+        <path d="M152 22c-30-8-52-6-72 6v76c20-12 42-14 72-6Z" fill="var(--hero-book-2, #cfe1f8)" />
+        <path d="M22 40c18-4 32-3 46 4M22 56c18-4 32-3 46 4M22 72c18-4 32-3 46 4M138 40c-18-4-32-3-46 4M138 56c-18-4-32-3-46 4M138 72c-18-4-32-3-46 4" stroke="var(--hero-book-line, #bcd6f3)" strokeWidth="3" fill="none" strokeLinecap="round" />
       </svg>
       <div className="hero-dots hero-dots-a" aria-hidden="true" />
       <div className="hero-dots hero-dots-b" aria-hidden="true" />
@@ -77,21 +77,21 @@ export default function Hero() {
           <svg viewBox="0 0 540 420" role="img" aria-label="شعار لجنة السنافر">
             <defs>
               <linearGradient id="hp1" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stopColor="#f3f9ff" />
-                <stop offset="1" stopColor="#cfe2fb" />
+                <stop offset="0" stopColor="var(--hero-plat-top, #f3f9ff)" />
+                <stop offset="1" stopColor="var(--hero-plat-bot, #cfe2fb)" />
               </linearGradient>
             </defs>
-            <ellipse cx="270" cy="352" rx="236" ry="46" fill="#b9d4f5" opacity="0.7" />
-            <ellipse cx="270" cy="338" rx="228" ry="44" fill="#c8def8" />
+            <ellipse cx="270" cy="352" rx="236" ry="46" fill="var(--hero-plat-shadow, #b9d4f5)" opacity="0.7" />
+            <ellipse cx="270" cy="338" rx="228" ry="44" fill="var(--hero-plat-rim, #c8def8)" />
             <ellipse cx="270" cy="322" rx="214" ry="40" fill="url(#hp1)" />
-            <ellipse cx="270" cy="316" rx="190" ry="32" fill="#e8f2fe" />
+            <ellipse cx="270" cy="316" rx="190" ry="32" fill="var(--hero-plat-inner, #e8f2fe)" />
             <Sparkle x={70} y={150} s={0.9} />
             <Sparkle x={468} y={118} s={0.7} delay={0.8} />
             <Sparkle x={440} y={250} s={0.6} delay={1.4} />
             <path d="M482 84l14-24M498 100l26-12M462 66l6-28" stroke="#6fb2f2" strokeWidth="5" strokeLinecap="round" />
             <g className="hero-float">
-              <image href={asset('/logo.svg')} x="95" y="66" width="350" height="249" preserveAspectRatio="xMidYMax meet" />
-              <g transform="translate(330 30) rotate(-8) scale(0.95)">
+              <image href={asset('/logo.svg')} x="48" y="66" width="350" height="249" preserveAspectRatio="xMidYMax meet" />
+              <g transform="translate(283 30) rotate(-8) scale(0.95)">
                 <Cap />
               </g>
             </g>

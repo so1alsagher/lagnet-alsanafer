@@ -17,7 +17,7 @@ export default function Footer() {
         {ICONS.map((ic) => {
           const href = social[ic.key];
           const svg = (
-            <svg viewBox="0 0 24 24" width="22" height="22" fill="#000" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
               <path d={ic.d} />
             </svg>
           );

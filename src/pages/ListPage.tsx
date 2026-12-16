@@ -25,7 +25,7 @@ export default function ListPage({ listKey, subtitle, search }: Props) {
             placeholder="ابحث هنا..."
             aria-label="بحث"
             className="w-full bg-transparent outline-none"
-            style={{ color: 'var(--sm-navy)' }}
+            style={{ color: 'var(--sm-text)' }}
           />
         </div>
       )}
