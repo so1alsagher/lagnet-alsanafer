@@ -35,7 +35,7 @@ type Item = {
 const ITEMS: Item[] = [
   {
     id: 'moodle',
-    src: '/icons/moodle.svg',
+    src: '/assets/aistudio/moodle_nobg_14fefd5d.png',
     ghost: 'مودل',
     ghostVw: 30,
     title: 'منصة مودل',
@@ -47,7 +47,7 @@ const ITEMS: Item[] = [
   },
   {
     id: 'materials',
-    src: '/icons/books.svg',
+    src: '/assets/aistudio/books_nobg_ec410f38.png',
     ghost: 'المواد',
     ghostVw: 24,
     title: 'المواد الدراسية',
@@ -60,7 +60,7 @@ const ITEMS: Item[] = [
   },
   {
     id: 'portal',
-    src: '/icons/portal.svg',
+    src: '/assets/aistudio/shield_nobg_9df8cfb8.png',
     ghost: 'البوابة',
     ghostVw: 24,
     title: 'بوابة الطالب',
@@ -72,7 +72,7 @@ const ITEMS: Item[] = [
   },
   {
     id: 'other',
-    src: '/icons/links.svg',
+    src: '/assets/aistudio/link_nobg_23ed547f.png',
     ghost: 'روابط',
     ghostVw: 28,
     title: 'مواقع أخرى',

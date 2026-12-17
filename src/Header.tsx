@@ -6,6 +6,7 @@ import { toggleTheme, useTheme } from './theme';
 
 // روابط الهيدر: غيّر الاسم أو الرابط أو أضف سطر جديد
 const NAV = [
+  { label: 'المواد الدراسية', href: '#/materials' },
   { label: 'التخصصات الجامعية', href: '#/majors' },
   { label: 'امتحانات المستوى', href: '#/exams' },
   { label: 'روابط جامعية', href: '#/uni-links' },
@@ -13,6 +14,9 @@ const NAV = [
   { label: 'اعرف مدرسك', href: '#/teachers' },
   { label: 'من نحن', href: '#/about' },
 ];
+
+const isNavActive = (route: string, href: string) =>
+  route === href || (href === '#/materials' && route.startsWith('#/course/'));
 
 export default function Header({ route }: { route: string }) {
   const [open, setOpen] = useState(false);
@@ -36,15 +40,21 @@ export default function Header({ route }: { route: string }) {
         <div className="flex min-w-0 items-center gap-3 xl:gap-5">
           <a href="#/" aria-label="لجنة السنافر - الصفحة الرئيسية" className="flex shrink-0 items-center">
             <img
-              src={asset('/logo.svg')}
+              src={asset('/assets/aistudio/logo__1__a264bee9.png')}
               alt="لجنة السنافر"
               draggable={false}
-              style={{ height: 'calc(var(--header-h) - 20px)', width: 'auto' }}
+              className="rounded-full"
+              style={{ height: 'calc(var(--header-h) - 16px)', width: 'calc(var(--header-h) - 16px)', objectFit: 'contain' }}
             />
           </a>
           <nav className="hidden items-center gap-0.5 lg:flex xl:gap-1">
             {NAV.map((n) => (
-              <a key={n.href} href={n.href} className="sm-nav-link" aria-current={route === n.href ? 'page' : undefined}>
+              <a
+                key={n.href}
+                href={n.href}
+                className="sm-nav-link"
+                aria-current={isNavActive(route, n.href) ? 'page' : undefined}
+              >
                 {n.label}
               </a>
             ))}
@@ -92,7 +102,7 @@ export default function Header({ route }: { route: string }) {
               href={n.href}
               className="sm-nav-link"
               style={{ borderRadius: 12, padding: '12px 12px' }}
-              aria-current={route === n.href ? 'page' : undefined}
+              aria-current={isNavActive(route, n.href) ? 'page' : undefined}
             >
               {n.label}
             </a>

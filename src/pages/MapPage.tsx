@@ -3,8 +3,8 @@ import { ExternalLink, Maximize, ZoomIn, ZoomOut } from 'lucide-react';
 import PageShell from './PageShell';
 import { asset } from './utils';
 
-/** الخريطة بصيغة SVG (ملف public/map.svg). لتبديلها ارفع ملف جديد بنفس الاسم. */
-const MAP = '/map.svg';
+/** خريطة كلية الهندسة التكنولوجية - البوليتكنك */
+const MAP = '/assets/aistudio/WhatsApp_Image_2026-12-17_at_5.53.22_PM_6d0a01fe.jpeg';
 const STEPS = [1, 1.5, 2, 3];
 
 export default function MapPage() {

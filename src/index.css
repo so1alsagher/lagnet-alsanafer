@@ -271,8 +271,14 @@ a.sm-card:active {
 
 /* hitbox الأيقونة: المربع كله قابل للضغط */
 .sm-icon { display: block; cursor: pointer; -webkit-tap-highlight-color: transparent; }
-.sm-icon img { transition: transform 300ms cubic-bezier(0.22, 1, 0.36, 1); }
-.sm-icon:hover img { transform: translateY(-8px) scale(1.03); }
+.sm-icon img {
+  filter: drop-shadow(0 16px 24px rgba(18, 48, 107, 0.22));
+  transition: transform 300ms cubic-bezier(0.22, 1, 0.36, 1), filter 300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.sm-icon:hover img {
+  transform: translateY(-8px) scale(1.03);
+  filter: drop-shadow(0 22px 30px rgba(18, 48, 107, 0.28));
+}
 .sm-icon:focus-visible { outline: 3px solid var(--sm-border-strong); outline-offset: 4px; border-radius: 24px; }
 
 /* حركة ظهور العنوان والوصف */
@@ -317,9 +323,9 @@ a.sm-footer-icon:hover { transform: translateY(-2px) scale(1.12); color: var(--s
 }
 .sm-nav-link {
   display: inline-block;
-  padding: 6px 10px;
+  padding: 6px 8px;
   border-radius: 999px;
-  font-size: 14px;
+  font-size: 13.5px;
   font-weight: 700;
   color: var(--sm-text);
   text-decoration: none;
@@ -328,8 +334,8 @@ a.sm-footer-icon:hover { transform: translateY(-2px) scale(1.12); color: var(--s
 }
 @media (min-width: 1280px) {
   .sm-nav-link {
-    padding: 6px 14px;
-    font-size: 15px;
+    padding: 6px 12px;
+    font-size: 14.5px;
   }
 }
 .sm-nav-link:hover { background: var(--sm-surface-soft); }

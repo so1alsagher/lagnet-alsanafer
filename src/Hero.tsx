@@ -90,8 +90,8 @@ export default function Hero() {
             <Sparkle x={440} y={250} s={0.6} delay={1.4} />
             <path d="M482 84l14-24M498 100l26-12M462 66l6-28" stroke="#6fb2f2" strokeWidth="5" strokeLinecap="round" />
             <g className="hero-float">
-              <image href={asset('/logo.svg')} x="48" y="66" width="350" height="249" preserveAspectRatio="xMidYMax meet" />
-              <g transform="translate(283 30) rotate(-8) scale(0.95)">
+              <image href={asset('/assets/aistudio/logo_no_circle_0b4c15e4.png')} x="80" y="18" width="380" height="380" preserveAspectRatio="xMidYMid meet" />
+              <g transform="translate(334 72) rotate(10) scale(0.9)">
                 <Cap />
               </g>
             </g>
