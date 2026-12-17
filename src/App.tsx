@@ -66,7 +66,7 @@ export default function App() {
   return (
     <>
       <Header route={route} />
-      {teacherName ? <TeacherPage name={teacherName} /> : courseId ? <CoursePage id={courseId} /> : majorId ? <MajorPage id={majorId} /> : Page ? <Page /> : <Home />}
+      {teacherName ? <TeacherPage name={teacherName} /> : courseId ? <CoursePage key={courseId} id={courseId} /> : majorId ? <MajorPage id={majorId} /> : Page ? <Page /> : <Home />}
       <Footer />
       <MobileNav route={route} />
     </>
