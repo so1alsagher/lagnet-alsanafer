@@ -54,26 +54,26 @@ export default function Hero() {
       <div className="hero-inner">
         {/* النص */}
         <div className="hero-text">
-          <span className="hero-badge hero-in" style={{ animationDelay: '0.05s' }}>
+          <span className="hero-badge">
             <svg viewBox="0 0 120 90" width="26" height="20" aria-hidden="true">
               <Cap fill="#fff" dark="#dbeafe" tassel="#bfe0ff" />
             </svg>
             لجنة السنافر
           </span>
           <h1 className="hero-title">
-            <span className="hero-in hero-navy" style={{ animationDelay: '0.15s' }}>لجنة السنافر ..</span>
-            <span className="hero-in hero-blue" style={{ animationDelay: '0.3s' }}>معك في كل خطوة</span>
+            <span className="hero-navy">لجنة السنافر ..</span>
+            <span className="hero-blue">معك في كل خطوة</span>
           </h1>
-          <p className="hero-lead hero-in" style={{ animationDelay: '0.45s' }}>منصة طلابية لخدمة وإرشاد الطلبة</p>
-          <p className="hero-sub hero-in" style={{ animationDelay: '0.55s' }}>تجمع بين الفائدة الأكاديمية والأنشطة المتكاملة.</p>
-          <button type="button" className="hero-cta hero-in" style={{ animationDelay: '0.7s' }} onClick={goExplore}>
+          <p className="hero-lead">منصة طلابية لخدمة وإرشاد الطلبة</p>
+          <p className="hero-sub">تجمع بين الفائدة الأكاديمية والأنشطة المتكاملة.</p>
+          <button type="button" className="hero-cta" onClick={goExplore}>
             <ChevronLeft size={22} strokeWidth={3} aria-hidden="true" />
             تصفح الآن
           </button>
         </div>
 
         {/* المشهد: الشعار فوق منصة + قبعة تخرج */}
-        <div className="hero-visual hero-in" style={{ animationDelay: '0.25s' }}>
+        <div className="hero-visual">
           <svg viewBox="0 0 540 420" role="img" aria-label="شعار لجنة السنافر">
             <defs>
               <linearGradient id="hp1" x1="0" y1="0" x2="0" y2="1">

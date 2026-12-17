@@ -66,7 +66,7 @@ const ITEMS: DockItem[] = [
 
 export default function MobileNav({ route }: { route: string }) {
   return (
-    <nav className="sm-mobile-dock lg:hidden" dir="rtl" lang="ar" aria-label="التنقل السريع">
+    <nav className="sm-mobile-dock" dir="rtl" lang="ar" aria-label="التنقل السريع">
       <div className="sm-mobile-dock-track">
         {ITEMS.map((item) => {
           const active = item.match(route);
