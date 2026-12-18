@@ -332,7 +332,7 @@ export default function ToonHub({ onBgChange }: { onBgChange?: (bg: string) => v
 
         {/* النص والأزرار */}
         <div
-          className="absolute bottom-[84px] start-4 sm:bottom-24 sm:start-12 xl:bottom-14 xl:start-24"
+          className="absolute bottom-[84px] start-4 sm:bottom-24 sm:start-12 lg:bottom-14 lg:start-16 xl:start-24"
           style={{ zIndex: 60, maxWidth: 340 }}
         >
           <div key={activeIndex} className="toonhub-text">

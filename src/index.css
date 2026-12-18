@@ -304,14 +304,7 @@ a.sm-card:active {
   border-top: 4px solid var(--sm-blue);
   font-family: 'Cairo', sans-serif;
 }
-@media (max-width: 1279px) {
-  .sm-footer {
-    height: auto;
-    min-height: var(--footer-h);
-    padding: 16px 16px calc(92px + env(safe-area-inset-bottom, 0px));
-  }
-}
-@media (any-pointer: coarse) and (max-width: 1440px) {
+@media (max-width: 1023px) {
   .sm-footer {
     height: auto;
     min-height: var(--footer-h);
@@ -702,10 +695,7 @@ html[data-theme='dark'] .sm-theme-btn {
 @media (min-width: 1024px) and (max-width: 1279px) {
   .hero-text { margin-top: 22px; }
 }
-@media (max-width: 1279px) {
-  .hero-scroll { display: none; }
-}
-@media (any-pointer: coarse) and (max-width: 1440px) {
+@media (max-width: 1023px) {
   .hero-scroll { display: none; }
 }
 
@@ -1011,14 +1001,9 @@ html[data-theme='dark'] .sm-mobile-dock-item.is-active {
     font-size: 12px;
   }
 }
-@media (min-width: 1280px) {
+@media (min-width: 1024px) {
   .sm-mobile-dock {
     display: none;
-  }
-}
-@media (any-pointer: coarse) and (max-width: 1440px) {
-  .sm-mobile-dock {
-    display: block;
   }
 }
 @media (prefers-reduced-motion: reduce) {

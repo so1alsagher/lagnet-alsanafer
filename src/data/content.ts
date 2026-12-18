@@ -78,12 +78,39 @@ export function mergeContent(raw: unknown): Content {
 }
 
 // ---- مخزن بسيط (بدون مكتبات) ----
+export const PREVIEW_KEY = 'sm-content-preview-v1';
 let current: Content = DEFAULT_CONTENT;
 const listeners = new Set<() => void>();
 
 export function setContent(c: Content) {
   current = c;
   listeners.forEach((l) => l());
+}
+
+export function savePreviewContent(c: Content) {
+  try {
+    localStorage.setItem(PREVIEW_KEY, JSON.stringify(c));
+  } catch {
+    /* تجاهل */
+  }
+  setContent(c);
+}
+
+export function hasPreviewContent(): boolean {
+  try {
+    return !!localStorage.getItem(PREVIEW_KEY);
+  } catch {
+    return false;
+  }
+}
+
+export async function clearPreviewContent() {
+  try {
+    localStorage.removeItem(PREVIEW_KEY);
+  } catch {
+    /* تجاهل */
+  }
+  await loadContent();
 }
 
 export function useContent(): Content {
@@ -98,6 +125,15 @@ export function useContent(): Content {
 
 // تحميل الملف مرة وحدة عند فتح الموقع
 export async function loadContent() {
+  try {
+    const preview = localStorage.getItem(PREVIEW_KEY);
+    if (preview) {
+      setContent(mergeContent(JSON.parse(preview)));
+      return;
+    }
+  } catch {
+    /* تجاهل */
+  }
   try {
     const res = await fetch(`${asset('/content.json')}?t=${Date.now()}`, { cache: 'no-store' });
     if (res.ok) setContent(mergeContent(await res.json()));
