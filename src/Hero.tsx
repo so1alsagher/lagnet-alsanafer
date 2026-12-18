@@ -61,8 +61,8 @@ export default function Hero() {
             لجنة السنافر
           </span>
           <h1 className="hero-title">
-            <span className="hero-navy">لجنة السنافر ..</span>
-            <span className="hero-blue">خدمتكم عبادة نتقرب بها إلى الله</span>
+            <span className="hero-navy">خدمتكم عبادة </span>
+            <span className="hero-blue">نتقرب بها إلى الله</span>
           </h1>
           <p className="hero-lead">منصة طلابية لخدمة وإرشاد الطلبة</p>
           <p className="hero-sub">تجمع بين الفائدة الأكاديمية والأنشطة المتكاملة.</p>
